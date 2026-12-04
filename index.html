@@ -70,13 +70,15 @@ form .mut{margin-bottom:18px;font-size:.95rem}
 footer{background:var(--ink);color:#fff;padding:32px 0}
 footer a{color:#fff;display:inline-block;padding:4px 0}
 @media (max-width:760px){.hero{grid-template-columns:1fr}.rota{grid-template-columns:1fr}.rota li{border-top:0;border-left:10px solid var(--ink);padding:0 0 24px 28px}.rota li::before{left:-18px;top:0}}
+.idioma{background:none;border:0;font:600 1rem "Segoe UI",system-ui,sans-serif;color:var(--blue);text-decoration:underline;cursor:pointer;padding:8px 0}
 </style>
 </head>
 <body>
+<div id="pagina">
 <header>
   <nav class="w" aria-label="Principal">
     <img src="logo.svg" alt="K&amp;P Consulting" width="180" height="48">
-    <span><a href="#servicos">Serviços</a><a href="#exemplos">Exemplos</a><a href="#contato">Contato</a><a href="en.html" lang="en">English</a></span>
+    <span><a href="#servicos">Serviços</a><a href="#exemplos">Exemplos</a><a href="#contato">Contato</a><button type="button" class="idioma" data-lang="en" lang="en">English</button></span>
   </nav>
   <div class="w hero">
     <div>
@@ -190,21 +192,166 @@ footer a{color:#fff;display:inline-block;padding:4px 0}
 <footer>
   <div class="w">K&amp;P Consulting · Contagem/MG · <a id="zap" href="#contato">(31) 9 8917-6050</a> · <a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></div>
 </footer>
+</div>
+<template id="en">
+<header>
+  <nav class="w" aria-label="Main">
+    <img src="logo.svg" alt="K&amp;P Consulting" width="180" height="48">
+    <span><a href="#servicos">Services</a><a href="#exemplos">Examples</a><a href="#contato">Contact</a><button type="button" class="idioma" data-lang="pt" lang="pt-BR">Português</button></span>
+  </nav>
+  <div class="w hero">
+    <div>
+      <h1>Fewer scattered spreadsheets. More control of your business.</h1>
+      <p>Dashboards, systems and AI automations to organize customer service, see your numbers and find new customers.</p>
+      <a class="btn" href="#contato">Request a quote</a>
+    </div>
+    <svg class="rede" viewBox="0 0 520 440" role="img" aria-label="Map: service, numbers, systems, new customers, market and finance all pass through the station Your business">
+      <path stroke="#E4572E" d="M30 60H150L254 164V220"/>
+      <path stroke="#2457D6" d="M490 60H370L266 164V220"/>
+      <path stroke="#0A8F5B" d="M30 220H260"/>
+      <path stroke="#F2B705" d="M490 300H340L260 220"/>
+      <path stroke="#7B3FA0" d="M80 370H110L260 220"/>
+      <circle cx="30" cy="60" r="11"/><circle cx="490" cy="60" r="11"/><circle cx="30" cy="220" r="11"/><circle cx="490" cy="300" r="11"/><circle cx="80" cy="370" r="11"/>
+      <path stroke="#C2185B" d="M260 220V380"/>
+      <circle cx="260" cy="380" r="11"/>
+      <circle cx="260" cy="220" r="30"/>
+      <text x="20" y="36">Service</text>
+      <text x="500" y="36" text-anchor="end">Numbers</text>
+      <text x="20" y="196">Systems</text>
+      <text x="500" y="338" text-anchor="end">New customers</text>
+      <text x="20" y="410">Market</text>
+      <text x="260" y="420" text-anchor="middle">Finance</text>
+      <text x="300" y="228">Your business</text>
+    </svg>
+  </div>
+</header>
+<main>
+<section class="dores"><div class="w">
+  <h2>Does this happen to you?</h2>
+  <div class="tres">
+    <div><h3>Unanswered messages</h3><p class="mut">A customer writes on WhatsApp and the message gets lost.</p><a class="ver" style="--c:var(--coral)" href="#atendimento">Service line</a></div>
+    <div><h3>Numbers nobody knows</h3><p class="mut">To know how much you sold, someone has to build a spreadsheet.</p><a class="ver" style="--c:var(--blue)" href="#numeros">Numbers line</a></div>
+    <div><h3>Missed deadlines</h3><p class="mut">Tasks and meetings depend on one person's memory.</p><a class="ver" style="--c:var(--coral)" href="#atendimento">Service line</a></div>
+  </div>
+</div></section>
+<section class="w" id="servicos">
+  <h2>Six lines, one destination: your business</h2>
+  <ul class="linhas">
+    <li id="atendimento" style="--c:var(--coral)"><div><p class="nome">Service line</p><h3>AI assistant</h3><p class="mut">A WhatsApp assistant that organizes your calendar and tasks, reminds you of deadlines and passes on messages.</p></div></li>
+    <li id="numeros" style="--c:var(--blue)"><div><p class="nome">Numbers line</p><h3>Sales and financial dashboards</h3><p class="mut">See sales, money and operations in one place, built from your spreadsheets (Power BI or web).</p></div></li>
+    <li id="sistemas" style="--c:var(--green)"><div><p class="nome">Systems line</p><h3>Management systems</h3><p class="mut">Custom systems for customers, orders, inventory and freight.</p></div></li>
+    <li id="clientes" style="--c:var(--yellow)"><div><p class="nome">New customers line</p><h3>Lead generation</h3><p class="mut">An organized list of companies in the industry and city you want to serve.</p></div></li>
+    <li id="mercado" style="--c:var(--violet)"><div><p class="nome">Market line</p><h3>Market intelligence</h3><p class="mut">Know who buys the most, who stopped buying, how your prices compare and what customers think.</p></div></li>
+    <li id="financas" style="--c:#C2185B"><div><p class="nome">Finance line</p><h3>Planning and results</h3><p class="mut">Know whether the business makes a profit and where the money goes.</p><ul class="mut itens"><li><b>Monthly result:</b> what came in, what it cost and what was left.</li><li><b>What makes money:</b> margin by product, customer and operation.</li><li><b>Cash:</b> inflows, outflows and a forecast for the coming months.</li><li><b>Budget vs actual:</b> the plan, its revisions and what actually happened (budget, forecast and FP&amp;A).</li></ul></div></li>
+    <li class="fim"><h3>Destination: your business</h3></li>
+  </ul>
+</section>
+<section class="w" id="exemplos">
+  <h2>Illustrative examples</h2>
+  <p class="mut">Made-up data, just to show the idea.</p>
+  <div class="duo">
+    <div><h3>AI assistant</h3>
+      <p class="msg me">Book a meeting with the supplier tomorrow at 10 a.m.</p>
+      <p class="msg">Noted: tomorrow, 10 a.m., supplier meeting. I will remind you 15 minutes before.</p>
+    </div>
+    <div><h3>Sales dashboard (R$ thousand)</h3>
+      <div class="bar"><span>August</span><i style="width:55%"></i><span>55</span></div>
+      <div class="bar"><span>September</span><i style="width:68%"></i><span>68</span></div>
+      <div class="bar"><span>October</span><i style="width:61%"></i><span>61</span></div>
+      <div class="bar"><span>November</span><i style="width:82%"></i><span>82</span></div>
+    </div>
+  </div>
+</section>
+<section class="w">
+  <h2>How it works</h2>
+  <ol class="rota">
+    <li><b>First conversation:</b> we understand the problem.</li>
+    <li><b>Proposal:</b> scope, timeline and price in writing.</li>
+    <li><b>Delivery:</b> in stages, with testing.</li>
+    <li><b>Support:</b> adjustments agreed in the proposal.</li>
+  </ol>
+</section>
+<section class="w">
+  <h2>About</h2>
+  <div><h3>Kelvin Santos</h3><p>Market Intelligence and BI analyst, working with data since 2020, with experience in consulting, logistics and manufacturing. Postgraduate studies in Data Science in progress.</p></div>
+</section>
+<section class="w">
+  <h2>Frequently asked questions</h2>
+  <details><summary>How much does it cost?</summary><p>It depends on the scope. The price is in the proposal, before any work starts.</p></details>
+  <details><summary>How long does it take?</summary><p>The timeline is set in the proposal, according to the size of the project.</p></details>
+  <details><summary>Do I need to replace my current system?</summary><p>Not always. First we check what can be reused.</p></details>
+</section>
+<section class="w" id="contato">
+  <h2>Talk to us</h2>
+  <form id="f">
+    <label>Your name<input name="nome" autocomplete="name" required></label>
+    <label>Company (optional)<input name="empresa" autocomplete="organization"></label>
+    <label>What do you need?<textarea name="msg" rows="4" required></textarea></label>
+    <p class="mut">Privacy: this site does not store what you type. The fields only prepare a WhatsApp message, and you decide whether to send it. What you send is used to answer your request. <a href="#privacidade">Read the privacy policy</a>.</p>
+    <noscript><p>Without JavaScript, call (31) 9 8917-6050.</p></noscript>
+    <button class="btn" id="enviar" disabled>Continue on WhatsApp</button>
+    <p id="aviso" role="status"></p>
+  </form>
+</section>
+<section class="w" id="privacidade">
+  <h2>Privacy and terms</h2>
+  <details><summary>Privacy policy</summary>
+    <p><b>Data controller:</b> Kelvin Santos (K&amp;P Consulting), Contagem/MG. Contact: kelvinkaiosantos@gmail.com or +55 (31) 9 8917-6050.</p>
+    <p><b>Data:</b> name, company (optional) and what you need, only if you send the WhatsApp message, plus the number used to send it.</p>
+    <p><b>Purpose and legal basis:</b> to answer your request and prepare a quote, at your request (Brazilian data protection law, LGPD, art. 7, V).</p>
+    <p><b>Retention:</b> if you do not become a client, messages are deleted within 6 months.</p>
+    <p><b>Third parties:</b> messages go through WhatsApp and the page is hosted on GitHub Pages; each handles data under its own policy. This site uses no cookies or trackers.</p>
+    <p><b>Your rights:</b> ask to access, correct or delete your data using the contacts above.</p>
+  </details>
+  <details><summary>Terms of use</summary>
+    <p>This page presents services and is not a binding offer. Scope, timeline, price and support are defined in a written proposal. The examples use made-up data. Finance services support management and do not replace accounting or auditing.</p>
+  </details>
+</section>
+</main>
+<footer>
+  <div class="w">K&amp;P Consulting · Contagem/MG · <a id="zap" href="#contato">+55 (31) 9 8917-6050</a> · <a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></div>
+</footer>
+</template>
 <script>
 const FONE = "5531989176050";
-document.getElementById("enviar").disabled = false;
 const url = t => "https://wa.me/" + FONE + "?text=" + encodeURIComponent(t);
-document.getElementById("zap").href = url("Olá! Vi o site da K&P Consulting.");
-document.getElementById("f").addEventListener("submit", e => {
+const TXT = {
+  pt: {html: "pt-BR", titulo: document.title, oi: "Olá! Vi o site da K&P Consulting.",
+       pedido: (n, e, m) => `Olá! Sou ${n}${e ? ", da empresa " + e : ""}. Preciso de: ${m}`,
+       link: "Se o WhatsApp não abriu, toque aqui."},
+  en: {html: "en", titulo: "K&P Consulting | Data, systems and AI assistant", oi: "Hello! I saw the K&P Consulting website.",
+       pedido: (n, e, m) => `Hello! I am ${n}${e ? ", from " + e : ""}. I need: ${m}`,
+       link: "If WhatsApp did not open, tap here."}
+};
+const area = document.getElementById("pagina");
+const blocos = {pt: [...area.childNodes], en: [...document.getElementById("en").content.cloneNode(true).childNodes]};
+let atual = "pt";
+function mostrar(lang) {
+  atual = lang;
+  area.replaceChildren(...blocos[lang]);
+  document.documentElement.lang = TXT[lang].html;
+  document.title = TXT[lang].titulo;
+  area.querySelector("#enviar").disabled = false;
+  area.querySelector("#zap").href = url(TXT[lang].oi);
+}
+area.addEventListener("click", e => {
+  const b = e.target.closest(".idioma");
+  if (!b) return;
+  mostrar(b.dataset.lang);
+  history.replaceState(null, "", b.dataset.lang === "en" ? "?lang=en" : location.pathname);
+  area.querySelector(".idioma").focus();
+});
+area.addEventListener("submit", e => {
   e.preventDefault();
-  const d = new FormData(e.target), emp = d.get("empresa").trim();
-  const u = url(`Olá! Sou ${d.get("nome")}${emp ? ", da empresa " + emp : ""}. Preciso de: ${d.get("msg")}`);
+  const d = new FormData(e.target);
+  const u = url(TXT[atual].pedido(d.get("nome"), d.get("empresa").trim(), d.get("msg")));
   const a = document.createElement("a");
   a.href = u; a.target = "_blank"; a.rel = "noopener";
-  a.textContent = "Se o WhatsApp não abriu, toque aqui.";
-  document.getElementById("aviso").replaceChildren(a);
+  a.textContent = TXT[atual].link;
+  area.querySelector("#aviso").replaceChildren(a);
   window.open(u, "_blank", "noopener");
 });
+mostrar(new URLSearchParams(location.search).get("lang") === "en" ? "en" : "pt");
 </script>
 </body>
 </html>
