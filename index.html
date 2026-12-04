@@ -124,6 +124,17 @@ footer{background:#0A1122}
 .empresa h3{margin:24px 0 6px}
 .compromissos{margin:14px 0 0 20px;max-width:68ch}
 .compromissos li{padding:4px 0}
+.contato{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start;padding-bottom:56px}
+.contato form{max-width:none;background:#fff;color:#18233b;border-radius:8px;padding:28px}
+.contato input,.contato textarea{background:#fff;color:#18233b;border:1px solid #8b95a9;caret-color:#2457D6}
+.contato ::placeholder{color:#5d6880;opacity:1}
+.contato .btn{width:100%}
+.contato .nota{color:#4a556e;margin:14px 0 0;font-size:.9rem}
+.contato .nota a,.contato form a{color:#1d46ad}
+.passos{margin:20px 0 24px 20px}
+.passos li{padding:4px 0}
+.direto{margin-top:14px;overflow-wrap:anywhere}
+@media (max-width:760px){.contato{grid-template-columns:1fr;gap:24px}.contato form{padding:20px}}
 </style>
 </head>
 <body>
@@ -236,16 +247,18 @@ footer{background:#0A1122}
   <details><summary>Preciso trocar meu sistema atual?</summary><p>Não. Se o seu sistema tiver API (uma porta de integração), nossas soluções se conectam a ele e funcionam como um braço do que você já usa. Sem API, avaliamos juntos outra forma de aproveitar os dados.</p></details>
 </section>
 <section class="w" id="contato">
-  <h2>Fale com a gente</h2>
+  <div class="contato">
+  <div><h2>Fale com a gente</h2><p class="mut">Conte o que está atrapalhando o seu dia. A conversa começa pelo problema, não pela ferramenta.</p><ol class="passos"><li>Você descreve o que precisa.</li><li>Conversamos para entender o processo.</li><li>Você recebe a proposta por escrito.</li></ol><p class="direto"><b>WhatsApp</b><br>(31) 9 8917-6050</p><p class="direto"><b>E-mail</b><br><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></p></div>
   <form id="f">
-    <label>Seu nome<input name="nome" autocomplete="name" required></label>
-    <label>Empresa (opcional)<input name="empresa" autocomplete="organization"></label>
-    <label>O que você precisa?<textarea name="msg" rows="4" required></textarea></label>
-    <p class="mut">Privacidade: este site não guarda o que você digita. Os campos só montam uma mensagem para o WhatsApp, e você decide se envia. O que for enviado é usado para responder o seu pedido. <a href="#privacidade">Ler a política de privacidade</a>.</p>
+    <label>Seu nome<input name="nome" placeholder="Como podemos te chamar?" autocomplete="name" required></label>
+    <label>Empresa (opcional)<input name="empresa" placeholder="Nome da empresa" autocomplete="organization"></label>
+    <label>O que você precisa?<textarea name="msg" placeholder="Ex.: quero um painel de vendas a partir das minhas planilhas" rows="4" required></textarea></label>
     <noscript><p>Sem JavaScript, chame pelo telefone (31) 9 8917-6050.</p></noscript>
     <button class="btn" id="enviar" disabled>Continuar no WhatsApp</button>
+    <p class="mut nota">Privacidade: este site não guarda o que você digita. Os campos só montam uma mensagem para o WhatsApp, e você decide se envia. O que for enviado é usado para responder o seu pedido. <a href="#privacidade">Ler a política de privacidade</a>.</p>
     <p id="aviso" role="status"></p>
   </form>
+  </div>
 </section>
 <section class="w" id="privacidade">
   <h2>Privacidade e termos</h2>
@@ -375,16 +388,18 @@ footer{background:#0A1122}
   <details><summary>Do I need to replace my current system?</summary><p>No. If your system has an API (an integration door), our solutions connect to it and work as an extension of what you already use. Without an API, we look together for another way to use your data.</p></details>
 </section>
 <section class="w" id="contato">
-  <h2>Talk to us</h2>
+  <div class="contato">
+  <div><h2>Talk to us</h2><p class="mut">Tell us what is getting in the way of your day. We start with the problem, not the tool.</p><ol class="passos"><li>You describe what you need.</li><li>We talk to understand the process.</li><li>You get a written proposal.</li></ol><p class="direto"><b>WhatsApp</b><br>+55 (31) 9 8917-6050</p><p class="direto"><b>Email</b><br><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></p></div>
   <form id="f">
-    <label>Your name<input name="nome" autocomplete="name" required></label>
-    <label>Company (optional)<input name="empresa" autocomplete="organization"></label>
-    <label>What do you need?<textarea name="msg" rows="4" required></textarea></label>
-    <p class="mut">Privacy: this site does not store what you type. The fields only prepare a WhatsApp message, and you decide whether to send it. What you send is used to answer your request. <a href="#privacidade">Read the privacy policy</a>.</p>
+    <label>Your name<input name="nome" placeholder="What should we call you?" autocomplete="name" required></label>
+    <label>Company (optional)<input name="empresa" placeholder="Company name" autocomplete="organization"></label>
+    <label>What do you need?<textarea name="msg" placeholder="E.g.: I want a sales dashboard built from my spreadsheets" rows="4" required></textarea></label>
     <noscript><p>Without JavaScript, call (31) 9 8917-6050.</p></noscript>
     <button class="btn" id="enviar" disabled>Continue on WhatsApp</button>
+    <p class="mut nota">Privacy: this site does not store what you type. The fields only prepare a WhatsApp message, and you decide whether to send it. What you send is used to answer your request. <a href="#privacidade">Read the privacy policy</a>.</p>
     <p id="aviso" role="status"></p>
   </form>
+  </div>
 </section>
 <section class="w" id="privacidade">
   <h2>Privacy and terms</h2>
