@@ -50,7 +50,7 @@ p{max-width:68ch}
 .linhas{list-style:none}
 .linhas>li{position:relative;padding:0 0 32px 52px;scroll-margin-top:20px}
 .linhas>li::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:12px;background:var(--c,var(--ink))}
-.linhas>li::after{content:"";position:absolute;left:-1px;top:0;width:26px;height:26px;border-radius:50%;background:#fff;border:5px solid var(--ink)}
+.linhas>li::after{content:"";box-sizing:border-box;position:absolute;left:-6px;top:0;width:36px;height:36px;border-radius:50%;background:#fff;border:5px solid var(--ink)}
 .linhas .fim{padding-bottom:0}
 .linhas .fim::before{display:none}
 .linhas .fim::after{background:var(--ink)}
@@ -169,7 +169,7 @@ footer{background:#0A1122}
 <header>
   <nav class="w" aria-label="Principal">
     <img src="logo-claro.svg" alt="K&amp;P Consulting" width="180" height="48">
-    <span><a href="#servicos">Serviços</a><a href="#exemplos">Exemplos</a><a href="#contato">Contato</a><button type="button" class="idioma" data-lang="en" lang="en">English</button></span>
+    <span><a href="#servicos">Serviços</a><a href="#experimente">Exemplos</a><a href="#contato">Contato</a><button type="button" class="idioma" data-lang="en" lang="en">English</button></span>
   </nav>
   <div class="w hero">
     <div>
@@ -237,23 +237,6 @@ footer{background:#0A1122}
     <div><dt>Buscador de Leads</dt><dd>Encontra empresas por ramo de atividade e cidade e entrega uma planilha organizada com os contatos públicos. São contatos novos: ficam quentes quando respondem e pedem orçamento, e então entram na fila de prioridade da sua equipe.</dd></div>
   </dl>
 </section>
-<section class="w" id="exemplos">
-  <h2>Exemplos ilustrativos</h2>
-  <img class="telas" src="telas.png" width="1180" height="660" loading="lazy" alt="Exemplo ilustrativo de painel de vendas e de conversa com a secretária, com dados fictícios">
-  <p class="mut">Dados fictícios, só para mostrar a ideia.</p>
-  <div class="duo">
-    <div><h3>Secretária com IA</h3>
-      <p class="msg me">Marca uma reunião com o fornecedor amanhã às 10h.</p>
-      <p class="msg">Anotado: amanhã, 10h, reunião com o fornecedor. Aviso você 15 minutos antes.</p>
-    </div>
-    <div><h3>Painel de vendas (R$ mil)</h3>
-      <div class="bar"><span>Agosto</span><i style="width:55%"></i><span>55</span></div>
-      <div class="bar"><span>Setembro</span><i style="width:68%"></i><span>68</span></div>
-      <div class="bar"><span>Outubro</span><i style="width:61%"></i><span>61</span></div>
-      <div class="bar"><span>Novembro</span><i style="width:82%"></i><span>82</span></div>
-    </div>
-  </div>
-</section>
 <section class="w" id="seguranca">
   <h2>Segurança da informação e dos dados</h2>
   <p>Prezamos pela segurança das informações da sua empresa e dos seus clientes. Em cada projeto, nosso compromisso é:</p>
@@ -315,7 +298,7 @@ footer{background:#0A1122}
 <header>
   <nav class="w" aria-label="Main">
     <img src="logo-claro.svg" alt="K&amp;P Consulting" width="180" height="48">
-    <span><a href="#servicos">Services</a><a href="#exemplos">Examples</a><a href="#contato">Contact</a><button type="button" class="idioma" data-lang="pt" lang="pt-BR">Português</button></span>
+    <span><a href="#servicos">Services</a><a href="#experimente">Examples</a><a href="#contato">Contact</a><button type="button" class="idioma" data-lang="pt" lang="pt-BR">Português</button></span>
   </nav>
   <div class="w hero">
     <div>
@@ -382,23 +365,6 @@ footer{background:#0A1122}
     <div><dt>RFM analysis</dt><dd>Groups your customers by three questions: how recently they bought, how often they buy and how much they spend. You learn whom to reward, whom to win back and who is cooling off.</dd></div>
     <div><dt>Lead Finder</dt><dd>Finds companies by line of business and city and delivers an organized spreadsheet with their public contacts. These are new contacts: they turn hot when they reply and ask for a quote, and then join your team priority queue.</dd></div>
   </dl>
-</section>
-<section class="w" id="exemplos">
-  <h2>Illustrative examples</h2>
-  <img class="telas" src="telas.png" width="1180" height="660" loading="lazy" alt="Illustrative example of a sales dashboard and an assistant chat, in Portuguese, with made-up data">
-  <p class="mut">Made-up data, just to show the idea.</p>
-  <div class="duo">
-    <div><h3>AI assistant</h3>
-      <p class="msg me">Book a meeting with the supplier tomorrow at 10 a.m.</p>
-      <p class="msg">Noted: tomorrow, 10 a.m., supplier meeting. I will remind you 15 minutes before.</p>
-    </div>
-    <div><h3>Sales dashboard (R$ thousand)</h3>
-      <div class="bar"><span>August</span><i style="width:55%"></i><span>55</span></div>
-      <div class="bar"><span>September</span><i style="width:68%"></i><span>68</span></div>
-      <div class="bar"><span>October</span><i style="width:61%"></i><span>61</span></div>
-      <div class="bar"><span>November</span><i style="width:82%"></i><span>82</span></div>
-    </div>
-  </div>
 </section>
 <section class="w" id="seguranca">
   <h2>Information and data security</h2>
