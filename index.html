@@ -135,6 +135,33 @@ footer{background:#0A1122}
 .passos li{padding:4px 0}
 .direto{margin-top:14px;overflow-wrap:anywhere}
 @media (max-width:760px){.contato{grid-template-columns:1fr;gap:24px}.contato form{padding:20px}}
+/* rota colorida */
+.rota{counter-reset:etapa;gap:0}
+.rota li:nth-child(1){--c:#E4572E;--n:#18233b}
+.rota li:nth-child(2){--c:#F2B705;--n:#18233b}
+.rota li:nth-child(3){--c:#3DDC97;--n:#18233b}
+.rota li:nth-child(4){--c:#5AB2FF;--n:#18233b}
+.rota li{counter-increment:etapa;border-top:12px solid var(--c);padding:44px 20px 0 0;color:var(--mut)}
+.rota li:last-child{border-color:transparent}
+.rota li::before{content:counter(etapa);top:-34px;width:56px;height:56px;border:0;background:var(--c);color:var(--n);display:grid;place-items:center;font:700 1.5rem Bahnschrift,"Segoe UI",sans-serif}
+.rota b{color:var(--ink);font:700 1.3rem Bahnschrift,"Segoe UI",sans-serif;margin-bottom:4px}
+#como-funciona h2{margin-bottom:44px}
+@media (max-width:760px){.rota li{border-top:0;border-left:12px solid var(--c);padding:6px 0 32px 40px}.rota li:last-child{border-color:transparent}.rota li::before{left:-34px;top:0}.rota{margin-left:22px}}
+.demo{margin-top:20px;max-width:760px}
+.abas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.abas button,.op button{font:600 1rem "Segoe UI",system-ui,sans-serif;cursor:pointer;border-radius:6px;padding:11px 16px;border:1px solid #5572a8;background:none;color:var(--ink)}
+.abas button[aria-pressed="true"]{background:#F2B705;border-color:#F2B705;color:#101A30}
+.palco{background:#fff;color:#18233b;border-radius:8px;padding:22px;min-height:320px}
+.palco .op{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.palco .op button{color:#18233b;border-color:#8b95a9;font-size:.95rem}
+.palco .op button[aria-pressed="true"]{background:#18233b;color:#fff}
+.palco .msg{background:#EEF1F6;color:#18233b}
+.palco .msg.me{background:#D8EFE4}
+.palco .bar i{background:#2457D6}
+.linha{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #d9dee8}
+.surge{animation:surge .35s cubic-bezier(.16,1,.3,1)}
+@keyframes surge{from{opacity:0;transform:translateY(8px)}}
+@media (prefers-reduced-motion:reduce){.surge{animation:none}}
 </style>
 </head>
 <body>
@@ -192,6 +219,11 @@ footer{background:#0A1122}
   </ul>
   <p class="integra"><b>Não precisa trocar o seu sistema.</b> Se ele tiver API, o nosso se conecta e vira um braço dele.</p>
 </section>
+<section class="w" id="experimente">
+  <h2>Experimente</h2>
+  <p class="mut">Clique em uma opção e veja o que acontece. Dados fictícios.</p>
+  <div class="demo"></div>
+</section>
 <section class="w" id="produtos">
   <h2>Produtos que criamos</h2>
   <dl class="produtos">
@@ -227,7 +259,7 @@ footer{background:#0A1122}
   <p>Prezamos pela segurança das informações da sua empresa e dos seus clientes. Em cada projeto, nosso compromisso é:</p>
   <ul class="compromissos"><li>usar somente os dados necessários para o serviço;</li><li>limitar o acesso a quem precisa deles;</li><li>não vender nem compartilhar os seus dados sem autorização;</li><li>seguir a LGPD e combinar por escrito como os dados são guardados e apagados.</li></ul>
 </section>
-<section class="w">
+<section class="w" id="como-funciona">
   <h2>Como funciona</h2>
   <ol class="rota">
     <li><b>Conversa inicial:</b> entendemos o problema.</li>
@@ -333,6 +365,11 @@ footer{background:#0A1122}
   </ul>
   <p class="integra"><b>No need to replace your system.</b> If it has an API, ours connects to it and works as its extension.</p>
 </section>
+<section class="w" id="experimente">
+  <h2>Try it</h2>
+  <p class="mut">Click an option and see what happens. Made-up data.</p>
+  <div class="demo"></div>
+</section>
 <section class="w" id="produtos">
   <h2>Products we have built</h2>
   <dl class="produtos">
@@ -368,7 +405,7 @@ footer{background:#0A1122}
   <p>We care about the security of your company's and your customers' information. In every project, we commit to:</p>
   <ul class="compromissos"><li>using only the data the service needs;</li><li>limiting access to those who need it;</li><li>not selling or sharing your data without permission;</li><li>following Brazil's data protection law (LGPD) and agreeing in writing how data is stored and deleted.</li></ul>
 </section>
-<section class="w">
+<section class="w" id="como-funciona">
   <h2>How it works</h2>
   <ol class="rota">
     <li><b>First conversation:</b> we understand the problem.</li>
@@ -440,6 +477,7 @@ function mostrar(lang) {
   document.documentElement.lang = TXT[lang].html;
   document.title = TXT[lang].titulo;
   area.querySelector("#enviar").disabled = false;
+  desenhar();
   area.querySelector("#zap").href = url(TXT[lang].oi);
 }
 area.addEventListener("click", e => {
@@ -457,6 +495,47 @@ area.addEventListener("submit", e => {
   a.textContent = TXT[atual].link;
   area.querySelector("#aviso").replaceChildren(a);
   window.open(u, "_blank", "noopener");
+});
+
+const DEMO = {
+ pt: {abas: ["Secretária com IA", "Painel de vendas", "Leads quentes"],
+  chat: [["Marcar reunião", "Marca reunião com o fornecedor amanhã às 10h.", "Anotado: amanhã, 10h. Aviso você 15 minutos antes."],
+         ["Ver meu dia", "O que tenho para hoje?", "Você tem 2 tarefas e 1 reunião às 15h."],
+         ["Cobrar prazo", "Lembra a equipe do relatório de sexta.", "Combinado. Na sexta cedo eu lembro a equipe."]],
+  periodos: [["Último trimestre", [["Set",68],["Out",61],["Nov",82]]], ["Por canal", [["Loja",74],["WhatsApp",88],["Site",39]]]],
+  filtros: ["Quentes", "Mornos", "Frios"],
+  leads: [[["Cliente A", "pediu orçamento hoje"], ["Cliente B", "respondeu ontem e pediu prazo"]], [["Cliente C", "orçamento enviado há 10 dias"]], [["Cliente D", "sem resposta há 45 dias"]]]},
+ en: {abas: ["AI assistant", "Sales dashboard", "Hot leads"],
+  chat: [["Book a meeting", "Book a meeting with the supplier tomorrow at 10 a.m.", "Noted: tomorrow, 10 a.m. I will remind you 15 minutes before."],
+         ["See my day", "What do I have today?", "You have 2 tasks and 1 meeting at 3 p.m."],
+         ["Chase a deadline", "Remind the team about Friday's report.", "Done. I will remind the team early on Friday."]],
+  periodos: [["Last quarter", [["Sep",68],["Oct",61],["Nov",82]]], ["By channel", [["Store",74],["WhatsApp",88],["Website",39]]]],
+  filtros: ["Hot", "Warm", "Cold"],
+  leads: [[["Customer A", "asked for a quote today"], ["Customer B", "replied yesterday asking about timing"]], [["Customer C", "quote sent 10 days ago"]], [["Customer D", "no reply for 45 days"]]]}
+};
+const estado = {aba: 0, op: 0};
+function desenhar(foco) {
+  const d = DEMO[atual], alvo = area.querySelector(".demo");
+  const botoes = (nomes, tipo, ativo) => nomes.map((n, i) => `<button type="button" data-${tipo}="${i}" aria-pressed="${i === ativo}">${n}</button>`).join("");
+  let corpo;
+  if (estado.aba === 0) {
+    const c = d.chat[estado.op];
+    corpo = `<div class="op">${botoes(d.chat.map(x => x[0]), "op", estado.op)}</div><div class="surge"><p class="msg me">${c[1]}</p><p class="msg">${c[2]}</p></div>`;
+  } else if (estado.aba === 1) {
+    corpo = `<div class="op">${botoes(d.periodos.map(x => x[0]), "op", estado.op)}</div><div class="surge">` +
+      d.periodos[estado.op][1].map(([n, v]) => `<div class="bar"><span>${n}</span><i style="width:${v}%"></i><span>${v}</span></div>`).join("") + `</div>`;
+  } else {
+    corpo = `<div class="op">${botoes(d.filtros, "op", estado.op)}</div><div class="surge">` +
+      d.leads[estado.op].map(([n, t]) => `<div class="linha"><b>${n}</b><span>${t}</span></div>`).join("") + `</div>`;
+  }
+  alvo.innerHTML = `<div class="abas">${botoes(d.abas, "aba", estado.aba)}</div><div class="palco" aria-live="polite">${corpo}</div>`;
+  if (foco) alvo.querySelector(foco).focus();
+}
+area.addEventListener("click", e => {
+  const b = e.target.closest(".demo button");
+  if (!b) return;
+  if ("aba" in b.dataset) { estado.aba = +b.dataset.aba; estado.op = 0; desenhar(`[data-aba="${estado.aba}"]`); }
+  else { estado.op = +b.dataset.op; desenhar(`[data-op="${estado.op}"]`); }
 });
 mostrar("pt");
 </script>
