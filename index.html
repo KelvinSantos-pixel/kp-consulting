@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K&amp;P Consulting | Dados, sistemas e secretária com IA</title>
+<link rel="icon" href="icone.svg">
+<meta name="description" content="Dashboards, secretária com IA, sistemas de gestão, captação de leads e inteligência de mercado e finanças.">
+<style>
+:root{--ink:#14213D;--mut:#46536e;--coral:#E4572E;--green:#0A8F5B;--blue:#2457D6;--yellow:#F2B705;--violet:#7B3FA0;--soft:#EEF2F8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 "Segoe UI",system-ui,sans-serif;background:#fff;color:var(--ink);overflow-wrap:break-word}
+::selection{background:var(--yellow);color:var(--ink)}
+h1,h2,h3,.btn,summary{font-family:Bahnschrift,"DIN Alternate","Segoe UI",sans-serif;text-wrap:balance}
+.w{max-width:1100px;margin:auto;padding-left:20px;padding-right:20px}
+a{color:var(--blue);text-underline-offset:3px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
+nav img{width:180px;height:48px;display:block}
+nav span a{color:var(--ink);text-decoration:none;font-weight:600;margin-right:18px;display:inline-block;padding:8px 0}
+nav span a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:32px;align-items:center;padding-top:32px;padding-bottom:64px}
+h1{font-size:clamp(2.3rem,5.2vw,4rem);line-height:1.05;letter-spacing:-.02em;margin-bottom:20px}
+.hero p{max-width:46ch;color:var(--mut);margin-bottom:28px}
+.hero svg{width:100%;height:auto}
+.rede path{fill:none;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
+.rede text{font:600 21px Bahnschrift,"Segoe UI",sans-serif;fill:#14213D}
+.rede circle{fill:#fff;stroke:#14213D;stroke-width:5}
+@media (prefers-reduced-motion:no-preference){.rede path{stroke-dasharray:600;animation:traco 1.4s cubic-bezier(.16,1,.3,1)}@keyframes traco{from{stroke-dashoffset:600}}}
+.btn{display:inline-block;background:var(--ink);color:#fff;border:0;border-radius:40px;padding:14px 26px;font-size:1.1rem;font-weight:700;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+section{padding-top:64px;padding-bottom:16px}
+h2{font-size:clamp(1.8rem,3.5vw,2.5rem);line-height:1.15;margin-bottom:24px}
+h3{font-size:1.3rem}
+p{max-width:68ch}
+.mut{color:var(--mut)}
+.dores{background:var(--soft);padding-bottom:48px}
+.tres{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.linhas{list-style:none}
+.linhas>li{position:relative;padding:0 0 32px 52px;scroll-margin-top:20px}
+.linhas>li::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:12px;background:var(--c,var(--ink))}
+.linhas>li::after{content:"";position:absolute;left:-1px;top:0;width:26px;height:26px;border-radius:50%;background:#fff;border:5px solid var(--ink)}
+.linhas .fim{padding-bottom:0}
+.linhas .fim::before{display:none}
+.linhas .fim::after{background:var(--ink)}
+.itens{padding:8px 0 0 20px;max-width:68ch}
+.nome{font-weight:600;color:var(--mut);font-size:.95rem}
+.ver{display:inline-flex;align-items:center;gap:8px;margin-top:10px;color:var(--ink);font-weight:600;padding:4px 0}
+.ver::before{content:"";width:28px;height:8px;border-radius:8px;background:var(--c)}
+footer a:focus-visible{outline-color:var(--yellow)}
+.btn:disabled{opacity:.6;cursor:default}
+.duo{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.msg{padding:10px 14px;border-radius:14px;margin:10px 0;max-width:90%;background:var(--soft)}
+.msg.me{margin-left:auto;background:#d8efe4}
+.bar{display:grid;grid-template-columns:96px 1fr 32px;gap:10px;align-items:center;margin:14px 0;font-variant-numeric:tabular-nums}
+.bar i{display:block;height:12px;border-radius:12px;background:var(--blue)}
+.rota{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.rota li{border-top:10px solid var(--ink);padding:24px 16px 0 0;position:relative}
+.rota li::before{content:"";position:absolute;left:0;top:-18px;width:26px;height:26px;border-radius:50%;background:#fff;border:5px solid var(--ink)}
+.rota b{display:block}
+.rota li:last-child{border-color:transparent}
+details{border-bottom:2px solid var(--soft);padding:14px 0;max-width:720px}
+summary{cursor:pointer;font-weight:700;font-size:1.15rem}
+form{max-width:560px;padding-bottom:56px}
+label{display:block;font-weight:600;margin-bottom:16px}
+input,textarea{display:block;width:100%;margin-top:6px;padding:12px;border:2px solid #7d89a3;border-radius:10px;font:inherit;color:var(--ink);caret-color:var(--blue)}
+form .mut{margin-bottom:18px;font-size:.95rem}
+#aviso{margin-top:12px}
+footer{background:var(--ink);color:#fff;padding:32px 0}
+footer a{color:#fff;display:inline-block;padding:4px 0}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.rota{grid-template-columns:1fr}.rota li{border-top:0;border-left:10px solid var(--ink);padding:0 0 24px 28px}.rota li::before{left:-18px;top:0}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="w" aria-label="Principal">
+    <img src="logo.svg" alt="K&amp;P Consulting" width="180" height="48">
+    <span><a href="#servicos">Serviços</a><a href="#exemplos">Exemplos</a><a href="#contato">Contato</a></span>
+  </nav>
+  <div class="w hero">
+    <div>
+      <h1>Menos planilha solta. Mais controle do seu negócio.</h1>
+      <p>Painéis, sistemas e automações com IA para organizar o atendimento, enxergar os números e encontrar novos clientes.</p>
+      <a class="btn" href="#contato">Pedir um orçamento</a>
+    </div>
+    <svg class="rede" viewBox="0 0 520 440" role="img" aria-label="Mapa: atendimento, números, sistemas, novos clientes, mercado e finanças passam pela estação seu negócio">
+      <path stroke="#E4572E" d="M30 60H150L254 164V220"/>
+      <path stroke="#2457D6" d="M490 60H370L266 164V220"/>
+      <path stroke="#0A8F5B" d="M30 220H260"/>
+      <path stroke="#F2B705" d="M490 300H340L260 220"/>
+      <path stroke="#7B3FA0" d="M80 370H110L260 220"/>
+      <circle cx="30" cy="60" r="11"/><circle cx="490" cy="60" r="11"/><circle cx="30" cy="220" r="11"/><circle cx="490" cy="300" r="11"/><circle cx="80" cy="370" r="11"/>
+      <path stroke="#C2185B" d="M260 220V380"/>
+      <circle cx="260" cy="380" r="11"/>
+      <circle cx="260" cy="220" r="30"/>
+      <text x="20" y="36">Atendimento</text>
+      <text x="500" y="36" text-anchor="end">Números</text>
+      <text x="20" y="196">Sistemas</text>
+      <text x="500" y="338" text-anchor="end">Novos clientes</text>
+      <text x="20" y="410">Mercado</text>
+      <text x="260" y="420" text-anchor="middle">Finanças</text>
+      <text x="300" y="228">Seu negócio</text>
+    </svg>
+  </div>
+</header>
+<main>
+<section class="dores"><div class="w">
+  <h2>Isso acontece aí?</h2>
+  <div class="tres">
+    <div><h3>Mensagem sem resposta</h3><p class="mut">O cliente chama no WhatsApp e o recado se perde.</p><a class="ver" style="--c:var(--coral)" href="#atendimento">Linha Atendimento</a></div>
+    <div><h3>Número que ninguém sabe</h3><p class="mut">Para saber quanto vendeu, alguém precisa montar uma planilha.</p><a class="ver" style="--c:var(--blue)" href="#numeros">Linha Números</a></div>
+    <div><h3>Prazo esquecido</h3><p class="mut">Tarefas e reuniões dependem da memória de uma pessoa.</p><a class="ver" style="--c:var(--coral)" href="#atendimento">Linha Atendimento</a></div>
+  </div>
+</div></section>
+<section class="w" id="servicos">
+  <h2>Seis linhas, um destino: seu negócio</h2>
+  <ul class="linhas">
+    <li id="atendimento" style="--c:var(--coral)"><div><p class="nome">Linha Atendimento</p><h3>Secretária com IA</h3><p class="mut">Um assistente no WhatsApp que organiza agenda e tarefas, lembra prazos e encaminha recados.</p></div></li>
+    <li id="numeros" style="--c:var(--blue)"><div><p class="nome">Linha Números</p><h3>Painéis de vendas e financeiro</h3><p class="mut">Veja vendas, dinheiro e operação em um só lugar, a partir das suas planilhas (Power BI ou web).</p></div></li>
+    <li id="sistemas" style="--c:var(--green)"><div><p class="nome">Linha Sistemas</p><h3>Sistemas de gestão</h3><p class="mut">Sistemas sob medida para clientes, pedidos, estoque e fretes.</p></div></li>
+    <li id="clientes" style="--c:var(--yellow)"><div><p class="nome">Linha Novos clientes</p><h3>Captação de leads</h3><p class="mut">Lista organizada de empresas do ramo e da cidade que você quer atender.</p></div></li>
+    <li id="mercado" style="--c:var(--violet)"><div><p class="nome">Linha Mercado</p><h3>Inteligência de mercado</h3><p class="mut">Saiba quem compra mais, quem parou de comprar, como estão seus preços e o que o cliente acha.</p></div></li>
+    <li id="financas" style="--c:#C2185B"><div><p class="nome">Linha Finanças</p><h3>Planejamento e resultado</h3><p class="mut">Saiba se o negócio dá lucro e para onde vai o dinheiro.</p><ul class="mut itens"><li><b>Resultado do mês:</b> quanto entrou, quanto custou e quanto sobrou.</li><li><b>O que dá lucro:</b> margem por produto, cliente e operação.</li><li><b>Caixa:</b> entradas, saídas e previsão dos próximos meses.</li><li><b>Orçado x realizado:</b> o plano, as revisões e o que aconteceu (budget, forecast e FP&amp;A).</li></ul></div></li>
+    <li class="fim"><h3>Destino: seu negócio</h3></li>
+  </ul>
+</section>
+<section class="w" id="exemplos">
+  <h2>Exemplos ilustrativos</h2>
+  <p class="mut">Dados fictícios, só para mostrar a ideia.</p>
+  <div class="duo">
+    <div><h3>Secretária com IA</h3>
+      <p class="msg me">Marca uma reunião com o fornecedor amanhã às 10h.</p>
+      <p class="msg">Anotado: amanhã, 10h, reunião com o fornecedor. Aviso você 15 minutos antes.</p>
+    </div>
+    <div><h3>Painel de vendas (R$ mil)</h3>
+      <div class="bar"><span>Agosto</span><i style="width:55%"></i><span>55</span></div>
+      <div class="bar"><span>Setembro</span><i style="width:68%"></i><span>68</span></div>
+      <div class="bar"><span>Outubro</span><i style="width:61%"></i><span>61</span></div>
+      <div class="bar"><span>Novembro</span><i style="width:82%"></i><span>82</span></div>
+    </div>
+  </div>
+</section>
+<section class="w">
+  <h2>Como funciona</h2>
+  <ol class="rota">
+    <li><b>Conversa inicial:</b> entendemos o problema.</li>
+    <li><b>Proposta:</b> escopo, prazo e valor por escrito.</li>
+    <li><b>Implantação:</b> entrega em etapas, com testes.</li>
+    <li><b>Suporte:</b> ajustes combinados na proposta.</li>
+  </ol>
+</section>
+<section class="w">
+  <h2>Quem somos</h2>
+  <div><h3>Kelvin Santos</h3><p>Analista de Inteligência de Mercado e BI, trabalha com dados desde 2020, com passagens por consultoria, logística e indústria. Pós-graduação em Data Science em andamento.</p></div>
+</section>
+<section class="w">
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Quanto custa?</summary><p>Depende do escopo. O valor vem na proposta, antes de qualquer trabalho.</p></details>
+  <details><summary>Qual o prazo?</summary><p>É definido na proposta, conforme o tamanho do projeto.</p></details>
+  <details><summary>Preciso trocar meu sistema atual?</summary><p>Nem sempre. Primeiro avaliamos o que dá para aproveitar.</p></details>
+</section>
+<section class="w" id="contato">
+  <h2>Fale com a gente</h2>
+  <form id="f">
+    <label>Seu nome<input name="nome" autocomplete="name" required></label>
+    <label>Empresa (opcional)<input name="empresa" autocomplete="organization"></label>
+    <label>O que você precisa?<textarea name="msg" rows="4" required></textarea></label>
+    <p class="mut">Privacidade: este site não guarda o que você digita. Os campos só montam uma mensagem para o WhatsApp, e você decide se envia. O que for enviado é usado para responder o seu pedido. <a href="#privacidade">Ler a política de privacidade</a>.</p>
+    <noscript><p>Sem JavaScript, chame pelo telefone (31) 9 8917-6050.</p></noscript>
+    <button class="btn" id="enviar" disabled>Continuar no WhatsApp</button>
+    <p id="aviso" role="status"></p>
+  </form>
+</section>
+<section class="w" id="privacidade">
+  <h2>Privacidade e termos</h2>
+  <details><summary>Política de privacidade</summary>
+    <p><b>Responsável:</b> Kelvin Santos (K&amp;P Consulting), Contagem/MG. Contato: kelvinkaiosantos@gmail.com ou (31) 9 8917-6050.</p>
+    <p><b>Dados:</b> nome, empresa (opcional) e o que você precisa, apenas se você enviar a mensagem pelo WhatsApp, além do número usado no envio.</p>
+    <p><b>Finalidade e base legal:</b> responder o seu pedido e preparar o orçamento, a pedido seu (LGPD, art. 7º, V).</p>
+    <p><b>Prazo:</b> se você não virar cliente, as mensagens são apagadas em até 6 meses.</p>
+    <p><b>Terceiros:</b> o envio usa o WhatsApp e a página é hospedada no GitHub Pages; cada um trata dados conforme a própria política. Este site não usa cookies nem rastreadores.</p>
+    <p><b>Seus direitos:</b> peça acesso, correção ou exclusão dos seus dados pelos contatos acima.</p>
+  </details>
+  <details><summary>Termos de uso</summary>
+    <p>Esta página apresenta serviços e não é uma oferta fechada. Escopo, prazo, valor e suporte são definidos na proposta por escrito. Os exemplos usam dados fictícios. Os serviços de finanças são de apoio à gestão e não substituem contabilidade nem auditoria.</p>
+  </details>
+</section>
+</main>
+<footer>
+  <div class="w">K&amp;P Consulting · Contagem/MG · <a id="zap" href="#contato">(31) 9 8917-6050</a> · <a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></div>
+</footer>
+<script>
+const FONE = "5531989176050";
+document.getElementById("enviar").disabled = false;
+const url = t => "https://wa.me/" + FONE + "?text=" + encodeURIComponent(t);
+document.getElementById("zap").href = url("Olá! Vi o site da K&P Consulting.");
+document.getElementById("f").addEventListener("submit", e => {
+  e.preventDefault();
+  const d = new FormData(e.target), emp = d.get("empresa").trim();
+  const u = url(`Olá! Sou ${d.get("nome")}${emp ? ", da empresa " + emp : ""}. Preciso de: ${d.get("msg")}`);
+  const a = document.createElement("a");
+  a.href = u; a.target = "_blank"; a.rel = "noopener";
+  a.textContent = "Se o WhatsApp não abriu, toque aqui.";
+  document.getElementById("aviso").replaceChildren(a);
+  window.open(u, "_blank", "noopener");
+});
+</script>
+</body>
+</html>
