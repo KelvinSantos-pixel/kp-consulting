@@ -324,7 +324,7 @@ a{text-underline-offset:4px}
   background:conic-gradient(from 225deg,var(--acc) 0 calc(var(--p,0)*270deg),rgba(255,255,255,.1) 0 270deg,transparent 0);
 }
 .knob::before{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--bg)}
-.tampa{position:absolute;inset:12px;border-radius:50%;transform:rotate(var(--a));transition:transform 600ms var(--ease-out);
+.tampa{position:absolute;inset:12px;border-radius:50%;transform:rotate(var(--a));transition:transform 300ms linear;
   background:radial-gradient(circle at 35% 30%,#3a4a78,#101a3a 70%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 14px -4px rgba(0,0,0,.7)}
 .tampa i{position:absolute;left:50%;top:7px;width:4px;height:16px;margin-left:-2px;border-radius:2px;background:#eef3ff}
 .knob:active{cursor:grabbing}
@@ -427,6 +427,17 @@ footer{padding-bottom:96px}
 @media (prefers-reduced-motion:no-preference){.palco .bar i{animation:cresce 700ms var(--ease-out) backwards}.palco .bar:nth-child(2) i{animation-delay:80ms}.palco .bar:nth-child(3) i{animation-delay:160ms}
 @keyframes cresce{from{width:0!important}}}
 
+
+/* simulador vivo: equalizador nos módulos e gráfico no painel */
+.eq{display:flex;align-items:flex-end;justify-content:center;gap:5px;height:110px;margin-top:auto;padding-top:14px;width:100%}
+.eq i{width:9px;border-radius:4px;height:calc(30% + var(--p,.3) * 70%);background:linear-gradient(in oklch 0deg,#3d6bff,#5cc8ff);transform-origin:bottom;opacity:.9}
+@media (prefers-reduced-motion:no-preference){.eq i{animation:eq calc(700ms + var(--j) * 90ms) ease-in-out infinite alternate;animation-delay:calc(var(--j) * -170ms)}
+@keyframes eq{0%{transform:scaleY(.25)}100%{transform:scaleY(1)}}}
+.modulo{padding-bottom:30px}
+.ao-vivo{width:100%;height:70px;display:block}
+.av-linha{fill:none;stroke:#5cc8ff;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.av-pt{fill:#ffd25c}
+
 /* movimento */
 @media (prefers-reduced-motion:no-preference){
  .rede path{stroke-dasharray:700;stroke-dashoffset:700;animation:traco 1.4s cubic-bezier(.16,1,.3,1) forwards}
@@ -501,10 +512,12 @@ footer{padding-bottom:96px}
   <h2>Quanto o WhatsApp custa pro seu negócio?</h2>
   <p class="sub">Gire os botões. A conta é sua: quanto tempo a equipe passa respondendo mensagem hoje.</p>
   <div class="rack">
-    <div class="painel-knobs"><div class="modulo"><span class="num">01</span><div class="knob" role="slider" tabindex="0" aria-label="Mensagens por dia" aria-valuemin="5" aria-valuemax="200" aria-valuenow="40" data-step="5" data-k="1"><span class="tampa"><i></i></span></div><output class="val">40</output><span class="rot">Mensagens por dia</span></div><div class="modulo"><span class="num">02</span><div class="knob" role="slider" tabindex="0" aria-label="Minutos por mensagem" aria-valuemin="1" aria-valuemax="10" aria-valuenow="3" data-step="1" data-k="2"><span class="tampa"><i></i></span></div><output class="val">3</output><span class="rot">Minutos por mensagem</span></div><div class="modulo"><span class="num">03</span><div class="knob" role="slider" tabindex="0" aria-label="Valor da hora (R$)" aria-valuemin="10" aria-valuemax="100" aria-valuenow="25" data-step="5" data-k="3"><span class="tampa"><i></i></span></div><output class="val">25</output><span class="rot">Valor da hora (R$)</span></div></div>
+    <div class="painel-knobs"><div class="modulo"><span class="num">01</span><div class="knob" role="slider" tabindex="0" aria-label="Mensagens por dia" aria-valuemin="5" aria-valuemax="200" aria-valuenow="40" data-step="5" data-k="1"><span class="tampa"><i></i></span></div><output class="val">40</output><span class="rot">Mensagens por dia</span><div class="eq" aria-hidden="true"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i><i style="--j:5"></i><i style="--j:6"></i><i style="--j:7"></i><i style="--j:8"></i></div></div><div class="modulo"><span class="num">02</span><div class="knob" role="slider" tabindex="0" aria-label="Minutos por mensagem" aria-valuemin="1" aria-valuemax="10" aria-valuenow="3" data-step="1" data-k="2"><span class="tampa"><i></i></span></div><output class="val">3</output><span class="rot">Minutos por mensagem</span><div class="eq" aria-hidden="true"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i><i style="--j:5"></i><i style="--j:6"></i><i style="--j:7"></i><i style="--j:8"></i></div></div><div class="modulo"><span class="num">03</span><div class="knob" role="slider" tabindex="0" aria-label="Valor da hora (R$)" aria-valuemin="10" aria-valuemax="100" aria-valuenow="25" data-step="5" data-k="3"><span class="tampa"><i></i></span></div><output class="val">25</output><span class="rot">Valor da hora (R$)</span><div class="eq" aria-hidden="true"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i><i style="--j:5"></i><i style="--j:6"></i><i style="--j:7"></i><i style="--j:8"></i></div></div></div>
     <div class="leitura" aria-live="polite">
       <p><b class="grande" data-out="h">44</b><span>horas por mês no WhatsApp</span></p>
       <p><b class="grande" data-out="r">R$ 1.100</b><span>é quanto esse tempo custa por mês</span></p>
+      
+      <svg class="ao-vivo" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="av" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5cc8ff" stop-opacity=".45"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></linearGradient></defs><path class="av-area" fill="url(#av)"/><polyline class="av-linha"/><circle class="av-pt" r="4"/></svg>
       <p class="mut nota-sim">Estimativa com 22 dias úteis. A Secretária com IA custa R$ 400/mês, mais o uso da API.</p>
       <a class="btn" data-plano="Secretária com IA (R$ 400/mês)" href="#contato">Quero tirar isso da equipe</a>
     </div>
@@ -670,10 +683,12 @@ footer{padding-bottom:96px}
   <h2>What does WhatsApp cost your business?</h2>
   <p class="sub">Turn the dials. It is your own math: how much time your team spends answering messages today.</p>
   <div class="rack">
-    <div class="painel-knobs"><div class="modulo"><span class="num">01</span><div class="knob" role="slider" tabindex="0" aria-label="Messages per day" aria-valuemin="5" aria-valuemax="200" aria-valuenow="40" data-step="5" data-k="1"><span class="tampa"><i></i></span></div><output class="val">40</output><span class="rot">Messages per day</span></div><div class="modulo"><span class="num">02</span><div class="knob" role="slider" tabindex="0" aria-label="Minutes per message" aria-valuemin="1" aria-valuemax="10" aria-valuenow="3" data-step="1" data-k="2"><span class="tampa"><i></i></span></div><output class="val">3</output><span class="rot">Minutes per message</span></div><div class="modulo"><span class="num">03</span><div class="knob" role="slider" tabindex="0" aria-label="Hourly value (R$)" aria-valuemin="10" aria-valuemax="100" aria-valuenow="25" data-step="5" data-k="3"><span class="tampa"><i></i></span></div><output class="val">25</output><span class="rot">Hourly value (R$)</span></div></div>
+    <div class="painel-knobs"><div class="modulo"><span class="num">01</span><div class="knob" role="slider" tabindex="0" aria-label="Messages per day" aria-valuemin="5" aria-valuemax="200" aria-valuenow="40" data-step="5" data-k="1"><span class="tampa"><i></i></span></div><output class="val">40</output><span class="rot">Messages per day</span><div class="eq" aria-hidden="true"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i><i style="--j:5"></i><i style="--j:6"></i><i style="--j:7"></i><i style="--j:8"></i></div></div><div class="modulo"><span class="num">02</span><div class="knob" role="slider" tabindex="0" aria-label="Minutes per message" aria-valuemin="1" aria-valuemax="10" aria-valuenow="3" data-step="1" data-k="2"><span class="tampa"><i></i></span></div><output class="val">3</output><span class="rot">Minutes per message</span><div class="eq" aria-hidden="true"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i><i style="--j:5"></i><i style="--j:6"></i><i style="--j:7"></i><i style="--j:8"></i></div></div><div class="modulo"><span class="num">03</span><div class="knob" role="slider" tabindex="0" aria-label="Hourly value (R$)" aria-valuemin="10" aria-valuemax="100" aria-valuenow="25" data-step="5" data-k="3"><span class="tampa"><i></i></span></div><output class="val">25</output><span class="rot">Hourly value (R$)</span><div class="eq" aria-hidden="true"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i><i style="--j:5"></i><i style="--j:6"></i><i style="--j:7"></i><i style="--j:8"></i></div></div></div>
     <div class="leitura" aria-live="polite">
       <p><b class="grande" data-out="h">44</b><span>hours a month on WhatsApp</span></p>
       <p><b class="grande" data-out="r">R$ 1.100</b><span>is what that time costs per month</span></p>
+      
+      <svg class="ao-vivo" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="av" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5cc8ff" stop-opacity=".45"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></linearGradient></defs><path class="av-area" fill="url(#av)"/><polyline class="av-linha"/><circle class="av-pt" r="4"/></svg>
       <p class="mut nota-sim">Estimate based on 22 working days. The AI assistant is R$ 400/month, plus API usage.</p>
       <a class="btn" data-plano="AI assistant (R$ 400/month)" href="#contato">Take this off my team</a>
     </div>
@@ -887,6 +902,7 @@ function knobSet(k, v) {
   k.setAttribute("aria-valuenow", v);
   k.setAttribute("aria-valuetext", String(v));
   k.style.setProperty("--p", p);
+  k.parentElement.style.setProperty("--p", p);
   k.style.setProperty("--a", (-135 + p * 270) + "deg");
   k.parentElement.querySelector(".val").textContent = v;
   calcular();
@@ -951,25 +967,43 @@ area.addEventListener("keydown", e => {
 });
 
 /* movimento sozinho: simulador gira enquanto ninguém mexe; painel de exemplo muda os dados */
-let mexeu = false;
-["pointerdown","keydown","wheel"].forEach(t => area.addEventListener(t, e => { if (e.target.closest(".knob, .demo")) mexeu = true; }, {passive: true}));
+let mexeu = false, ultimoToque = -1e9;
+["pointerdown","keydown","wheel"].forEach(t => area.addEventListener(t, e => { if (e.target.closest(".knob, .demo")) { ultimoToque = performance.now(); } }, {passive: true}));
+const pausado = () => performance.now() - ultimoToque < 6000 || arraste;
 const naTela = new Set();
-const olho = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? naTela.add(e.target.id || e.target.className) : naTela.delete(e.target.id || e.target.className)), {threshold: .3}) : null;
+const olho = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? naTela.add(e.target.id || e.target.className) : naTela.delete(e.target.id || e.target.className)), {threshold: .2}) : null;
 function vigiar() { if (!olho) return; olho.disconnect(); naTela.clear(); ["#simulador", ".demo"].forEach(q => { const el = area.querySelector(q); if (el) olho.observe(el); }); }
-const roteiro = [[40,3,25],[80,4,30],[120,3,35],[60,5,25],[150,2,40],[40,3,25]];
-let passoSim = 0;
+/* botões giram sozinhos, sobem e descem sem parar (ondas lentas) */
+const ondas = [[40, 150, .00031, 0], [2, 7, .00023, 1.7], [20, 60, .00017, 3.1]];
+const historico = Array(40).fill(0);
+let ultimoQuadro = 0;
+function vivo(t) {
+  requestAnimationFrame(vivo);
+  if (document.hidden || matchMedia("(prefers-reduced-motion: reduce)").matches || !naTela.has("simulador")) return;
+  if (t - ultimoQuadro < 50) return; ultimoQuadro = t;
+  if (!pausado()) ondas.forEach(([mn, mx, w, f], i) => {
+    const k = area.querySelector(`.knob[data-k="${i + 1}"]`); if (!k) return;
+    const v = mn + (mx - mn) * (0.5 + 0.5 * Math.sin(t * w + f));
+    const st = +k.dataset.step, alvo = Math.round(v / st) * st;
+    if (alvo !== +k.getAttribute("aria-valuenow")) knobSet(k, alvo);
+  });
+  const g = area.querySelector(".ao-vivo"); if (!g) return;
+  const r = area.querySelector('[data-out="r"]'), val = r ? r._v || 0 : 0;
+  historico.push(val + Math.sin(t * .004) * val * .04); historico.shift();
+  const mx = Math.max(...historico, 1), mn = Math.min(...historico);
+  const pts = historico.map((v, i) => [i * 300 / (historico.length - 1), 62 - (v - mn) / ((mx - mn) || 1) * 52]);
+  g.querySelector(".av-linha").setAttribute("points", pts.map(p => p.map(n => n.toFixed(1)).join(",")).join(" "));
+  g.querySelector(".av-area").setAttribute("d", "M" + pts.map(p => p.map(n => n.toFixed(1)).join(" ")).join(" L") + " L300 70 L0 70Z");
+  const u = pts[pts.length - 1]; const c = g.querySelector(".av-pt"); c.setAttribute("cx", u[0] - 4); c.setAttribute("cy", u[1]);
+}
+requestAnimationFrame(vivo);
 setInterval(() => {
-  if (mexeu || document.hidden || matchMedia("(prefers-reduced-motion: reduce)").matches || !naTela.has("simulador")) return;
-  passoSim = (passoSim + 1) % roteiro.length;
-  roteiro[passoSim].forEach((v, i) => { const k = area.querySelector(`.knob[data-k="${i + 1}"]`); if (k) knobSet(k, v); });
-}, 2600);
-setInterval(() => {
-  if (mexeu || document.hidden || matchMedia("(prefers-reduced-motion: reduce)").matches || !naTela.has("demo")) return;
+  if (pausado() || document.hidden || matchMedia("(prefers-reduced-motion: reduce)").matches || !naTela.has("demo")) return;
   if (estado.aba === 1) {
     DEMO[atual].periodos.forEach(p => p[1].forEach(b => { b[1] = Math.max(25, Math.min(95, b[1] + Math.round((Math.random() - .5) * 30))); }));
     desenhar();
   } else { estado.op = (estado.op + 1) % (estado.aba === 0 ? DEMO[atual].chat.length : DEMO[atual].filtros.length); desenhar(); }
-}, 3200);
+}, 2000);
 mostrar("pt");
 </script>
 </body>
