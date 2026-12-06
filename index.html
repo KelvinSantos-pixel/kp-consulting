@@ -94,7 +94,9 @@ h1{font-size:clamp(2.4rem,5.4vw,4.1rem);line-height:1.04;letter-spacing:-.025em;
 
 /* seções */
 section{padding:84px 0;scroll-margin-top:64px}
-section.w{padding-left:22px;padding-right:22px}
+section.w{padding:84px 22px}
+section.w.hero{padding:72px 22px 80px}
+#privacidade.w{padding-top:40px}
 [id]{scroll-margin-top:72px}
 .alt{background:var(--bg2);border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)}
 h2{font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.12;letter-spacing:-.015em;margin-bottom:14px}
@@ -228,6 +230,55 @@ footer{background:rgba(0,4,18,.5)}
 :focus-visible{outline-color:#a9e2ff}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.card,.plano,.palco,.rota li,.perfil,form,header{background:#0c1a40}}
 
+
+/* ===== Impeccable: piso de qualidade ===== */
+@font-face{font-family:"Sora";src:url("fontes/sora.woff2") format("woff2");font-weight:100 800;font-display:swap}
+:root{--display:"Sora","Segoe UI",system-ui,sans-serif;
+  --brilho:inset 0 1px 0 rgba(255,255,255,.42),inset 0 -6px 14px rgba(92,200,255,.10),inset 0 0 0 1px rgba(255,255,255,.05);
+  --sombra:0 14px 32px -10px rgba(0,3,18,.65),0 3px 8px rgba(0,3,18,.35)}
+h1,h2,h3,.btn,summary,.preco,.produtos dt,.rota b,.rota li::before{font-family:var(--display)}
+h1{font-weight:700;letter-spacing:-.035em;font-size:clamp(2.3rem,5vw,3.9rem)}
+h2{font-weight:650;letter-spacing:-.025em}
+h3{font-weight:600;letter-spacing:-.01em}
+section h2{margin-top:0}
+.acc{background:none;-webkit-text-fill-color:currentColor;color:var(--acc);font-weight:800}
+.preco{background:none;color:var(--ink);-webkit-text-fill-color:currentColor;font-weight:700;font-variant-numeric:tabular-nums}
+.preco small{-webkit-text-fill-color:currentColor;color:var(--mut)}
+.tag{display:none}
+/* sem halos coloridos: só sombras com deslocamento */
+.btn{box-shadow:var(--brilho),var(--sombra)}
+.btn:hover{box-shadow:var(--brilho),0 18px 36px -10px rgba(0,3,18,.7),0 4px 10px rgba(0,3,18,.35)}
+.btn.sec:hover{box-shadow:var(--brilho),var(--sombra)}
+.plano.destaque{box-shadow:var(--brilho),var(--sombra)}
+.rota li::before{box-shadow:none}
+.bar i{box-shadow:none}
+/* sem barra lateral/superior em caixa arredondada: borda inteira tingida */
+.card::before{display:none}
+.card{border-color:color-mix(in oklch,var(--c,var(--acc)) 45%,rgba(255,255,255,.1))}
+/* serviços em lista, não em cartões iguais */
+.servicos .grade{display:grid;grid-template-columns:1fr;gap:0}
+.servicos .card{background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;border-top:1px solid rgba(255,255,255,.12);border-radius:0;padding:26px 0;display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:6px 40px}
+.servicos .card h3{margin:0;display:flex;align-items:center;gap:12px}
+.servicos .card h3::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--c,var(--acc))}
+.servicos .card .mut{margin:0}
+.servicos .card .mais{grid-column:2}
+@media (max-width:760px){.servicos .card{grid-template-columns:1fr}.servicos .card .mais{grid-column:1}}
+/* ícone de check desenhado (SVG), no lugar de caractere */
+.selo span::before,.plano li::before,.seg li::before{content:"";display:inline-block;width:16px;height:16px;background:var(--green);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat}
+.selo span::before{vertical-align:-3px;margin-right:6px}
+.plano li::before,.seg li::before{top:.62em;left:0}
+.plano li,.seg li{padding-left:26px}
+.plano li::before{top:11px}.seg li::before{top:10px}
+/* superfícies do navegador */
+html{scrollbar-color:rgba(160,200,255,.35) #050d24}
+::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#050d24}::-webkit-scrollbar-thumb{background:rgba(160,200,255,.3);border-radius:10px;border:2px solid #050d24}
+input,textarea{caret-color:var(--acc)}
+.produtos dd,.bar{font-variant-numeric:tabular-nums}
+a{text-underline-offset:4px}
+.plano .btn{padding:14px 16px;font-size:1rem;white-space:nowrap}
+
 /* movimento */
 @media (prefers-reduced-motion:no-preference){
  .rede path{stroke-dasharray:700;stroke-dashoffset:700;animation:traco 1.4s cubic-bezier(.16,1,.3,1) forwards}
@@ -248,13 +299,12 @@ footer{background:rgba(0,4,18,.5)}
   </nav>
 </header>
 <main id="topo">
-<section class="w hero" style="padding-top:72px">
+<section class="w hero">
   <div>
-    <span class="tag">Dados · sistemas · IA · Contagem/MG</span>
     <h1>Menos planilha solta. Mais <span class="acc">controle</span> do seu negócio.</h1>
     <p>Secretária com IA no WhatsApp, painéis de vendas e sistemas sob medida para pequenos negócios organizarem o atendimento, enxergarem os números e encontrarem novos clientes.</p>
     <div class="acoes"><a class="btn" href="#precos">Ver preços</a><a class="btn sec" href="#contato">Pedir um orçamento</a></div>
-    <div class="selo"><span>Secretária com IA por R$ 400/mês</span><span>Sem taxa de implantação</span><span>Proposta por escrito</span></div>
+    <div class="selo"><span>Secretária com IA por R$ 400/mês</span><span>Sem taxa de implantação, API inclusa</span><span>Proposta por escrito</span></div>
   </div>
   <svg class="rede" viewBox="0 0 520 440" role="img" aria-label="Mapa: atendimento, números, sistemas, novos clientes, mercado e finanças passam pela estação seu negócio">
     <path stroke="#5cc8ff" d="M30 60H150L254 164V220"/>
@@ -269,18 +319,16 @@ footer{background:rgba(0,4,18,.5)}
 </section>
 
 <section class="alt"><div class="w">
-  <span class="tag">O problema</span>
   <h2>Isso acontece aí?</h2>
   <p class="sub">Três sinais de que o negócio está dependendo de memória e planilha.</p>
   <div class="grade">
-    <div class="card" style="--c:var(--acc)"><h3>Mensagem sem resposta</h3><p class="mut">O cliente chama no WhatsApp e o recado se perde.</p><a class="ver" href="#atendimento">Ver Secretária com IA →</a></div>
-    <div class="card" style="--c:var(--blue)"><h3>Número que ninguém sabe</h3><p class="mut">Para saber quanto vendeu, alguém precisa montar uma planilha.</p><a class="ver" href="#numeros">Ver painéis →</a></div>
-    <div class="card" style="--c:var(--yellow)"><h3>Prazo esquecido</h3><p class="mut">Tarefas e reuniões dependem da memória de uma pessoa.</p><a class="ver" href="#atendimento">Ver Secretária com IA →</a></div>
+    <div class="card" style="--c:var(--acc)"><h3>Mensagem sem resposta</h3><p class="mut">O cliente chama no WhatsApp e o recado se perde.</p><a class="ver" href="#atendimento">Ver Secretária com IA</a></div>
+    <div class="card" style="--c:var(--blue)"><h3>Número que ninguém sabe</h3><p class="mut">Para saber quanto vendeu, alguém precisa montar uma planilha.</p><a class="ver" href="#numeros">Ver painéis</a></div>
+    <div class="card" style="--c:var(--yellow)"><h3>Prazo esquecido</h3><p class="mut">Tarefas e reuniões dependem da memória de uma pessoa.</p><a class="ver" href="#atendimento">Ver Secretária com IA</a></div>
   </div>
 </div></section>
 
 <section class="w servicos" id="servicos">
-  <span class="tag">Serviços</span>
   <h2>Seis serviços, um objetivo: seu negócio</h2>
   <p class="sub">Comece por um e adicione os outros quando fizer sentido.</p>
   <div class="grade">
@@ -295,27 +343,24 @@ footer{background:rgba(0,4,18,.5)}
 </section>
 
 <section class="alt" id="precos"><div class="w">
-  <span class="tag">Preços</span>
   <h2>Preço claro, sem surpresa</h2>
   <p class="sub">Você sabe quanto vai investir antes da primeira conversa.</p>
   <div class="precos">
-    <div class="plano destaque"><span class="fita">Mais procurado</span><h3>Secretária com IA</h3><p class="mut">Assistente no WhatsApp para agenda, tarefas e recados.</p><p class="de">&nbsp;</p><p class="preco">R$ 400<small>/mês</small></p><p class="obs">Sem taxa de implantação</p><ul><li>Configurada com sua agenda e suas regras</li><li>Organiza tarefas e lembra prazos</li><li>Encaminha recados para a pessoa certa</li><li>Você começa a pagar só a mensalidade</li></ul><a class="btn" data-plano="Secretária com IA (R$ 400/mês)" href="#contato">Quero a secretária</a></div>
+    <div class="plano destaque"><span class="fita">Mais procurado</span><h3>Secretária com IA</h3><p class="mut">Assistente no WhatsApp para agenda, tarefas e recados.</p><p class="de">&nbsp;</p><p class="preco">R$ 400<small>/mês</small></p><p class="obs">Sem taxa de implantação · API inclusa</p><ul><li>Configurada com sua agenda e suas regras</li><li>Organiza tarefas e lembra prazos</li><li>Encaminha recados para a pessoa certa</li><li>Custos de API inclusos na mensalidade</li></ul><a class="btn" data-plano="Secretária com IA (R$ 400/mês)" href="#contato">Quero a secretária</a></div>
     <div class="plano"><h3>Painel de vendas e financeiro</h3><p class="mut">Seus números em um só lugar, em Power BI ou web.</p><p class="de">a partir de</p><p class="preco">R$ 1.500</p><p class="obs">Pagamento único por painel</p><ul><li>Feito a partir das suas planilhas ou do seu sistema</li><li>Indicadores combinados com você</li><li>Explicação de como ler cada indicador</li></ul><a class="btn sec" data-plano="Painel de vendas e financeiro (a partir de R$ 1.500)" href="#contato">Quero um painel</a></div>
     <div class="plano"><h3>Captação de leads</h3><p class="mut">Empresas do ramo e da cidade que você quer atender.</p><p class="de">a partir de</p><p class="preco">R$ 300</p><p class="obs">Por lista</p><ul><li>Filtro por ramo de atividade e cidade</li><li>Contatos públicos em planilha organizada</li><li>Pronta para a equipe de vendas usar</li></ul><a class="btn sec" data-plano="Captação de leads (a partir de R$ 300)" href="#contato">Quero uma lista</a></div>
     <div class="plano"><h3>Projetos sob medida</h3><p class="mut">Sistemas de gestão, criação de SaaS, inteligência de mercado e planejamento financeiro.</p><p class="de">&nbsp;</p><p class="preco" style="font-size:1.8rem">Sob orçamento</p><p class="obs">Valor fechado antes de começar</p><ul><li>Conversa inicial para entender o problema</li><li>Escopo, prazo e valor por escrito</li><li>Entrega em etapas, com testes</li></ul><a class="btn sec" data-plano="Projeto sob medida" href="#contato">Pedir proposta</a></div>
   </div>
-  <p class="nota-preco">Valores “a partir de” variam conforme o volume de dados e o escopo; o valor final vem na proposta por escrito. Custos de terceiros, se houver, são informados antes.</p>
+  <p class="nota-preco">Valores “a partir de” variam conforme o volume de dados e o escopo; o valor final vem na proposta por escrito.</p>
 </div></section>
 
 <section class="w" id="experimente">
-  <span class="tag">Exemplos</span>
   <h2>Experimente</h2>
   <p class="sub">Clique em uma opção e veja o que acontece. Dados fictícios.</p>
   <div class="demo"></div>
 </section>
 
 <section class="alt" id="produtos"><div class="w">
-  <span class="tag">Portfólio</span>
   <h2>Produtos que criamos</h2>
   <p class="sub">Ferramentas que já desenvolvemos e adaptamos ao seu negócio.</p>
   <dl class="produtos">
@@ -331,7 +376,6 @@ footer{background:rgba(0,4,18,.5)}
 </div></section>
 
 <section class="w" id="como-funciona">
-  <span class="tag">Processo</span>
   <h2>Como funciona</h2>
   <p class="sub">Do primeiro contato à entrega, sem surpresa.</p>
   <ol class="rota">
@@ -344,7 +388,6 @@ footer{background:rgba(0,4,18,.5)}
 
 <section class="alt" id="quem"><div class="w quem">
   <div>
-    <span class="tag">Quem somos</span>
     <h2>Dados para quem toca o negócio</h2>
     <p>A <b>K&amp;P Consulting</b> é uma consultoria de dados, sistemas e automação com IA, de Contagem/MG. Ajudamos pequenos negócios a sair das planilhas soltas: organizar o atendimento, enxergar os números e decidir com mais segurança.</p>
     <p class="mut">Começamos entendendo o problema, entregamos em etapas com testes e aproveitamos o sistema que você já usa sempre que ele permitir.</p>
@@ -352,7 +395,6 @@ footer{background:rgba(0,4,18,.5)}
     <ul class="seg"><li>Usamos somente os dados necessários para o serviço.</li><li>O acesso fica limitado a quem precisa.</li><li>Não vendemos nem compartilhamos seus dados sem autorização.</li><li>Seguimos a LGPD e combinamos por escrito como os dados são guardados e apagados.</li></ul>
   </div>
   <div class="perfil">
-    <span class="tag">Quem está à frente</span>
     <h3>Kelvin Santos</h3>
     <p class="mut">Analista de Inteligência de Mercado e BI. Trabalha com dados desde 2020, com passagens por consultoria, logística e indústria. Pós-graduação em Data Science em andamento.</p>
     <a class="btn lk" href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>Ver perfil no LinkedIn</a>
@@ -360,16 +402,15 @@ footer{background:rgba(0,4,18,.5)}
 </div></section>
 
 <section class="w">
-  <span class="tag">Dúvidas</span>
   <h2>Perguntas frequentes</h2>
   <details class="faq"><summary>Quanto custa?</summary><p>A Secretária com IA custa R$ 400 por mês, sem taxa de implantação. Painéis começam em R$ 1.500 e listas de leads em R$ 300. Sistemas e projetos sob medida têm valor fechado na proposta, antes de qualquer trabalho.</p></details>
-  <details class="faq"><summary>Tem taxa de implantação na secretária?</summary><p>Não. Você paga só a mensalidade de R$ 400.</p></details>
+  <details class="faq"><summary>Tem taxa de implantação na secretária?</summary><p>Não. Você paga só a mensalidade de R$ 400, com os custos de API já inclusos.</p></details>
   <details class="faq"><summary>Qual o prazo?</summary><p>É definido na proposta, conforme o tamanho do projeto.</p></details>
   <details class="faq"><summary>Preciso trocar meu sistema atual?</summary><p>Não. Se o seu sistema tiver API (uma porta de integração), nossas soluções se conectam a ele e funcionam como um braço do que você já usa. Sem API, avaliamos juntos outra forma de aproveitar os dados.</p></details>
 </section>
 
 <section class="alt" id="contato"><div class="w contato">
-  <div><span class="tag">Contato</span><h2>Fale com a gente</h2><p class="mut">Conte o que está atrapalhando o seu dia. A conversa começa pelo problema, não pela ferramenta.</p><ol class="passos"><li>Você descreve o que precisa.</li><li>Conversamos para entender o processo.</li><li>Você recebe a proposta por escrito.</li></ol><p class="direto"><b>WhatsApp</b>(31) 9 8917-6050</p><p class="direto"><b>E-mail</b><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></p><p class="direto"><b>LinkedIn</b><a href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener">linkedin.com/in/kelvinkaiosantos</a></p></div>
+  <div><h2>Fale com a gente</h2><p class="mut">Conte o que está atrapalhando o seu dia. A conversa começa pelo problema, não pela ferramenta.</p><ol class="passos"><li>Você descreve o que precisa.</li><li>Conversamos para entender o processo.</li><li>Você recebe a proposta por escrito.</li></ol><p class="direto"><b>WhatsApp</b>(31) 9 8917-6050</p><p class="direto"><b>E-mail</b><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></p><p class="direto"><b>LinkedIn</b><a href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener">linkedin.com/in/kelvinkaiosantos</a></p></div>
   <form id="f">
     <label>Seu nome<input name="nome" placeholder="Como podemos te chamar?" autocomplete="name" required></label>
     <label>Empresa (opcional)<input name="empresa" placeholder="Nome da empresa" autocomplete="organization"></label>
@@ -409,13 +450,12 @@ footer{background:rgba(0,4,18,.5)}
   </nav>
 </header>
 <main id="topo">
-<section class="w hero" style="padding-top:72px">
+<section class="w hero">
   <div>
-    <span class="tag">Data · systems · AI · Contagem, Brazil</span>
     <h1>Fewer scattered spreadsheets. More <span class="acc">control</span> of your business.</h1>
     <p>A WhatsApp AI assistant, sales dashboards and custom systems that help small businesses organize customer service, see their numbers and find new customers.</p>
     <div class="acoes"><a class="btn" href="#precos">See pricing</a><a class="btn sec" href="#contato">Request a quote</a></div>
-    <div class="selo"><span>AI assistant for R$ 400/month</span><span>No setup fee</span><span>Written proposal</span></div>
+    <div class="selo"><span>AI assistant for R$ 400/month</span><span>No setup fee, API included</span><span>Written proposal</span></div>
   </div>
   <svg class="rede" viewBox="0 0 520 440" role="img" aria-label="Map: service, numbers, systems, new customers, market and finance all pass through the station Your business">
     <path stroke="#5cc8ff" d="M30 60H150L254 164V220"/>
@@ -430,18 +470,16 @@ footer{background:rgba(0,4,18,.5)}
 </section>
 
 <section class="alt"><div class="w">
-  <span class="tag">The problem</span>
   <h2>Does this happen to you?</h2>
   <p class="sub">Three signs your business depends on memory and spreadsheets.</p>
   <div class="grade">
-    <div class="card" style="--c:var(--acc)"><h3>Unanswered messages</h3><p class="mut">A customer writes on WhatsApp and the message gets lost.</p><a class="ver" href="#atendimento">See AI assistant →</a></div>
-    <div class="card" style="--c:var(--blue)"><h3>Numbers nobody knows</h3><p class="mut">To know how much you sold, someone has to build a spreadsheet.</p><a class="ver" href="#numeros">See dashboards →</a></div>
-    <div class="card" style="--c:var(--yellow)"><h3>Missed deadlines</h3><p class="mut">Tasks and meetings depend on one person's memory.</p><a class="ver" href="#atendimento">See AI assistant →</a></div>
+    <div class="card" style="--c:var(--acc)"><h3>Unanswered messages</h3><p class="mut">A customer writes on WhatsApp and the message gets lost.</p><a class="ver" href="#atendimento">See AI assistant</a></div>
+    <div class="card" style="--c:var(--blue)"><h3>Numbers nobody knows</h3><p class="mut">To know how much you sold, someone has to build a spreadsheet.</p><a class="ver" href="#numeros">See dashboards</a></div>
+    <div class="card" style="--c:var(--yellow)"><h3>Missed deadlines</h3><p class="mut">Tasks and meetings depend on one person's memory.</p><a class="ver" href="#atendimento">See AI assistant</a></div>
   </div>
 </div></section>
 
 <section class="w servicos" id="servicos">
-  <span class="tag">Services</span>
   <h2>Six services, one goal: your business</h2>
   <p class="sub">Start with one and add the others when it makes sense.</p>
   <div class="grade">
@@ -456,27 +494,24 @@ footer{background:rgba(0,4,18,.5)}
 </section>
 
 <section class="alt" id="precos"><div class="w">
-  <span class="tag">Pricing</span>
   <h2>Clear pricing, no surprises</h2>
   <p class="sub">You know what you will invest before the first conversation.</p>
   <div class="precos">
-    <div class="plano destaque"><span class="fita">Most popular</span><h3>AI assistant</h3><p class="mut">A WhatsApp assistant for calendar, tasks and messages.</p><p class="de">&nbsp;</p><p class="preco">R$ 400<small>/month</small></p><p class="obs">No setup fee</p><ul><li>Set up with your calendar and rules</li><li>Organizes tasks and reminds you of deadlines</li><li>Passes messages to the right person</li><li>You only pay the monthly fee</li></ul><a class="btn" data-plano="AI assistant (R$ 400/month)" href="#contato">I want the assistant</a></div>
+    <div class="plano destaque"><span class="fita">Most popular</span><h3>AI assistant</h3><p class="mut">A WhatsApp assistant for calendar, tasks and messages.</p><p class="de">&nbsp;</p><p class="preco">R$ 400<small>/month</small></p><p class="obs">No setup fee · API included</p><ul><li>Set up with your calendar and rules</li><li>Organizes tasks and reminds you of deadlines</li><li>Passes messages to the right person</li><li>API costs included in the monthly fee</li></ul><a class="btn" data-plano="AI assistant (R$ 400/month)" href="#contato">I want the assistant</a></div>
     <div class="plano"><h3>Sales and financial dashboard</h3><p class="mut">Your numbers in one place, in Power BI or on the web.</p><p class="de">from</p><p class="preco">R$ 1,500</p><p class="obs">One-time payment per dashboard</p><ul><li>Built from your spreadsheets or system</li><li>Indicators agreed with you</li><li>Explanation of how to read each one</li></ul><a class="btn sec" data-plano="Sales and financial dashboard (from R$ 1,500)" href="#contato">I want a dashboard</a></div>
     <div class="plano"><h3>Lead generation</h3><p class="mut">Companies in the industry and city you want to serve.</p><p class="de">from</p><p class="preco">R$ 300</p><p class="obs">Per list</p><ul><li>Filtered by industry and city</li><li>Public contacts in an organized spreadsheet</li><li>Ready for your sales team</li></ul><a class="btn sec" data-plano="Lead generation (from R$ 300)" href="#contato">I want a list</a></div>
     <div class="plano"><h3>Custom projects</h3><p class="mut">Management systems, SaaS development, market intelligence and financial planning.</p><p class="de">&nbsp;</p><p class="preco" style="font-size:1.8rem">Quote on request</p><p class="obs">Fixed price before we start</p><ul><li>A first conversation to understand the problem</li><li>Scope, timeline and price in writing</li><li>Delivered in stages, with testing</li></ul><a class="btn sec" data-plano="Custom project" href="#contato">Request a proposal</a></div>
   </div>
-  <p class="nota-preco">“From” prices vary with data volume and scope; the final price is in the written proposal. Any third-party costs are disclosed upfront.</p>
+  <p class="nota-preco">“From” prices vary with data volume and scope; the final price is in the written proposal.</p>
 </div></section>
 
 <section class="w" id="experimente">
-  <span class="tag">Examples</span>
   <h2>Try it</h2>
   <p class="sub">Click an option and see what happens. Made-up data.</p>
   <div class="demo"></div>
 </section>
 
 <section class="alt" id="produtos"><div class="w">
-  <span class="tag">Portfolio</span>
   <h2>Products we have built</h2>
   <p class="sub">Tools we have developed and adapt to your business.</p>
   <dl class="produtos">
@@ -492,7 +527,6 @@ footer{background:rgba(0,4,18,.5)}
 </div></section>
 
 <section class="w" id="como-funciona">
-  <span class="tag">Process</span>
   <h2>How it works</h2>
   <p class="sub">From first contact to delivery, with no surprises.</p>
   <ol class="rota">
@@ -505,7 +539,6 @@ footer{background:rgba(0,4,18,.5)}
 
 <section class="alt" id="quem"><div class="w quem">
   <div>
-    <span class="tag">About</span>
     <h2>Data for the people who run the business</h2>
     <p><b>K&amp;P Consulting</b> is a data, systems and AI automation consultancy based in Contagem, Brazil. We help small businesses move past scattered spreadsheets: organize customer service, see their numbers and decide with more confidence.</p>
     <p class="mut">We start by understanding the problem, deliver in tested stages and build on the system you already use whenever it allows.</p>
@@ -513,7 +546,6 @@ footer{background:rgba(0,4,18,.5)}
     <ul class="seg"><li>We use only the data the service needs.</li><li>Access is limited to those who need it.</li><li>We do not sell or share your data without permission.</li><li>We follow Brazil's data protection law (LGPD) and agree in writing how data is stored and deleted.</li></ul>
   </div>
   <div class="perfil">
-    <span class="tag">Who leads it</span>
     <h3>Kelvin Santos</h3>
     <p class="mut">Market Intelligence and BI analyst, working with data since 2020, with experience in consulting, logistics and manufacturing. Postgraduate studies in Data Science in progress.</p>
     <a class="btn lk" href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>View LinkedIn profile</a>
@@ -521,16 +553,15 @@ footer{background:rgba(0,4,18,.5)}
 </div></section>
 
 <section class="w">
-  <span class="tag">FAQ</span>
   <h2>Frequently asked questions</h2>
   <details class="faq"><summary>How much does it cost?</summary><p>The AI assistant is R$ 400 per month, with no setup fee. Dashboards start at R$ 1,500 and lead lists at R$ 300. Systems and custom projects have a fixed price in the proposal, before any work starts.</p></details>
-  <details class="faq"><summary>Is there a setup fee for the assistant?</summary><p>No. You only pay the R$ 400 monthly fee.</p></details>
+  <details class="faq"><summary>Is there a setup fee for the assistant?</summary><p>No. You only pay the R$ 400 monthly fee, with API costs already included.</p></details>
   <details class="faq"><summary>How long does it take?</summary><p>The timeline is set in the proposal, according to the size of the project.</p></details>
   <details class="faq"><summary>Do I need to replace my current system?</summary><p>No. If your system has an API (an integration door), our solutions connect to it and work as an extension of what you already use. Without an API, we look together for another way to use your data.</p></details>
 </section>
 
 <section class="alt" id="contato"><div class="w contato">
-  <div><span class="tag">Contact</span><h2>Talk to us</h2><p class="mut">Tell us what is getting in the way of your day. We start with the problem, not the tool.</p><ol class="passos"><li>You describe what you need.</li><li>We talk to understand the process.</li><li>You get a written proposal.</li></ol><p class="direto"><b>WhatsApp</b>+55 (31) 9 8917-6050</p><p class="direto"><b>Email</b><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></p><p class="direto"><b>LinkedIn</b><a href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener">linkedin.com/in/kelvinkaiosantos</a></p></div>
+  <div><h2>Talk to us</h2><p class="mut">Tell us what is getting in the way of your day. We start with the problem, not the tool.</p><ol class="passos"><li>You describe what you need.</li><li>We talk to understand the process.</li><li>You get a written proposal.</li></ol><p class="direto"><b>WhatsApp</b>+55 (31) 9 8917-6050</p><p class="direto"><b>Email</b><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></p><p class="direto"><b>LinkedIn</b><a href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener">linkedin.com/in/kelvinkaiosantos</a></p></div>
   <form id="f">
     <label>Your name<input name="nome" placeholder="What should we call you?" autocomplete="name" required></label>
     <label>Company (optional)<input name="empresa" placeholder="Company name" autocomplete="organization"></label>
@@ -647,19 +678,7 @@ area.addEventListener("click", e => {
   if ("aba" in b.dataset) { estado.aba = +b.dataset.aba; estado.op = 0; desenhar(`[data-aba="${estado.aba}"]`); }
   else { estado.op = +b.dataset.op; desenhar(`[data-op="${estado.op}"]`); }
 });
-function animar() {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
-  const alvos = area.querySelectorAll("main section:not(.hero) h2, .card, .plano, .produtos > div, .rota li, details.faq, .contato > *, .perfil, .integra, .demo");
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
-  }), {threshold: .1, rootMargin: "0px 0px -5% 0px"});
-  alvos.forEach((el, i) => {
-    el.classList.remove("in");
-    el.classList.add("rev");
-    el.style.setProperty("--d", (i % 4) * 70 + "ms");
-    io.observe(el);
-  });
-}
+function animar() {}
 mostrar("pt");
 </script>
 </body>
