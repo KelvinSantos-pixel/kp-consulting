@@ -324,10 +324,11 @@ a{text-underline-offset:4px}
   background:conic-gradient(from 225deg,var(--acc) 0 calc(var(--p,0)*270deg),rgba(255,255,255,.1) 0 270deg,transparent 0);
 }
 .knob::before{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--bg)}
-.tampa{position:absolute;inset:12px;border-radius:50%;transform:rotate(var(--a));transition:transform 120ms var(--ease-out);
+.tampa{position:absolute;inset:12px;border-radius:50%;transform:rotate(var(--a));transition:transform 600ms var(--ease-out);
   background:radial-gradient(circle at 35% 30%,#3a4a78,#101a3a 70%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 14px -4px rgba(0,0,0,.7)}
 .tampa i{position:absolute;left:50%;top:7px;width:4px;height:16px;margin-left:-2px;border-radius:2px;background:#eef3ff}
 .knob:active{cursor:grabbing}
+.knob:active .tampa{transition-duration:60ms}
 .knob:focus-visible{outline:3px solid #a9e2ff;outline-offset:4px}
 .val{font:700 1.6rem var(--display);font-variant-numeric:tabular-nums}
 .rot{color:var(--mut);font-size:.9rem;text-align:center}
@@ -802,6 +803,7 @@ function mostrar(lang) {
   iniciarKnobs();
   prepararZap();
   contarPrecos();
+  vigiar();
   area.querySelector("#zap").href = url(TXT[lang].oi);
 }
 area.addEventListener("click", e => {
@@ -947,6 +949,27 @@ area.addEventListener("keydown", e => {
   else if (e.key === "Home") { e.preventDefault(); knobSet(k, -Infinity); }
   else if (e.key === "End") { e.preventDefault(); knobSet(k, Infinity); }
 });
+
+/* movimento sozinho: simulador gira enquanto ninguém mexe; painel de exemplo muda os dados */
+let mexeu = false;
+["pointerdown","keydown","wheel"].forEach(t => area.addEventListener(t, e => { if (e.target.closest(".knob, .demo")) mexeu = true; }, {passive: true}));
+const naTela = new Set();
+const olho = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? naTela.add(e.target.id || e.target.className) : naTela.delete(e.target.id || e.target.className)), {threshold: .3}) : null;
+function vigiar() { if (!olho) return; olho.disconnect(); naTela.clear(); ["#simulador", ".demo"].forEach(q => { const el = area.querySelector(q); if (el) olho.observe(el); }); }
+const roteiro = [[40,3,25],[80,4,30],[120,3,35],[60,5,25],[150,2,40],[40,3,25]];
+let passoSim = 0;
+setInterval(() => {
+  if (mexeu || document.hidden || matchMedia("(prefers-reduced-motion: reduce)").matches || !naTela.has("simulador")) return;
+  passoSim = (passoSim + 1) % roteiro.length;
+  roteiro[passoSim].forEach((v, i) => { const k = area.querySelector(`.knob[data-k="${i + 1}"]`); if (k) knobSet(k, v); });
+}, 2600);
+setInterval(() => {
+  if (mexeu || document.hidden || matchMedia("(prefers-reduced-motion: reduce)").matches || !naTela.has("demo")) return;
+  if (estado.aba === 1) {
+    DEMO[atual].periodos.forEach(p => p[1].forEach(b => { b[1] = Math.max(25, Math.min(95, b[1] + Math.round((Math.random() - .5) * 30))); }));
+    desenhar();
+  } else { estado.op = (estado.op + 1) % (estado.aba === 0 ? DEMO[atual].chat.length : DEMO[atual].filtros.length); desenhar(); }
+}, 3200);
 mostrar("pt");
 </script>
 </body>
