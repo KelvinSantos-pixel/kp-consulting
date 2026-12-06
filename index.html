@@ -307,6 +307,44 @@ a{text-underline-offset:4px}
 }
 @media (prefers-reduced-motion:reduce){.rede .pulso{display:none}.btn,.card,.plano{transition:none}}
 
+
+/* ===== Interativo: rack de módulos com botões giratórios (referência do reel) ===== */
+.rack{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:stretch}
+.painel-knobs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.modulo{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 14px 20px;border-radius:var(--r);
+  background:var(--vidro);border:1px solid rgba(255,255,255,.14);box-shadow:var(--brilho),var(--sombra);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.modulo::before,.modulo::after{content:"";position:absolute;top:10px;width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.18);box-shadow:inset 0 1px 1px rgba(0,0,0,.5)}
+.modulo::before{left:10px}.modulo::after{right:10px}
+.num{position:absolute;top:6px;left:50%;transform:translateX(-50%);font:600 .75rem var(--display);color:var(--mut)}
+.knob{--a:0deg;width:96px;height:96px;border-radius:50%;cursor:grab;touch-action:none;position:relative;
+  background:conic-gradient(from 225deg,var(--acc) 0 calc(var(--p,0)*270deg),rgba(255,255,255,.1) 0 270deg,transparent 0);
+}
+.knob::before{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--bg)}
+.tampa{position:absolute;inset:12px;border-radius:50%;transform:rotate(var(--a));transition:transform 120ms var(--ease-out);
+  background:radial-gradient(circle at 35% 30%,#3a4a78,#101a3a 70%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 14px -4px rgba(0,0,0,.7)}
+.tampa i{position:absolute;left:50%;top:7px;width:4px;height:16px;margin-left:-2px;border-radius:2px;background:#eef3ff}
+.knob:active{cursor:grabbing}
+.knob:focus-visible{outline:3px solid #a9e2ff;outline-offset:4px}
+.val{font:700 1.6rem var(--display);font-variant-numeric:tabular-nums}
+.rot{color:var(--mut);font-size:.9rem;text-align:center}
+.leitura{display:flex;flex-direction:column;gap:14px;justify-content:center;padding:28px;border-radius:var(--r);
+  background:linear-gradient(in oklch 165deg,rgba(92,200,255,.2),rgba(255,255,255,.04) 65%);border:1px solid rgba(92,200,255,.45);box-shadow:var(--brilho),var(--sombra)}
+.leitura p{display:flex;flex-direction:column}
+.grande{font:700 clamp(2rem,4vw,2.8rem)/1.1 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.leitura span{color:var(--mut)}
+.nota-sim{font-size:.88rem}
+.leitura .btn{align-self:flex-start}
+@media (max-width:860px){.rack{grid-template-columns:1fr}.painel-knobs{gap:10px}.knob{width:76px;height:76px}.modulo{padding:22px 8px 18px}.val{font-size:1.3rem}.rot{font-size:.8rem}}
+/* produtos como módulos do rack */
+.produtos{counter-reset:m;gap:16px}
+.produtos div{counter-increment:m;position:relative;border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:22px 22px 30px;
+  background:var(--vidro);box-shadow:var(--brilho),var(--sombra)}
+.produtos div::after{content:counter(m,decimal-leading-zero);position:absolute;right:14px;bottom:10px;font:600 .75rem var(--display);color:var(--mut)}
+.produtos dt{display:flex;align-items:center;gap:10px}
+.produtos dt::before{content:"";width:22px;height:22px;flex:none;border-radius:50%;background:radial-gradient(circle at 35% 30%,#3a4a78,#101a3a 70%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 0 0 3px rgba(92,200,255,.25);transition:transform 240ms var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.produtos div{transition:transform 200ms var(--ease-out),border-color 200ms ease}.produtos div:hover{transform:translateY(-2px);border-color:rgba(160,220,255,.45)}.produtos div:hover dt::before{transform:rotate(120deg)}}
+
 /* movimento */
 @media (prefers-reduced-motion:no-preference){
  .rede path{stroke-dasharray:700;stroke-dashoffset:700;animation:traco 1.4s cubic-bezier(.16,1,.3,1) forwards}
@@ -323,7 +361,7 @@ a{text-underline-offset:4px}
 <header>
   <nav class="w" aria-label="Principal">
     <a href="#topo"><img src="logo-claro.svg" alt="K&amp;P Consulting" width="150" height="40"></a>
-    <span class="menu"><a class="so-pc" href="#servicos">Serviços</a><a href="#precos">Preços</a><a class="so-pc" href="#experimente">Exemplos</a><a href="#contato">Contato</a><a class="li" href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener" aria-label="LinkedIn de Kelvin Santos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a><button type="button" class="idioma" data-lang="en" lang="en">EN</button></span>
+    <span class="menu"><a class="so-pc" href="#servicos">Serviços</a><a class="so-pc" href="#simulador">Simulador</a><a href="#precos">Preços</a><a class="so-pc" href="#experimente">Exemplos</a><a href="#contato">Contato</a><a class="li" href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener" aria-label="LinkedIn de Kelvin Santos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a><button type="button" class="idioma" data-lang="en" lang="en">EN</button></span>
   </nav>
 </header>
 <main id="topo">
@@ -371,6 +409,20 @@ a{text-underline-offset:4px}
   <p class="integra"><b>Não precisa trocar o seu sistema.</b> Se ele tiver API, o nosso se conecta e vira um braço dele.</p>
 </section>
 
+
+<section class="w" id="simulador">
+  <h2>Quanto o WhatsApp custa pro seu negócio?</h2>
+  <p class="sub">Gire os botões. A conta é sua: quanto tempo a equipe passa respondendo mensagem hoje.</p>
+  <div class="rack">
+    <div class="painel-knobs"><div class="modulo"><span class="num">01</span><div class="knob" role="slider" tabindex="0" aria-label="Mensagens por dia" aria-valuemin="5" aria-valuemax="200" aria-valuenow="40" data-step="5" data-k="1"><span class="tampa"><i></i></span></div><output class="val">40</output><span class="rot">Mensagens por dia</span></div><div class="modulo"><span class="num">02</span><div class="knob" role="slider" tabindex="0" aria-label="Minutos por mensagem" aria-valuemin="1" aria-valuemax="10" aria-valuenow="3" data-step="1" data-k="2"><span class="tampa"><i></i></span></div><output class="val">3</output><span class="rot">Minutos por mensagem</span></div><div class="modulo"><span class="num">03</span><div class="knob" role="slider" tabindex="0" aria-label="Valor da hora (R$)" aria-valuemin="10" aria-valuemax="100" aria-valuenow="25" data-step="5" data-k="3"><span class="tampa"><i></i></span></div><output class="val">25</output><span class="rot">Valor da hora (R$)</span></div></div>
+    <div class="leitura" aria-live="polite">
+      <p><b class="grande" data-out="h">44</b><span>horas por mês no WhatsApp</span></p>
+      <p><b class="grande" data-out="r">R$ 1.100</b><span>é quanto esse tempo custa por mês</span></p>
+      <p class="mut nota-sim">Estimativa com 22 dias úteis. A Secretária com IA custa R$ 400/mês, mais o uso da API.</p>
+      <a class="btn" data-plano="Secretária com IA (R$ 400/mês)" href="#contato">Quero tirar isso da equipe</a>
+    </div>
+  </div>
+</section>
 <section class="alt" id="precos"><div class="w">
   <h2>Preço claro, sem surpresa</h2>
   <p class="sub">Você sabe quanto vai investir antes da primeira conversa.</p>
@@ -475,7 +527,7 @@ a{text-underline-offset:4px}
 <header>
   <nav class="w" aria-label="Main">
     <a href="#topo"><img src="logo-claro.svg" alt="K&amp;P Consulting" width="150" height="40"></a>
-    <span class="menu"><a class="so-pc" href="#servicos">Services</a><a href="#precos">Pricing</a><a class="so-pc" href="#experimente">Examples</a><a href="#contato">Contact</a><a class="li" href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener" aria-label="Kelvin Santos on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a><button type="button" class="idioma" data-lang="pt" lang="pt-BR">PT</button></span>
+    <span class="menu"><a class="so-pc" href="#servicos">Services</a><a class="so-pc" href="#simulador">Calculator</a><a href="#precos">Pricing</a><a class="so-pc" href="#experimente">Examples</a><a href="#contato">Contact</a><a class="li" href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener" aria-label="Kelvin Santos on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a><button type="button" class="idioma" data-lang="pt" lang="pt-BR">PT</button></span>
   </nav>
 </header>
 <main id="topo">
@@ -523,6 +575,20 @@ a{text-underline-offset:4px}
   <p class="integra"><b>No need to replace your system.</b> If it has an API, ours connects to it and works as its extension.</p>
 </section>
 
+
+<section class="w" id="simulador">
+  <h2>What does WhatsApp cost your business?</h2>
+  <p class="sub">Turn the dials. It is your own math: how much time your team spends answering messages today.</p>
+  <div class="rack">
+    <div class="painel-knobs"><div class="modulo"><span class="num">01</span><div class="knob" role="slider" tabindex="0" aria-label="Messages per day" aria-valuemin="5" aria-valuemax="200" aria-valuenow="40" data-step="5" data-k="1"><span class="tampa"><i></i></span></div><output class="val">40</output><span class="rot">Messages per day</span></div><div class="modulo"><span class="num">02</span><div class="knob" role="slider" tabindex="0" aria-label="Minutes per message" aria-valuemin="1" aria-valuemax="10" aria-valuenow="3" data-step="1" data-k="2"><span class="tampa"><i></i></span></div><output class="val">3</output><span class="rot">Minutes per message</span></div><div class="modulo"><span class="num">03</span><div class="knob" role="slider" tabindex="0" aria-label="Hourly value (R$)" aria-valuemin="10" aria-valuemax="100" aria-valuenow="25" data-step="5" data-k="3"><span class="tampa"><i></i></span></div><output class="val">25</output><span class="rot">Hourly value (R$)</span></div></div>
+    <div class="leitura" aria-live="polite">
+      <p><b class="grande" data-out="h">44</b><span>hours a month on WhatsApp</span></p>
+      <p><b class="grande" data-out="r">R$ 1.100</b><span>is what that time costs per month</span></p>
+      <p class="mut nota-sim">Estimate based on 22 working days. The AI assistant is R$ 400/month, plus API usage.</p>
+      <a class="btn" data-plano="AI assistant (R$ 400/month)" href="#contato">Take this off my team</a>
+    </div>
+  </div>
+</section>
 <section class="alt" id="precos"><div class="w">
   <h2>Clear pricing, no surprises</h2>
   <p class="sub">You know what you will invest before the first conversation.</p>
@@ -646,6 +712,7 @@ function mostrar(lang) {
   area.querySelector("#enviar").disabled = false;
   desenhar();
   animar();
+  iniciarKnobs();
   area.querySelector("#zap").href = url(TXT[lang].oi);
 }
 area.addEventListener("click", e => {
@@ -709,6 +776,53 @@ area.addEventListener("click", e => {
   else { estado.op = +b.dataset.op; desenhar(`[data-op="${estado.op}"]`); }
 });
 function animar() {}
+
+/* simulador com botões giratórios */
+const fmt = n => n.toLocaleString(atual === "pt" ? "pt-BR" : "en-US", {maximumFractionDigits: 0});
+function knobSet(k, v) {
+  const mn = +k.getAttribute("aria-valuemin"), mx = +k.getAttribute("aria-valuemax"), st = +k.dataset.step;
+  v = Math.min(mx, Math.max(mn, Math.round(v / st) * st));
+  const p = (v - mn) / (mx - mn);
+  k.setAttribute("aria-valuenow", v);
+  k.style.setProperty("--p", p);
+  k.style.setProperty("--a", (-135 + p * 270) + "deg");
+  k.parentElement.querySelector(".val").textContent = v;
+  calcular();
+}
+function calcular() {
+  const v = i => +(area.querySelector(`.knob[data-k="${i}"]`)?.getAttribute("aria-valuenow") || 0);
+  const horas = v(1) * v(2) * 22 / 60, reais = horas * v(3);
+  const h = area.querySelector('[data-out="h"]'), r = area.querySelector('[data-out="r"]');
+  if (h) h.textContent = fmt(horas);
+  if (r) r.textContent = "R$ " + fmt(reais);
+}
+function iniciarKnobs() { area.querySelectorAll(".knob").forEach(k => knobSet(k, +k.getAttribute("aria-valuenow"))); }
+let arraste = null;
+area.addEventListener("pointerdown", e => {
+  const k = e.target.closest(".knob"); if (!k) return;
+  k.setPointerCapture(e.pointerId);
+  arraste = {k, y: e.clientY, x: e.clientX, v: +k.getAttribute("aria-valuenow")};
+});
+area.addEventListener("pointermove", e => {
+  if (!arraste) return;
+  const k = arraste.k, mn = +k.getAttribute("aria-valuemin"), mx = +k.getAttribute("aria-valuemax");
+  const d = (arraste.y - e.clientY) + (e.clientX - arraste.x);
+  knobSet(k, arraste.v + d / 160 * (mx - mn));
+});
+["pointerup", "pointercancel"].forEach(t => area.addEventListener(t, () => { arraste = null; }));
+area.addEventListener("wheel", e => {
+  const k = e.target.closest(".knob"); if (!k) return;
+  e.preventDefault();
+  knobSet(k, +k.getAttribute("aria-valuenow") - Math.sign(e.deltaY) * +k.dataset.step);
+}, {passive: false});
+area.addEventListener("keydown", e => {
+  const k = e.target.closest(".knob"); if (!k) return;
+  const st = +k.dataset.step, v = +k.getAttribute("aria-valuenow");
+  const m = {ArrowUp: st, ArrowRight: st, ArrowDown: -st, ArrowLeft: -st, PageUp: st * 5, PageDown: -st * 5}[e.key];
+  if (m !== undefined) { e.preventDefault(); knobSet(k, v + m); }
+  else if (e.key === "Home") { e.preventDefault(); knobSet(k, -Infinity); }
+  else if (e.key === "End") { e.preventDefault(); knobSet(k, Infinity); }
+});
 mostrar("pt");
 </script>
 </body>
