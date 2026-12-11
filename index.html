@@ -3,905 +3,442 @@
 <head>
 <meta charset="utf-8">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#050d24">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>K&amp;P Consulting | Dados, sistemas e secretária com IA</title>
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://{{DOMINIO}}/">
+<meta property="og:url" content="https://kelvinsantos-pixel.github.io/kp-consulting/">
 <meta property="og:title" content="K&amp;P Consulting: mais controle do seu negócio">
-<meta property="og:description" content="Secretária com IA no WhatsApp por R$ 600/mês, painéis de vendas, sistemas, captação de leads e inteligência de mercado. Veja os preços.">
-<meta property="og:image" content="https://{{DOMINIO}}/previa.png?v=3">
-<meta property="og:image:alt" content="K&amp;P Consulting: Secretária com IA por R$ 600/mês">
+<meta property="og:description" content="Painéis, secretária com IA, sistemas, captação de leads, inteligência de mercado e finanças. Peça um orçamento.">
+<meta property="og:image" content="https://kelvinsantos-pixel.github.io/kp-consulting/previa.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icone.svg">
-<link rel="canonical" href="https://{{DOMINIO}}/">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"K&P Consulting","url":"https://{{DOMINIO}}/","telephone":"+55 31 98917-6050","email":"kelvinkaiosantos@gmail.com","areaServed":"BR","address":{"@type":"PostalAddress","addressLocality":"Contagem","addressRegion":"MG","addressCountry":"BR"},"founder":{"@type":"Person","name":"Kelvin Santos","sameAs":"https://www.linkedin.com/in/kelvinkaiosantos"},"makesOffer":[{"@type":"Offer","name":"Secretária com IA","price":"600","priceCurrency":"BRL","description":"Mensalidade de R$ 600 mais o uso da API, sem taxa de implantação; o valor pode mudar conforme o escopo do cliente e os custos da Meta (WhatsApp)."},{"@type":"Offer","name":"Criação de site","price":"800","description":"A partir de R$ 800 conforme o escopo; hospedagem (VPS) mensal à parte, de R$ 50 a mais de R$ 1.000.","priceCurrency":"BRL"}]}</script>
-
-<meta name="description" content="Secretária com IA no WhatsApp por R$ 600/mês, criação de sites a partir de R$ 800, painéis de vendas, sistemas de gestão, captação de leads e inteligência de mercado.">
+<meta name="description" content="Dashboards, secretária com IA, sistemas de gestão, captação de leads e inteligência de mercado e finanças.">
 <style>
-:root{
-  --bg:#050d24;--bg2:rgba(255,255,255,.025);--card:rgba(255,255,255,.055);--line:rgba(255,255,255,.12);
-  --ink:#eef3ff;--mut:#a3b3d9;--acc:#5cc8ff;--acc2:#93dcff;--navy:#050d24;
-  --blue:#7aa8ff;--green:#4be3a8;--yellow:#ffd25c;--violet:#b99bff;--pink:#ff7fb6;
-  --r:22px;
-  --display:Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif;
-  /* vidro líquido */
-  --vidro:linear-gradient(in oklch 160deg,rgba(255,255,255,.16),rgba(255,255,255,.04));
-  --brilho:inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(255,255,255,.08),inset 0 0 0 1px rgba(255,255,255,.06);
-  --sombra:0 10px 40px rgba(0,4,20,.45);
-}
+:root{--ink:#14213D;--mut:#46536e;--coral:#E4572E;--green:#0A8F5B;--blue:#2457D6;--yellow:#F2B705;--violet:#7B3FA0;--soft:#EEF2F8}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font:17px/1.6 "Segoe UI","Helvetica Neue",system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-wrap:break-word;min-height:100dvh}
-body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
-  background:radial-gradient(60% 50% at 12% 8%,oklch(45% .16 255 / .55),transparent 70%),
-             radial-gradient(50% 45% at 92% 30%,oklch(55% .14 220 / .35),transparent 70%),
-             radial-gradient(55% 50% at 40% 100%,oklch(40% .15 275 / .45),transparent 70%),
-             linear-gradient(in oklch 180deg,#071433,#040a1d)}
-body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.35;
-  background-image:linear-gradient(rgba(140,190,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(140,190,255,.07) 1px,transparent 1px);
-  background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 0,black 20%,transparent 75%)}
-::selection{background:var(--acc);color:var(--navy)}
-h1,h2,h3,.btn,summary,.preco{font-family:var(--display);text-wrap:balance}
+body{font:17px/1.6 "Segoe UI",system-ui,sans-serif;background:#fff;color:var(--ink);overflow-wrap:break-word}
+::selection{background:var(--yellow);color:var(--ink)}
+h1,h2,h3,.btn,summary{font-family:Bahnschrift,"DIN Alternate","Segoe UI",sans-serif;text-wrap:balance}
+.w{max-width:1100px;margin:auto;padding-left:20px;padding-right:20px}
 a{color:var(--blue);text-underline-offset:3px}
-:focus-visible{outline:3px solid #ffd2bf;outline-offset:3px}
-p{max-width:68ch}
-.w{max-width:1140px;margin:auto;padding:0 22px}
-.mut{color:var(--mut)}
-.tag{display:inline-block;font:600 .8rem/1 "Segoe UI",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
-
-/* topo */
-header{position:sticky;top:0;z-index:10;background:rgba(5,13,36,.55);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border-bottom:1px solid var(--line);box-shadow:inset 0 -1px 0 rgba(255,255,255,.04)}
-nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
-nav img{width:150px;height:40px;display:block}
-.menu{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
-.menu a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.95rem;padding:6px 0}
-.menu a:hover{color:var(--acc)}
-.li{display:inline-flex;align-items:center;gap:6px}
-.li svg{width:18px;height:18px;fill:currentColor}
-.idioma{background:var(--vidro);border:1px solid rgba(255,255,255,.22);border-radius:999px;box-shadow:var(--brilho);font:600 .82rem "Segoe UI",system-ui,sans-serif;color:var(--ink);cursor:pointer;padding:6px 12px}
-.idioma:hover{background:rgba(255,255,255,.18)}
-@media (max-width:760px){.menu{gap:14px}.menu .so-pc{display:none}}
-
-/* botões */
-/* botões de vidro (estilo iOS) */
-.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:8px;
-  color:#fff;border:1px solid rgba(160,220,255,.55);border-radius:999px;padding:14px 26px;font-size:1.05rem;font-weight:700;text-decoration:none;cursor:pointer;
-  background:linear-gradient(in oklch 160deg,rgba(92,200,255,.42),rgba(92,200,255,.12));
-  -webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);
-  box-shadow:var(--brilho),0 0 24px rgba(92,200,255,.25),var(--sombra);
-  text-shadow:0 1px 2px rgba(0,10,40,.35);
-  transition:background .2s,transform .2s,box-shadow .2s}
-.btn::after{content:"";position:absolute;inset:0 0 50% 0;border-radius:inherit;background:linear-gradient(rgba(255,255,255,.28),transparent);pointer-events:none}
-.btn:hover{transform:translateY(-1px) scale(1.02);box-shadow:var(--brilho),0 0 36px rgba(92,200,255,.45),var(--sombra)}
-.btn:active{transform:scale(.97)}
-.btn.sec{background:var(--vidro);border-color:rgba(255,255,255,.28);box-shadow:var(--brilho),var(--sombra)}
-.btn.sec:hover{background:rgba(255,255,255,.16);box-shadow:var(--brilho),0 0 24px rgba(255,255,255,.12),var(--sombra)}
-.btn:disabled{opacity:.6;cursor:default;transform:none}
-
-/* hero */
-.hero{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding:72px 0 80px}
-h1{font-size:clamp(2.4rem,5.4vw,4.1rem);line-height:1.04;letter-spacing:-.025em;margin-bottom:20px}
-.acc{color:var(--acc)}
-.hero p{color:var(--mut);font-size:1.12rem;margin-bottom:30px;max-width:48ch}
-.acoes{display:flex;gap:12px;flex-wrap:wrap}
-.selo{display:flex;gap:18px;flex-wrap:wrap;margin-top:28px;color:var(--mut);font-size:.92rem}
-.selo span::before{content:"✓ ";color:var(--green);font-weight:700}
-.rede{width:100%;height:auto}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:16px;padding-bottom:16px}
+nav img{width:180px;height:48px;display:block}
+nav span a{color:var(--ink);text-decoration:none;font-weight:600;margin-right:18px;display:inline-block;padding:8px 0}
+nav span a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:32px;align-items:center;padding-top:32px;padding-bottom:64px}
+h1{font-size:clamp(2.3rem,5.2vw,4rem);line-height:1.05;letter-spacing:-.02em;margin-bottom:20px}
+.hero p{max-width:46ch;color:var(--mut);margin-bottom:28px}
+.hero svg{width:100%;height:auto}
 .rede path{fill:none;stroke-width:12;stroke-linecap:round;stroke-linejoin:round}
-.rede text{font:600 21px var(--display);fill:var(--ink)}
-.rede circle{fill:var(--bg);stroke:var(--ink);stroke-width:5}
-@media (max-width:860px){.hero{grid-template-columns:1fr;padding:44px 0 56px}.rede{max-width:460px}}
-
-/* seções */
-section{padding:84px 0;scroll-margin-top:64px}
-section.w{padding:84px 22px}
-section.w.hero{padding:72px 22px 80px}
-#privacidade.w{padding-top:40px}
-[id]{scroll-margin-top:72px}
-.alt{background:var(--bg2);border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)}
-h2{font-size:clamp(1.9rem,3.6vw,2.7rem);line-height:1.12;letter-spacing:-.015em;margin-bottom:14px}
-.sub{color:var(--mut);margin-bottom:40px;font-size:1.05rem}
-h3{font-size:1.3rem;line-height:1.25}
-.grade{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;position:relative}
-.card::before{content:"";position:absolute;left:28px;top:0;width:44px;height:4px;border-radius:0 0 4px 4px;background:var(--c,var(--acc))}
-.card .mut{margin-top:8px}
-.ver{display:inline-block;margin-top:14px;color:var(--ink);font-weight:600}
-
-/* serviços */
-.servicos .card h3{margin-top:6px}
-.mais{margin-top:14px}
-.mais summary{cursor:pointer;color:var(--acc);font-weight:600;font-size:.95rem;font-family:"Segoe UI",system-ui,sans-serif}
-.mais p,.mais ul{margin-top:10px;color:var(--mut);font-size:.95rem}
-.mais ul{padding-left:18px}
-.integra{margin-top:28px;padding:20px 24px;border:1px dashed var(--line);border-radius:var(--r);color:var(--mut)}
-.integra b{color:var(--ink)}
-/* ecossistema integrado (pedido de 07/12/2026) */
-.ecossistema{margin-top:32px;padding:28px;background:var(--vidro);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);box-shadow:var(--brilho)}
-.ecossistema h3{font:700 1.45rem var(--display);margin:0 0 8px;color:var(--ink)}
-.ecossistema>p{color:var(--mut);max-width:68ch;margin-bottom:16px}
-.ecossistema ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px 24px;margin:0 0 22px}
-.ecossistema li{color:var(--mut);padding-left:22px;position:relative}
-.ecossistema li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:999px;background:var(--acc)}
-.ecossistema li b{color:var(--ink);display:block}
-.clientes-bloco{margin-top:20px}
-.clientes-bloco ul{grid-template-columns:repeat(2,1fr)}
-@media (max-width:860px){.ecossistema ul{grid-template-columns:1fr}.ecossistema{padding:22px}}
-
-/* preços */
-.precos{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));align-items:stretch}
-.plano{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;display:flex;flex-direction:column}
-.plano.destaque{border:2px solid var(--acc);background:linear-gradient(180deg,#2a1a13 0,var(--card) 55%)}
-.fita{align-self:flex-start;background:var(--acc);color:#14100d;font:700 .78rem/1 "Segoe UI",system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:7px 10px;border-radius:6px;margin-bottom:16px}
-.plano h3{margin-bottom:6px}
-.de{color:var(--mut);font-size:.9rem;margin-top:14px}
-.preco{font-size:2.5rem;font-weight:700;line-height:1.1;letter-spacing:-.02em}
-.preco small{font-size:1rem;font-weight:600;color:var(--mut);letter-spacing:0}
-.plano .obs{color:var(--mut);font-size:.92rem;margin-top:4px}
-.plano ul{list-style:none;margin:20px 0 26px;flex:1}
-.plano li{padding:7px 0 7px 26px;position:relative;font-size:.96rem;border-top:1px solid var(--line)}
-.plano li::before{content:"✓";position:absolute;left:2px;color:var(--green);font-weight:700}
-.plano .btn{width:100%}
-.nota-preco{margin-top:22px;color:var(--mut);font-size:.9rem}
-
-/* demo */
-.demo{margin-top:8px;max-width:780px}
-.abas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
-.abas button,.op button{font:600 .95rem "Segoe UI",system-ui,sans-serif;cursor:pointer;border-radius:10px;padding:10px 16px;border:1px solid var(--line);background:none;color:var(--ink)}
-.abas button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:#14100d}
-.palco{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;min-height:300px}
-.palco .op{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.palco .op button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
-.msg{padding:10px 14px;border-radius:14px;margin:10px 0;max-width:88%;background:#232937}
-.msg.me{margin-left:auto;background:#174d38}
+.rede text{font:600 21px Bahnschrift,"Segoe UI",sans-serif;fill:#14213D}
+.rede circle{fill:#fff;stroke:#14213D;stroke-width:5}
+@media (prefers-reduced-motion:no-preference){.rede path{stroke-dasharray:600;animation:traco 1.4s cubic-bezier(.16,1,.3,1)}@keyframes traco{from{stroke-dashoffset:600}}}
+.btn{display:inline-block;background:var(--ink);color:#fff;border:0;border-radius:40px;padding:14px 26px;font-size:1.1rem;font-weight:700;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+section{padding-top:64px;padding-bottom:16px}
+h2{font-size:clamp(1.8rem,3.5vw,2.5rem);line-height:1.15;margin-bottom:24px}
+h3{font-size:1.3rem}
+p{max-width:68ch}
+.mut{color:var(--mut)}
+.dores{background:var(--soft);padding-bottom:48px}
+.tres{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.linhas{list-style:none}
+.linhas>li{position:relative;padding:0 0 32px 52px;scroll-margin-top:20px}
+.linhas>li::before{content:"";position:absolute;left:6px;top:0;bottom:0;width:12px;background:var(--c,var(--ink))}
+.linhas>li::after{content:"";box-sizing:border-box;position:absolute;left:-6px;top:0;width:36px;height:36px;border-radius:50%;background:#fff;border:5px solid var(--ink)}
+.linhas .fim{padding-bottom:0}
+.linhas .fim::before{display:none}
+.linhas .fim::after{background:var(--ink)}
+.itens{padding:8px 0 0 20px;max-width:68ch}
+.nome{font-weight:600;color:var(--mut);font-size:.95rem}
+.ver{display:inline-flex;align-items:center;gap:8px;margin-top:10px;color:var(--ink);font-weight:600;padding:4px 0}
+.ver::before{content:"";width:28px;height:8px;border-radius:8px;background:var(--c)}
+footer a:focus-visible{outline-color:var(--yellow)}
+.btn:disabled{opacity:.6;cursor:default}
+.duo{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.msg{padding:10px 14px;border-radius:14px;margin:10px 0;max-width:90%;background:var(--soft)}
+.msg.me{margin-left:auto;background:#d8efe4}
 .bar{display:grid;grid-template-columns:96px 1fr 32px;gap:10px;align-items:center;margin:14px 0;font-variant-numeric:tabular-nums}
-.bar i{display:block;height:12px;border-radius:12px;background:var(--acc)}
-.linha{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
-.surge{animation:surge .35s cubic-bezier(.16,1,.3,1)}
-@keyframes surge{from{opacity:0;transform:translateY(8px)}}
-
-/* produtos */
-.produtos{display:grid;gap:0 40px;grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
-.produtos div{padding:18px 0;border-top:1px solid var(--line)}
-.produtos dt{font:700 1.15rem var(--display);margin-bottom:4px}
-.produtos dd{color:var(--mut);font-size:.96rem}
-
-/* como funciona */
-.rota{list-style:none;display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:e}
-.rota li{counter-increment:e;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;color:var(--mut)}
-.rota li::before{content:counter(e);display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--c);color:#14100d;font:700 1.2rem var(--display);margin-bottom:14px}
-.rota li:nth-child(1){--c:var(--acc)}.rota li:nth-child(2){--c:var(--yellow)}.rota li:nth-child(3){--c:var(--green)}.rota li:nth-child(4){--c:var(--blue)}
-.rota b{display:block;color:var(--ink);font:700 1.15rem var(--display);margin-bottom:4px}
-
-/* quem somos */
-.quem{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:start}
-.quem p{margin-bottom:14px}
-.perfil{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
-.perfil h3{margin-bottom:4px}
-.perfil .mut{font-size:.95rem;margin-bottom:18px}
-.btn.lk{background:#0A66C2;color:#fff}
-.btn.lk:hover{background:#1a7ad8}
-.btn.lk svg{width:20px;height:20px;fill:#fff}
-.seg{list-style:none;margin-top:10px}
-.seg li{padding:6px 0 6px 24px;position:relative;color:var(--mut)}
-.seg li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
-@media (max-width:860px){.quem{grid-template-columns:1fr}}
-/* quem somos em aba (pedido do Luccas, 07/12/2026): fechada por padrão para encurtar a página */
-section#quem{padding:40px 0}
-.aba-quem>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;background:var(--vidro);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);box-shadow:var(--brilho);padding:20px 24px;transition:background .16s var(--ease-out,ease-out)}
-.aba-quem>summary::-webkit-details-marker{display:none}
-.aba-quem>summary b{display:block;font:700 1.35rem var(--display);color:var(--ink)}
-.aba-quem>summary small{display:block;color:var(--mut);font-size:.95rem;margin-top:2px}
-.aba-quem>summary i{flex:none;width:40px;height:40px;border-radius:999px;border:1px solid rgba(255,255,255,.22);display:grid;place-items:center;color:var(--acc);font-style:normal;transition:transform .2s var(--ease-out,ease-out)}
-.aba-quem>summary i::before{content:"+";font:700 1.4rem/1 var(--display)}
-.aba-quem[open]>summary i{transform:rotate(45deg)}
-.aba-quem[open]>summary{margin-bottom:32px}
-@media (hover:hover) and (pointer:fine){.aba-quem>summary:hover{background:rgba(255,255,255,.12)}}
-.aba-quem>summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
-
-
-/* produtos em abas (pedido de 07/12/2026): cliente vê o valor de cada produto */
-.prod-abas{display:grid;grid-template-columns:minmax(230px,300px) 1fr;gap:28px;align-items:start;margin-top:8px}
-.prod-lista{display:flex;flex-direction:column;gap:6px}
-.prod-lista button{all:unset;box-sizing:border-box;cursor:pointer;display:block;padding:12px 16px;border-radius:14px;border:1px solid transparent;color:var(--mut);transition:background .16s var(--ease-out,ease-out),border-color .16s}
-.prod-lista button b{display:block;font:700 1.05rem var(--display);color:var(--ink)}
-.prod-lista button span{display:block;font-size:.88rem}
-.prod-lista button[aria-selected="true"]{background:var(--vidro);border-color:rgba(92,200,255,.45);box-shadow:var(--brilho)}
-.prod-lista button[aria-selected="true"] b{color:var(--acc)}
-.prod-lista button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-@media (hover:hover) and (pointer:fine){.prod-lista button:hover{background:rgba(255,255,255,.06)}}
-.prod-painel{background:var(--vidro);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);box-shadow:var(--brilho);padding:30px}
-.prod-painel h3{font:700 1.6rem var(--display);margin:0}
-.prod-painel .lema{color:var(--acc);margin:4px 0 18px;font-weight:600}
-.prod-painel h4{font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:18px 0 6px}
-.prod-painel>p{max-width:68ch}
-.ganhos{list-style:none;margin:0}
-.ganhos li{padding:5px 0 5px 26px;position:relative}
-.ganhos li::before{content:"\2713";position:absolute;left:0;color:var(--green);font-weight:700}
-.prod-painel .pq{color:var(--mut);margin:18px 0 22px}
-.prod-painel .pq b{color:var(--ink)}
-@media (max-width:860px){
-  .prod-abas{grid-template-columns:1fr;gap:16px}
-  .prod-lista{flex-direction:row;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
-  .prod-lista button{flex:none;scroll-snap-align:start;padding:10px 14px;border-color:rgba(255,255,255,.14)}
-  .prod-lista::-webkit-scrollbar{display:none}
-  .prod-lista button span{display:none}
-  .prod-painel{padding:22px}
-}
-/* faq */
-details.faq{border-bottom:1px solid var(--line);padding:16px 0;max-width:760px}
-details.faq summary{cursor:pointer;font-weight:700;font-size:1.12rem}
-details.faq p{margin-top:10px;color:var(--mut)}
-
-/* contato */
-.contato{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
-.passos{margin:20px 0 24px 20px;color:var(--mut)}
+.bar i{display:block;height:12px;border-radius:12px;background:var(--blue)}
+.rota{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.rota li{border-top:10px solid var(--ink);padding:24px 16px 0 0;position:relative}
+.rota li::before{content:"";position:absolute;left:0;top:-18px;width:26px;height:26px;border-radius:50%;background:#fff;border:5px solid var(--ink)}
+.rota b{display:block}
+.rota li:last-child{border-color:transparent}
+details{border-bottom:2px solid var(--soft);padding:14px 0;max-width:720px}
+summary{cursor:pointer;font-weight:700;font-size:1.15rem}
+form{max-width:560px;padding-bottom:56px}
+label{display:block;font-weight:600;margin-bottom:16px}
+input,textarea{display:block;width:100%;margin-top:6px;padding:12px;border:2px solid #7d89a3;border-radius:10px;font:inherit;color:var(--ink);caret-color:var(--blue)}
+form .mut{margin-bottom:18px;font-size:.95rem}
+#aviso{margin-top:12px}
+footer{background:var(--ink);color:#fff;padding:32px 0}
+footer a{color:#fff;display:inline-block;padding:4px 0}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.rota{grid-template-columns:1fr}.rota li{border-top:0;border-left:10px solid var(--ink);padding:0 0 24px 28px}.rota li::before{left:-18px;top:0}}
+.idioma{background:none;border:0;font:600 1rem "Segoe UI",system-ui,sans-serif;color:var(--blue);text-decoration:underline;cursor:pointer;padding:8px 0}
+.integra{margin-top:28px;padding:18px 22px;background:var(--soft);border-radius:14px}
+.mais{border:0;padding:6px 0 0}
+.mais summary{font-size:1rem;color:var(--blue);padding:4px 0}
+.mais p{margin-top:8px}
+:root{--ink:#EAF2FF;--mut:#A9B8D6;--soft:#101C38;--blue:#5AB2FF;--green:#3DDC97;--violet:#B57BFF;--bg:#070D1C;--ciano:#34E0F0;color-scheme:dark}
+body{background:var(--bg)}
+header{background:#0A1226}
+.hero svg{background:#0B1429cc;border:1px solid #2c4672;border-radius:18px;padding:14px}
+.rede text{fill:var(--ink)}
+.rede circle{fill:var(--bg);stroke:var(--ink)}
+.btn{background:var(--ciano);color:#04121f}
+.btn:hover{background:#8bf0fa}
+.dores{background:#0D1830e6}
+.linhas>li::after,.rota li::before{background:var(--bg)}
+.linhas .fim::after{background:var(--ciano)}
+.msg.me{background:#12503a}
+input,textarea{background:#0B1429;border-color:#5572a8}
+.telas{display:block;width:100%;height:auto;border:1px solid #2c4672;border-radius:18px;margin:0 0 20px}
+footer{background:#040914;color:#EAF2FF}
+::selection{background:var(--ciano);color:#04121f}
+:root{--bg:#101A30;--soft:#17233F;--ciano:#F2B705}
+header{background:var(--bg)}
+.dores{background:var(--soft)}
+.hero svg{background:none;border:0;padding:8px}
+@media (min-width:761px){.duo{display:none}}
+@media (max-width:760px){.telas{display:none}}
+.btn{border-radius:6px;background:var(--ciano);color:#101A30}
+.btn:hover{background:#ffce3d}
+.telas{border:0;border-radius:8px}
+.integra{border-radius:6px}
+input,textarea{background:#0B1224;border-radius:6px}
+footer{background:#0A1122}
+.rede path{animation:none;stroke-dasharray:none}
+.produtos{max-width:900px}
+.produtos div{display:grid;grid-template-columns:minmax(200px,300px) 1fr;gap:8px 28px;padding:18px 0;border-top:1px solid #33415f}
+.produtos dt{font:700 1.3rem Bahnschrift,"Segoe UI",sans-serif}
+.produtos dd{color:var(--mut)}
+@media (max-width:760px){.produtos div{grid-template-columns:1fr}}
+.quentes{margin-top:10px}
+.empresa p{margin-bottom:12px}
+.empresa h3{margin:24px 0 6px}
+.compromissos{margin:14px 0 0 20px;max-width:68ch}
+.compromissos li{padding:4px 0}
+.contato{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start;padding-bottom:56px}
+.contato form{max-width:none;background:#fff;color:#18233b;border-radius:8px;padding:28px}
+.contato input,.contato textarea{background:#fff;color:#18233b;border:1px solid #8b95a9;caret-color:#2457D6}
+.contato ::placeholder{color:#5d6880;opacity:1}
+.contato .btn{width:100%}
+.contato .nota{color:#4a556e;margin:14px 0 0;font-size:.9rem}
+.contato .nota a,.contato form a{color:#1d46ad}
+.passos{margin:20px 0 24px 20px}
 .passos li{padding:4px 0}
 .direto{margin-top:14px;overflow-wrap:anywhere}
-.direto b{display:block;color:var(--mut);font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
-form{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
-label{display:block;font-weight:600;margin-bottom:16px}
-input,textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #3a4253;border-radius:10px;font:inherit;color:var(--ink);background:#0f1218;caret-color:var(--acc)}
-input:focus,textarea:focus{border-color:var(--acc);outline:none}
-::placeholder{color:#7d8496;opacity:1}
-form .btn{width:100%}
-.nota{color:var(--mut);margin:14px 0 0;font-size:.88rem}
-#aviso{margin-top:12px}
-@media (max-width:860px){.contato{grid-template-columns:1fr;gap:28px}form{padding:22px}}
-
-/* privacidade e rodapé */
-#privacidade{padding-top:40px}
-#privacidade h2{font-size:1.4rem}
-footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-size:.95rem}
-footer .w{display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center}
-footer a{color:var(--ink)}
-
-/* vidro e azul-marinho: camada final */
-.card,.plano,.palco,.rota li,.perfil,form{-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);background:var(--vidro);box-shadow:var(--brilho),var(--sombra)}
-.card,.plano,.palco,.rota li,.perfil,form{border:1px solid rgba(255,255,255,.14)}
-.plano.destaque{border:1px solid rgba(92,200,255,.6);background:linear-gradient(in oklch 165deg,rgba(92,200,255,.22),rgba(255,255,255,.04) 60%);box-shadow:var(--brilho),0 0 50px rgba(92,200,255,.18),var(--sombra)}
-.fita{color:var(--navy);background:linear-gradient(in oklch 90deg,#5cc8ff,#9bb6ff);border-radius:999px;padding:7px 12px}
-.preco{background:linear-gradient(in oklch 90deg,#fff,#a9e2ff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.preco small{-webkit-text-fill-color:var(--mut)}
-.rota li::before{color:var(--navy);border-radius:14px;box-shadow:0 0 18px color-mix(in oklch,var(--c) 50%,transparent)}
-.card::before{box-shadow:0 0 14px var(--c,var(--acc))}
-.abas button,.op button{border:1px solid rgba(255,255,255,.2);border-radius:999px;background:var(--vidro);box-shadow:var(--brilho)}
-.abas button[aria-pressed="true"]{background:linear-gradient(in oklch 160deg,rgba(92,200,255,.55),rgba(92,200,255,.2));border-color:rgba(160,220,255,.6);color:#fff}
-.palco .op button[aria-pressed="true"]{background:rgba(255,255,255,.85);color:var(--navy)}
-.msg{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.08)}
-.msg.me{background:rgba(92,200,255,.22);border-color:rgba(92,200,255,.3)}
-.bar i{background:linear-gradient(in oklch 90deg,#3d7bff,#5cc8ff);box-shadow:0 0 12px rgba(92,200,255,.5)}
-input,textarea{background:rgba(0,8,30,.45);border:1px solid rgba(255,255,255,.18);border-radius:12px}
-input:focus,textarea:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(92,200,255,.2)}
-.btn.lk{background:linear-gradient(in oklch 160deg,rgba(10,102,194,.75),rgba(10,102,194,.35));border-color:rgba(120,180,255,.55)}
-.integra{border:1px dashed rgba(255,255,255,.18);border-radius:var(--r)}
-.tag{color:var(--acc);text-shadow:0 0 12px rgba(92,200,255,.45)}
-.acc{background:linear-gradient(in oklch 90deg,#5cc8ff,#9b8cff);-webkit-background-clip:text;background-clip:text;color:transparent}
-.rede circle{fill:#071433}
-footer{background:rgba(0,4,18,.5)}
-:focus-visible{outline-color:#a9e2ff}
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.card,.plano,.palco,.rota li,.perfil,form,header{background:#0c1a40}}
-
-
-/* ===== Impeccable: piso de qualidade ===== */
-@font-face{font-family:"Sora";src:url("fontes/sora.woff2") format("woff2");font-weight:100 800;font-display:swap}
-:root{--display:"Sora","Segoe UI",system-ui,sans-serif;
-  --brilho:inset 0 1px 0 rgba(255,255,255,.42),inset 0 -6px 14px rgba(92,200,255,.10),inset 0 0 0 1px rgba(255,255,255,.05);
-  --sombra:0 14px 32px -10px rgba(0,3,18,.65),0 3px 8px rgba(0,3,18,.35)}
-h1,h2,h3,.btn,summary,.preco,.produtos dt,.rota b,.rota li::before{font-family:var(--display)}
-h1{font-weight:700;letter-spacing:-.035em;font-size:clamp(2.3rem,5vw,3.9rem)}
-h2{font-weight:650;letter-spacing:-.025em}
-h3{font-weight:600;letter-spacing:-.01em}
-section h2{margin-top:0}
-.acc{background:none;-webkit-text-fill-color:currentColor;color:var(--acc);font-weight:800}
-.preco{background:none;color:var(--ink);-webkit-text-fill-color:currentColor;font-weight:700;font-variant-numeric:tabular-nums}
-.preco small{-webkit-text-fill-color:currentColor;color:var(--mut)}
-.tag{display:none}
-/* sem halos coloridos: só sombras com deslocamento */
-.btn{box-shadow:var(--brilho),var(--sombra)}
-.btn:hover{box-shadow:var(--brilho),0 18px 36px -10px rgba(0,3,18,.7),0 4px 10px rgba(0,3,18,.35)}
-.btn.sec:hover{box-shadow:var(--brilho),var(--sombra)}
-.plano.destaque{box-shadow:var(--brilho),var(--sombra)}
-.rota li::before{box-shadow:none}
-.bar i{box-shadow:none}
-/* sem barra lateral/superior em caixa arredondada: borda inteira tingida */
-.card::before{display:none}
-.card{border-color:color-mix(in oklch,var(--c,var(--acc)) 45%,rgba(255,255,255,.1))}
-/* serviços em lista, não em cartões iguais */
-.servicos .grade{display:grid;grid-template-columns:1fr;gap:0}
-.servicos .card{background:none;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;border-top:1px solid rgba(255,255,255,.12);border-radius:0;padding:26px 0;display:grid;grid-template-columns:minmax(220px,320px) 1fr;gap:6px 40px}
-.servicos .card h3{margin:0;display:flex;align-items:center;gap:12px}
-.servicos .card h3::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--c,var(--acc))}
-.servicos .card .mut{margin:0}
-.servicos .card .mais{grid-column:2}
-@media (max-width:760px){.servicos .card{grid-template-columns:1fr}.servicos .card .mais{grid-column:1}}
-/* ícone de check desenhado (SVG), no lugar de caractere */
-.selo span::before,.plano li::before,.seg li::before{content:"";display:inline-block;width:16px;height:16px;background:var(--green);
-  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat;
-  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat}
-.selo span::before{vertical-align:-3px;margin-right:6px}
-.plano li::before,.seg li::before{top:.62em;left:0}
-.plano li,.seg li{padding-left:26px}
-.plano li::before{top:11px}.seg li::before{top:10px}
-/* superfícies do navegador */
-html{scrollbar-color:rgba(160,200,255,.35) #050d24}
-::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#050d24}::-webkit-scrollbar-thumb{background:rgba(160,200,255,.3);border-radius:10px;border:2px solid #050d24}
-input,textarea{caret-color:var(--acc)}
-.produtos dd,.bar{font-variant-numeric:tabular-nums}
-a{text-underline-offset:4px}
-.plano .btn{padding:14px 16px;font-size:1rem;white-space:nowrap}
-
-
-/* ===== design-taste + emil-design-eng: entrada, hover e pulsos ===== */
-:root{--ease-out:cubic-bezier(.23,1,.32,1);--ease-io:cubic-bezier(.77,0,.175,1)}
-.btn{transition:transform 160ms var(--ease-out),box-shadow 200ms ease,background-color 200ms ease}
-.btn:active{transform:scale(.97);transition-duration:100ms}
-.rede .pulso{filter:drop-shadow(0 2px 4px rgba(0,0,0,.5))}
-.ver,.direto a,footer a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size 240ms var(--ease-out)}
-.ver{background-size:100% 1.5px}
-@media (hover:hover) and (pointer:fine){
-  .btn:hover{transform:translateY(-2px)}
-  .btn:active{transform:translateY(0) scale(.97)}
-  a.ver:hover,.direto a:hover,footer a:hover{background-size:100% 1.5px}
-  .ver{background-size:0 1.5px}
-  .card,.plano,.rota li{transition:transform 200ms var(--ease-out),border-color 200ms ease}
-  .grade > .card:hover,.plano:hover{transform:translateY(-2px)}
-  .plano:hover{border-color:rgba(160,220,255,.45)}
-  .abas button,.op button{transition:background-color 160ms ease,transform 120ms var(--ease-out)}
-  .abas button:active,.op button:active{transform:scale(.97)}
-}
-@media (prefers-reduced-motion:no-preference){
-  .hero > div > *{animation:entra 700ms var(--ease-out) backwards}
-  .hero > div > :nth-child(2){animation-delay:80ms}
-  .hero > div > :nth-child(3){animation-delay:160ms}
-  .hero > div > :nth-child(4){animation-delay:240ms}
-  @keyframes entra{from{opacity:0;transform:translateY(14px);filter:blur(6px)}}
-}
-@media (prefers-reduced-motion:reduce){.rede .pulso{display:none}.btn,.card,.plano{transition:none}}
-
-
-/* ===== Interativo: rack de módulos com botões giratórios (referência do reel) ===== */
-.rack{display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:stretch}
-.painel-knobs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.modulo{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;padding:26px 14px 20px;border-radius:var(--r);
-  background:var(--vidro);border:1px solid rgba(255,255,255,.14);box-shadow:var(--brilho),var(--sombra);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
-.modulo::before,.modulo::after{content:"";position:absolute;top:10px;width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.18);box-shadow:inset 0 1px 1px rgba(0,0,0,.5)}
-.modulo::before{left:10px}.modulo::after{right:10px}
-.num{position:absolute;top:6px;left:50%;transform:translateX(-50%);font:600 .75rem var(--display);color:var(--mut)}
-.knob{--a:0deg;width:96px;height:96px;border-radius:50%;cursor:grab;touch-action:none;position:relative;
-  background:conic-gradient(from 225deg,var(--acc) 0 calc(var(--p,0)*270deg),rgba(255,255,255,.1) 0 270deg,transparent 0);
-}
-.knob::before{content:"";position:absolute;inset:7px;border-radius:50%;background:var(--bg)}
-.tampa{position:absolute;inset:12px;border-radius:50%;transform:rotate(var(--a));transition:transform 300ms linear;
-  background:radial-gradient(circle at 35% 30%,#3a4a78,#101a3a 70%);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 14px -4px rgba(0,0,0,.7)}
-.tampa i{position:absolute;left:50%;top:7px;width:4px;height:16px;margin-left:-2px;border-radius:2px;background:#eef3ff}
-.knob:active{cursor:grabbing}
-.knob:active .tampa{transition-duration:60ms}
-.knob:focus-visible{outline:3px solid #a9e2ff;outline-offset:4px}
-.val{font:700 1.6rem var(--display);font-variant-numeric:tabular-nums}
-.rot{color:var(--mut);font-size:.9rem;text-align:center}
-.leitura{display:flex;flex-direction:column;gap:14px;justify-content:center;padding:28px;border-radius:var(--r);
-  background:linear-gradient(in oklch 165deg,rgba(92,200,255,.2),rgba(255,255,255,.04) 65%);border:1px solid rgba(92,200,255,.45);box-shadow:var(--brilho),var(--sombra)}
-.leitura p{display:flex;flex-direction:column}
-.grande{font:700 clamp(2rem,4vw,2.8rem)/1.1 var(--display);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.leitura span{color:var(--mut)}
-.nota-sim{font-size:.88rem}
-.leitura .btn{align-self:flex-start}
-@media (max-width:860px){.rack{grid-template-columns:1fr}.painel-knobs{gap:10px}.knob{width:76px;height:76px}.modulo{padding:22px 8px 18px}.val{font-size:1.3rem}.rot{font-size:.8rem}}
-/* produtos como módulos do rack */
-.produtos{counter-reset:m;gap:16px}
-.produtos div{counter-increment:m;position:relative;border:1px solid rgba(255,255,255,.14);border-radius:var(--r);padding:22px 22px 30px;
-  background:var(--vidro);box-shadow:var(--brilho),var(--sombra)}
-.produtos div::after{content:counter(m,decimal-leading-zero);position:absolute;right:14px;bottom:10px;font:600 .75rem var(--display);color:var(--mut)}
-.produtos dt{display:flex;align-items:center;gap:10px}
-.produtos dt::before{content:"";width:22px;height:22px;flex:none;border-radius:50%;background:radial-gradient(circle at 35% 30%,#3a4a78,#101a3a 70%);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 0 0 3px rgba(92,200,255,.25);transition:transform 240ms var(--ease-out)}
-@media (hover:hover) and (pointer:fine){.produtos div{transition:transform 200ms var(--ease-out),border-color 200ms ease}.produtos div:hover{transform:translateY(-2px);border-color:rgba(160,220,255,.45)}.produtos div:hover dt::before{transform:rotate(120deg)}}
-
-
-/* ===== botão flutuante do WhatsApp ===== */
-.zap-fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:20;display:flex;align-items:center;gap:10px;height:58px;padding:0 18px 0 16px;border-radius:999px;
-  color:#fff;text-decoration:none;font:600 1rem var(--display);
-  background:linear-gradient(in oklch 160deg,rgba(37,211,102,.95),rgba(18,140,70,.9));border:1px solid rgba(180,255,210,.55);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 14px 30px -8px rgba(0,10,30,.7);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
-  transition:transform 160ms var(--ease-out),opacity 200ms ease}
-.zap-fab svg{width:28px;height:28px;fill:#fff;flex:none}
-.zap-fab:active{transform:scale(.96)}
-@media (hover:hover) and (pointer:fine){.zap-fab:hover{transform:translateY(-2px)}}
-@media (max-width:760px){.zap-fab{width:58px;padding:0;justify-content:center}.zap-fab span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
-.zap-fab.some{opacity:0;pointer-events:none;transform:translateY(10px)}
-footer{padding-bottom:96px}
-@media (prefers-reduced-motion:no-preference){.zap-fab{animation:entra 600ms var(--ease-out) 900ms backwards}}
-/* alvos de toque maiores */
-.direto a,footer a,.ver,.nota a{display:inline-block;padding:10px 0;margin:-6px 0}
-.idioma{min-height:36px}
-
-
-/* ===== referência: site da clínica (chips, selo flutuante, faixa de confiança, trajetória, faixa de chamada, barra fixa) ===== */
-.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.chips li{padding:7px 14px;border-radius:999px;font-size:.88rem;color:var(--ink);background:var(--vidro);border:1px solid rgba(255,255,255,.16);box-shadow:var(--brilho)}
-.visual{position:relative}
-.selo-flutua{position:relative;margin:-6px 0 0 auto;z-index:2;display:flex;flex-direction:column;padding:14px 18px;border-radius:18px;max-width:230px;
-  background:linear-gradient(in oklch 160deg,rgba(92,200,255,.28),rgba(255,255,255,.06));border:1px solid rgba(160,220,255,.5);box-shadow:var(--brilho),var(--sombra);
-  -webkit-backdrop-filter:blur(16px) saturate(170%);backdrop-filter:blur(16px) saturate(170%)}
-.selo-flutua b{font:700 1.35rem var(--display);letter-spacing:-.01em}
-.selo-flutua span{font-size:.85rem;color:var(--mut);line-height:1.35}
-@media (prefers-reduced-motion:no-preference){.selo-flutua{animation:entra 700ms var(--ease-out) 1.1s backwards}}
-.faixa{padding:0 22px 40px!important;margin-top:-28px}
-.confianca{display:grid;grid-template-columns:repeat(4,1fr);border-radius:24px;background:var(--vidro);border:1px solid rgba(255,255,255,.14);box-shadow:var(--brilho),var(--sombra);
-  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
-.confianca div{padding:22px 24px;display:flex;flex-direction:column}
-.confianca div+div{border-left:1px solid rgba(255,255,255,.1)}
-.confianca b{font:700 1.2rem var(--display);letter-spacing:-.01em}
-.confianca span{color:var(--mut);font-size:.9rem}
-@media (max-width:860px){.confianca{grid-template-columns:1fr 1fr}.confianca div:nth-child(3){border-left:0}.confianca div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.1)}}
-.traj-h{font:600 1rem var(--display);margin:4px 0 10px}
-.traj{list-style:none;margin:0 0 22px;padding-left:18px;border-left:2px solid rgba(92,200,255,.35)}
-.traj li{position:relative;padding:0 0 12px;display:flex;flex-direction:column}
-.traj li::before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
-.traj li:first-child::before{background:var(--yellow);border-color:var(--yellow)}
-.traj b{font-size:.98rem}.traj span{color:var(--mut);font-size:.88rem}
-.servicos .card{grid-template-columns:minmax(220px,320px) 1fr auto}
-.servicos .card .mais{grid-column:2}
-.pilula{grid-column:3;grid-row:1;align-self:start;white-space:nowrap;padding:8px 16px;border-radius:999px;font-size:.88rem;font-weight:600;color:var(--ink);text-decoration:none;
-  background:var(--vidro);border:1px solid rgba(255,255,255,.2);box-shadow:var(--brilho);transition:transform 160ms var(--ease-out),background-color 160ms ease}
-@media (hover:hover) and (pointer:fine){.pilula:hover{background:rgba(92,200,255,.22);transform:translateY(-1px)}}
-@media (max-width:760px){.servicos .card{grid-template-columns:1fr}.pilula{grid-column:1;grid-row:auto;justify-self:start;margin-top:6px}}
-.banda{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;padding:44px 48px;border-radius:28px;
-  background:linear-gradient(in oklch 135deg,#123a8a,#0a1f52 55%,#071433);border:1px solid rgba(160,220,255,.35);box-shadow:var(--brilho),var(--sombra);position:relative;overflow:hidden}
-.banda::after{content:"";position:absolute;right:-10%;top:-60%;width:60%;height:200%;background:radial-gradient(circle,rgba(92,200,255,.35),transparent 60%);pointer-events:none}
-.banda h2{margin:0 0 6px}.banda p{color:var(--mut);margin:0}
-.btn.branco{background:rgba(255,255,255,.92);color:#071433;border-color:#fff;text-shadow:none;position:relative;z-index:1}
-.btn.branco svg{width:22px;height:22px;fill:#128c46}
-@media (max-width:760px){.banda{padding:30px 24px}}
-.duvidas{display:grid;grid-template-columns:1fr 1.4fr;gap:48px;align-items:start}
-.faq-intro{position:sticky;top:90px}
-.faq-intro .ver{margin-top:10px}
-@media (max-width:860px){.duvidas{grid-template-columns:1fr;gap:20px}.faq-intro{position:static}}
-.barra-zap{display:none}
-@media (max-width:760px){
-  .zap-fab{display:none}
-  .barra-zap{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:20;display:flex;justify-content:space-between;align-items:center;gap:10px;
-    padding:8px 8px 8px 20px;border-radius:999px;color:#fff;font:600 .98rem var(--display);
-    background:linear-gradient(in oklch 160deg,rgba(18,58,138,.92),rgba(7,20,51,.92));border:1px solid rgba(160,220,255,.4);box-shadow:var(--brilho),0 14px 30px -8px rgba(0,3,18,.8);
-    -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);transition:opacity 200ms ease,transform 200ms var(--ease-out)}
-  .barra-zap a{display:flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:#25d366;color:#fff;text-decoration:none;font-weight:700}
-  .barra-zap svg{width:20px;height:20px;fill:#fff}
-  .barra-zap.some{opacity:0;transform:translateY(12px);pointer-events:none}
-}
-
-
-/* barras do exemplo crescem ao trocar de aba */
-@media (prefers-reduced-motion:no-preference){.palco .bar i{animation:cresce 700ms var(--ease-out) backwards}.palco .bar:nth-child(2) i{animation-delay:80ms}.palco .bar:nth-child(3) i{animation-delay:160ms}
-@keyframes cresce{from{width:0!important}}}
-
-
-/* simulador vivo: equalizador nos módulos e gráfico no painel */
-.eq{display:flex;align-items:flex-end;justify-content:center;gap:5px;height:110px;margin-top:auto;padding-top:14px;width:100%}
-.eq i{width:9px;border-radius:4px;height:calc(30% + var(--p,.3) * 70%);background:linear-gradient(in oklch 0deg,#3d6bff,#5cc8ff);transform-origin:bottom;opacity:.9}
-@media (prefers-reduced-motion:no-preference){.eq i{animation:eq calc(700ms + var(--j) * 90ms) ease-in-out infinite alternate;animation-delay:calc(var(--j) * -170ms)}
-@keyframes eq{0%{transform:scaleY(.25)}100%{transform:scaleY(1)}}}
-.modulo{padding-bottom:30px}
-.ao-vivo{width:100%;height:70px;display:block}
-.av-linha{fill:none;stroke:#5cc8ff;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
-.av-pt{fill:#ffd25c}
-
-
-/* ===== ajustes da skill site-clinica-premium ===== */
-.painel-knobs{grid-template-columns:repeat(3,minmax(0,1fr))}
-.eq{gap:3px;padding-left:4px;padding-right:4px}
-.eq i{flex:1 1 0;max-width:9px;min-width:3px}
-.barra-zap a,.zap-fab{background:#0f7a3d}
-.zap-fab{background:linear-gradient(in oklch 160deg,#16a34a,#0f7a3d)}
-.menu a{padding:12px 0}
-.idioma{min-height:40px;min-width:44px}
-.mais summary{padding:10px 0}
-details.faq summary{padding:8px 0}
-/* movimento reduzido: não parar tudo (a cliente achou o site "parado"); só trocar deslocamento por esmaecer */
-@media (prefers-reduced-motion:reduce){
-  .rede .pulso{display:inline}
-  .eq i{animation:eq calc(1400ms + var(--j) * 180ms) ease-in-out infinite alternate;animation-delay:calc(var(--j) * -300ms)}
-  @keyframes eq{0%{transform:scaleY(.45)}100%{transform:scaleY(1)}}
-}
-
-
-.plano.largo{grid-column:1/-1;display:grid;grid-template-columns:1.2fr 1fr 1.2fr auto;gap:8px 32px;align-items:center}
-.plano.largo h3{grid-column:1;grid-row:1}
-.plano.largo > .mut{grid-column:1;grid-row:2}
-.plano.largo .de{display:none}
-.plano.largo .preco{grid-column:2;grid-row:1}
-.plano.largo .obs{grid-column:2;grid-row:2}
-.plano.largo ul{grid-column:3;grid-row:1/3;margin:0}
-.plano.largo .btn{grid-column:4;grid-row:1/3;width:auto}
-@media (max-width:1000px){.plano.largo{display:flex}.plano.largo ul{margin:20px 0 26px}.plano.largo .btn{width:100%}}
-
-/* movimento */
-@media (prefers-reduced-motion:no-preference){
- .rede path{stroke-dasharray:700;stroke-dashoffset:700;animation:traco 1.4s cubic-bezier(.16,1,.3,1) forwards}
- .rede path:nth-of-type(2){animation-delay:.12s}.rede path:nth-of-type(3){animation-delay:.24s}.rede path:nth-of-type(4){animation-delay:.36s}.rede path:nth-of-type(5){animation-delay:.48s}.rede path:nth-of-type(6){animation-delay:.6s}
- @keyframes traco{to{stroke-dashoffset:0}}
- .rev{opacity:0;transform:translateY(28px);transition:opacity .5s ease var(--d,0ms),transform .6s cubic-bezier(.16,1,.3,1) var(--d,0ms)}
- .rev.in{opacity:1;transform:none}
-}
+@media (max-width:760px){.contato{grid-template-columns:1fr;gap:24px}.contato form{padding:20px}}
+/* rota colorida */
+.rota{counter-reset:etapa;gap:0}
+.rota li:nth-child(1){--c:#E4572E;--n:#18233b}
+.rota li:nth-child(2){--c:#F2B705;--n:#18233b}
+.rota li:nth-child(3){--c:#3DDC97;--n:#18233b}
+.rota li:nth-child(4){--c:#5AB2FF;--n:#18233b}
+.rota li{counter-increment:etapa;border-top:12px solid var(--c);padding:44px 20px 0 0;color:var(--mut)}
+.rota li:last-child{border-color:transparent}
+.rota li::before{content:counter(etapa);top:-34px;width:56px;height:56px;border:0;background:var(--c);color:var(--n);display:grid;place-items:center;font:700 1.5rem Bahnschrift,"Segoe UI",sans-serif}
+.rota b{color:var(--ink);font:700 1.3rem Bahnschrift,"Segoe UI",sans-serif;margin-bottom:4px}
+#como-funciona h2{margin-bottom:44px}
+@media (max-width:760px){.rota li{border-top:0;border-left:12px solid var(--c);padding:6px 0 32px 40px}.rota li:last-child{border-color:transparent}.rota li::before{left:-34px;top:0}.rota{margin-left:22px}}
+.demo{margin-top:20px;max-width:760px}
+.abas{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.abas button,.op button{font:600 1rem "Segoe UI",system-ui,sans-serif;cursor:pointer;border-radius:6px;padding:11px 16px;border:1px solid #5572a8;background:none;color:var(--ink)}
+.abas button[aria-pressed="true"]{background:#F2B705;border-color:#F2B705;color:#101A30}
+.palco{background:#fff;color:#18233b;border-radius:8px;padding:22px;min-height:320px}
+.palco .op{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.palco .op button{color:#18233b;border-color:#8b95a9;font-size:.95rem}
+.palco .op button[aria-pressed="true"]{background:#18233b;color:#fff}
+.palco .msg{background:#EEF1F6;color:#18233b}
+.palco .msg.me{background:#D8EFE4}
+.palco .bar i{background:#2457D6}
+.linha{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #d9dee8}
+.surge{animation:surge .35s cubic-bezier(.16,1,.3,1)}
+@keyframes surge{from{opacity:0;transform:translateY(8px)}}
 @media (prefers-reduced-motion:reduce){.surge{animation:none}}
+.tabela-leads{border-collapse:collapse;margin:14px 0 4px;width:100%;max-width:460px;font-variant-numeric:tabular-nums}
+.tabela-leads caption{text-align:left;font:700 1.1rem Bahnschrift,"Segoe UI",sans-serif;padding-bottom:6px}
+.tabela-leads th,.tabela-leads td{text-align:left;padding:9px 10px;border-top:1px solid #33415f}
+.tabela-leads thead th{color:var(--mut);font-weight:600;font-size:.9rem;border-top:0}
+.tabela-leads tbody th{font-weight:700}
+.tabela-leads tbody td:last-child{font-weight:700;color:#F2B705}
+.nota-leads{font-size:.9rem;margin:6px 0 0}
 </style>
 </head>
 <body>
 <div id="pagina">
 <header>
   <nav class="w" aria-label="Principal">
-    <a href="#topo"><img src="logo-claro.svg" alt="K&amp;P Consulting" width="150" height="40"></a>
-    <span class="menu"><a class="so-pc" href="#servicos">Serviços</a><a class="so-pc" href="#simulador">Simulador</a><a href="#precos">Preços</a><a class="so-pc" href="#experimente">Exemplos</a><a class="so-pc" href="#produtos">Produtos</a><a class="so-pc" href="#quem">Quem somos</a><a href="#contato">Contato</a><a class="li" href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener" aria-label="LinkedIn de Kelvin Santos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a><button type="button" class="idioma" data-lang="en" lang="en">EN</button></span>
+    <img src="logo-claro.svg" alt="K&amp;P Consulting" width="180" height="48">
+    <span><a href="#servicos">Serviços</a><a href="#experimente">Exemplos</a><a href="#contato">Contato</a><button type="button" class="idioma" data-lang="en" lang="en">English</button></span>
   </nav>
-</header>
-<main id="topo">
-<section class="w hero">
-  <div>
-    <h1>Menos planilha solta. Mais <span class="acc">controle</span> do seu negócio.</h1>
-    <p>Secretária com IA no WhatsApp, painéis de vendas e sistemas sob medida para pequenos negócios organizarem o atendimento, enxergarem os números e encontrarem novos clientes.</p>
-    <div class="acoes"><a class="btn" href="#precos">Ver preços</a><a class="btn sec" href="#contato">Pedir um orçamento</a></div>
-    <div class="selo"><span>Secretária com IA personalizada para o seu negócio</span><span>Sem taxa de implantação</span><span>Acompanhamento total</span></div>
-    <ul class="chips"><li>Secretária com IA</li><li>Painéis de vendas</li><li>Sistemas de gestão</li><li>Captação de leads</li><li>Criação de sites</li></ul>
-  </div>
-  <div class="visual">
-  <div class="selo-flutua"><b>R$ 600/mês + API</b><span>Secretária com IA, sem taxa de implantação</span></div>
-  <svg class="rede" viewBox="0 0 520 440" role="img" aria-label="Mapa: atendimento, números, sistemas, novos clientes, mercado e finanças passam pela estação seu negócio">
-    <path stroke="#5cc8ff" d="M30 60H150L254 164V220"/>
-    <path stroke="#6ea8ff" d="M490 60H370L266 164V220"/>
-    <path stroke="#3DDC97" d="M30 220H260"/>
-    <path stroke="#F2B705" d="M490 300H340L260 220"/>
-    <path stroke="#c08cff" d="M80 370H110L260 220"/>
-    <path stroke="#ff6fa3" d="M260 220V380"/>
-    <circle class="pulso" r="6" style="fill:#5cc8ff;stroke:#eef3ff;stroke-width:2"><animateMotion dur="2.60s" begin="1.20s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear" path="M30 60H150L254 164V220"/></circle><circle class="pulso" r="6" style="fill:#6ea8ff;stroke:#eef3ff;stroke-width:2"><animateMotion dur="2.95s" begin="1.45s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear" path="M490 60H370L266 164V220"/></circle><circle class="pulso" r="6" style="fill:#3DDC97;stroke:#eef3ff;stroke-width:2"><animateMotion dur="3.30s" begin="1.70s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear" path="M30 220H260"/></circle><circle class="pulso" r="6" style="fill:#F2B705;stroke:#eef3ff;stroke-width:2"><animateMotion dur="3.65s" begin="1.95s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear" path="M490 300H340L260 220"/></circle><circle class="pulso" r="6" style="fill:#c08cff;stroke:#eef3ff;stroke-width:2"><animateMotion dur="4.00s" begin="2.20s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear" path="M80 370H110L260 220"/></circle><circle class="pulso" r="6" style="fill:#ff6fa3;stroke:#eef3ff;stroke-width:2"><animateMotion dur="4.35s" begin="2.45s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M260 220V380"/></circle>
-    <circle cx="30" cy="60" r="11"/><circle cx="490" cy="60" r="11"/><circle cx="30" cy="220" r="11"/><circle cx="490" cy="300" r="11"/><circle cx="80" cy="370" r="11"/><circle cx="260" cy="380" r="11"/><circle cx="260" cy="220" r="30"/>
-    <text x="20" y="36">Atendimento</text><text x="500" y="36" text-anchor="end">Números</text><text x="20" y="196">Sistemas</text><text x="500" y="338" text-anchor="end">Novos clientes</text><text x="20" y="410">Mercado</text><text x="260" y="420" text-anchor="middle">Finanças</text><text x="300" y="228">Seu negócio</text>
-  </svg>
-  </div>
-</section>
-<section class="w faixa" aria-label="Por que confiar"><div class="confianca"><div><b>Desde 2020</b><span>trabalhando com dados e BI</span></div><div><b>Power BI · SQL · Python</b><span>e automação com IA</span></div><div><b>LGPD</b><span>combinada por escrito em cada projeto</span></div><div><b>Proposta</b><span>escopo, prazo e valor antes de começar</span></div></div></section>
-
-<section class="alt"><div class="w">
-  <h2>Isso acontece aí?</h2>
-  <p class="sub">Três sinais de que o negócio está dependendo de memória e planilha.</p>
-  <div class="grade">
-    <div class="card" style="--c:var(--acc)"><h3>Mensagem sem resposta</h3><p class="mut">O cliente chama no WhatsApp e o recado se perde.</p><a class="ver" href="#atendimento">Ver Secretária com IA</a></div>
-    <div class="card" style="--c:var(--blue)"><h3>Número que ninguém sabe</h3><p class="mut">Para saber quanto vendeu, alguém precisa montar uma planilha.</p><a class="ver" href="#numeros">Ver painéis</a></div>
-    <div class="card" style="--c:var(--yellow)"><h3>Prazo esquecido</h3><p class="mut">Tarefas e reuniões dependem da memória de uma pessoa.</p><a class="ver" href="#atendimento">Ver Secretária com IA</a></div>
-  </div>
-</div></section>
-
-<section class="w servicos" id="servicos">
-  <h2>Sete serviços, um objetivo: seu negócio</h2>
-  <p class="sub">Comece por um e adicione os outros quando fizer sentido.</p>
-  <div class="grade">
-    <div class="card" id="atendimento" style="--c:var(--acc)"><h3>Secretária com IA</h3><p class="mut">Personalizada para o seu negócio, conversa com inteligência com seus clientes no WhatsApp, organiza agenda e tarefas, lembra prazos e encaminha recados.</p><details class="mais"><summary>Saiba mais</summary><p><b>Para quem é:</b> quem perde recados e prazos no WhatsApp.</p><p><b>O que você recebe:</b> o assistente configurado com sua agenda, suas tarefas, suas regras de atendimento e a cultura da sua empresa: o jeito de falar, o tom e os valores que seus clientes já conhecem.</p><p><b>O que precisamos de você:</b> um número de WhatsApp, a agenda e exemplos de como vocês falam com os clientes (mensagens, respostas comuns, o que nunca dizer).</p></details><a class="pilula" data-plano="Secretária com IA" href="#contato">Quero este</a></div>
-    <div class="card" id="numeros" style="--c:var(--blue)"><h3>Painéis de vendas e financeiro</h3><p class="mut">Veja vendas, dinheiro e operação em um só lugar, a partir das suas planilhas (Power BI ou web).</p><details class="mais"><summary>Saiba mais</summary><p><b>Para quem é:</b> quem monta relatório à mão para saber como foi o mês.</p><p><b>O que você recebe:</b> um painel com os indicadores combinados e a explicação de como ler cada um.</p><p><b>O que precisamos de você:</b> as planilhas ou o acesso aos dados do seu sistema.</p></details><a class="pilula" data-plano="Painéis de vendas e financeiro" href="#contato">Quero este</a></div>
-    <div class="card" id="sistemas" style="--c:var(--green)"><h3>Sistemas de gestão</h3><p class="mut">Sistemas sob medida para clientes, pedidos, estoque e fretes.</p><details class="mais"><summary>Saiba mais</summary><p><b>Para quem é:</b> quem já não consegue controlar clientes, pedidos ou estoque em planilha.</p><p><b>O que você recebe:</b> um sistema com as telas e os cadastros combinados, entregue em etapas.</p><p><b>O que precisamos de você:</b> alguém que conheça o processo para explicar e testar.</p></details><a class="pilula" data-plano="Sistemas de gestão" href="#contato">Quero este</a></div>
-    <div class="card" id="clientes" style="--c:var(--yellow)"><h3>Captação de leads</h3><p class="mut">Uma planilha com 1.000 empresas do ramo e da cidade que você quer atender, com telefone, WhatsApp, e-mail e Instagram, pronta para a sua equipe chamar.</p><details class="mais"><summary>Saiba mais</summary><p><b>O que é um lead:</b> uma empresa com o perfil do seu cliente que ainda não compra de você.</p><p><b>Para quem é:</b> quem vende para outras empresas e quer saber onde procurar.</p><p><b>Como encontramos:</b> buscamos pelo ramo de atividade e pela cidade em fontes públicas (Google, o site da própria empresa e o cadastro da Receita Federal) e tiramos as empresas repetidas.</p><p><b>O que vem em cada linha:</b> nome, ramo, endereço, telefone, WhatsApp, e-mail, Instagram, site e CNPJ, quando a empresa divulga esses dados.</p><p><b>Leads quentes primeiro:</b> quem já pediu orçamento é priorizado pela chance de fechar. A lista de empresas é um contato novo.</p><p><b>O que precisamos de você:</b> o ramo, a cidade ou região e o perfil de cliente. O contato deve respeitar a LGPD.</p></details><a class="pilula" data-plano="Captação de leads" href="#contato">Quero este</a></div>
-    <div class="card" id="mercado" style="--c:var(--violet)"><h3>Inteligência de mercado</h3><p class="mut">Saiba quem compra mais, quem parou de comprar, como estão seus preços e o que o cliente acha.</p><details class="mais"><summary>Saiba mais</summary><p><b>Para quem é:</b> quem quer decidir preço, oferta e atenção a clientes com base em dados.</p><p><b>O que você recebe:</b> a análise da sua carteira e dos seus preços, com os principais pontos explicados.</p><p><b>O que precisamos de você:</b> o histórico de vendas e, para ouvir os clientes, a sua autorização para a pesquisa.</p></details><a class="pilula" data-plano="Inteligência de mercado" href="#contato">Quero este</a></div>
-    <div class="card" id="financas" style="--c:var(--pink)"><h3>Planejamento e resultado</h3><p class="mut">Saiba se o negócio dá lucro e para onde vai o dinheiro.</p><details class="mais"><summary>Saiba mais</summary><ul><li><b>Resultado do mês:</b> quanto entrou, quanto custou e quanto sobrou.</li><li><b>O que dá lucro:</b> margem por produto, cliente e operação.</li><li><b>Caixa:</b> entradas, saídas e previsão dos próximos meses.</li><li><b>Orçado x realizado:</b> budget, forecast e FP&amp;A.</li></ul><p>Não substitui o seu contador.</p></details><a class="pilula" data-plano="Planejamento e resultado" href="#contato">Quero este</a></div>
-    <div class="card" id="sites" style="--c:var(--blue)"><h3>Criação de sites</h3><p class="mut">Site para o seu negócio, pronto para o celular, com botão de WhatsApp e no ar. Criação a partir de R$ 800, conforme o escopo, mais a hospedagem.</p><details class="mais"><summary>Saiba mais</summary><p><b>Quanto custa criar:</b> a partir de R$ 800, pagamento único, para um site de uma página. O valor final depende do escopo: quantidade de páginas, formulários, área de clientes, loja ou integração com outros sistemas. Você recebe o valor fechado antes de começar.</p><p><b>Quanto custa manter no ar:</b> o site fica num servidor (VPS), cobrado à parte todo mês. Vai de R$ 50 por mês, para um site simples com poucas visitas, a mais de R$ 1.000 por mês, para sites com muito acesso, loja ou sistema. Indicamos o servidor certo na proposta.</p><p><b>Para quem é:</b> quem vende pelo WhatsApp e Instagram e ainda não tem um site para mandar aos clientes.</p><p><b>O que você recebe:</b> o site no ar, com seus serviços, contatos e botões que abrem o WhatsApp com a mensagem pronta.</p><p><b>O que precisamos de você:</b> textos, fotos e a lista de serviços. Exemplo: <a href="https://kelvinsantos-pixel.github.io/val-antoniazzi/" target="_blank" rel="noopener">site da Dra. Val Antoniazzi</a>.</p></details><a class="pilula" data-plano="Criação de site (a partir de R$ 800)" href="#contato">Quero este</a></div>
-  </div>
-  <div class="ecossistema">
-    <h3>Um ecossistema integrado dentro da sua empresa</h3>
-    <p>Conectamos o que você já usa (sistema de gestão, planilhas, WhatsApp e e-mail) com IA e automações. A informação passa de um lugar para o outro sem ninguém redigitar, e você acompanha tudo em um só painel. Entregamos tudo configurado e funcionando, para a sua empresa usar com total autonomia.</p>
-    <ul><li><b>Usa o que você já tem.</b> Não precisa trocar de sistema: se ele tiver API, o nosso vira um braço dele.</li><li><b>Automações.</b> Tarefas repetidas, como lançar pedido, mandar lembrete e montar relatório, passam a rodar sozinhas.</li><li><b>IA no dia a dia.</b> Atendimento, resumos e alertas feitos a partir dos dados da sua empresa.</li></ul>
-    <a class="btn sec" data-plano="Ecossistema integrado com IA e automações" href="#contato">Quero integrar minha empresa</a>
-  </div>
-  <div class="ecossistema clientes-bloco">
-    <h3>Recuperamos clientes perdidos e buscamos novos</h3>
-    <p>Antes de procurar gente nova, olhamos para quem já comprou de você. Depois, vamos ao mercado atrás de quem tem mais chance de fechar.</p>
-    <ul><li><b>Recuperar quem parou de comprar.</b> Revisitamos a base de clientes que você já tem, identificamos quem sumiu e por que deixou de comprar, e montamos a abordagem certa para trazer de volta.</li><li><b>Buscar leads quentes no mercado.</b> Encontramos empresas do seu ramo e da sua região com o perfil de quem compra de você, priorizando quem tem mais chance de fechar.</li></ul>
-    <a class="btn sec" data-plano="Recuperar clientes perdidos e buscar novos leads" href="#contato">Quero recuperar e conquistar clientes</a>
-  </div>
-</section>
-
-
-<section class="w" id="simulador">
-  <h2>Quanto o WhatsApp custa pro seu negócio?</h2>
-  <p class="sub">Gire os botões. A conta é sua: quanto tempo a equipe passa respondendo mensagem hoje.</p>
-  <div class="rack">
-    <div class="painel-knobs"><div class="modulo"><span class="num">01</span><div class="knob" role="slider" tabindex="0" aria-label="Mensagens por dia" aria-valuemin="5" aria-valuemax="200" aria-valuenow="40" data-step="5" data-k="1"><span class="tampa"><i></i></span></div><output class="val">40</output><span class="rot">Mensagens por dia</span><div class="eq" aria-hidden="true"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i><i style="--j:5"></i><i style="--j:6"></i><i style="--j:7"></i><i style="--j:8"></i></div></div><div class="modulo"><span class="num">02</span><div class="knob" role="slider" tabindex="0" aria-label="Minutos por mensagem" aria-valuemin="1" aria-valuemax="10" aria-valuenow="3" data-step="1" data-k="2"><span class="tampa"><i></i></span></div><output class="val">3</output><span class="rot">Minutos por mensagem</span><div class="eq" aria-hidden="true"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i><i style="--j:5"></i><i style="--j:6"></i><i style="--j:7"></i><i style="--j:8"></i></div></div><div class="modulo"><span class="num">03</span><div class="knob" role="slider" tabindex="0" aria-label="Valor da hora (R$)" aria-valuemin="10" aria-valuemax="100" aria-valuenow="25" data-step="5" data-k="3"><span class="tampa"><i></i></span></div><output class="val">25</output><span class="rot">Valor da hora (R$)</span><div class="eq" aria-hidden="true"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i><i style="--j:5"></i><i style="--j:6"></i><i style="--j:7"></i><i style="--j:8"></i></div></div></div>
-    <div class="leitura" aria-live="polite">
-      <p><b class="grande" data-out="h">44</b><span>horas por mês no WhatsApp</span></p>
-      <p><b class="grande" data-out="r">R$ 1.100</b><span>é quanto esse tempo custa por mês</span></p>
-      
-      <svg class="ao-vivo" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="av" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5cc8ff" stop-opacity=".45"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></linearGradient></defs><path class="av-area" fill="url(#av)"/><polyline class="av-linha"/><circle class="av-pt" r="4"/></svg>
-      <p class="mut nota-sim">Estimativa com 22 dias úteis. A Secretária com IA custa R$ 600/mês mais o uso da API, e pode mudar conforme o escopo e os custos da Meta.</p>
-      <a class="btn" data-plano="Secretária com IA (R$ 600/mês)" href="#contato">Quero tirar isso da equipe</a>
+  <div class="w hero">
+    <div>
+      <h1>Menos planilha solta. Mais controle do seu negócio.</h1>
+      <p>Painéis, sistemas e automações com IA para organizar o atendimento, enxergar os números e encontrar novos clientes.</p>
+      <a class="btn" href="#contato">Pedir um orçamento</a>
     </div>
+    <svg class="rede" viewBox="0 0 520 440" role="img" aria-label="Mapa: atendimento, números, sistemas, novos clientes, mercado e finanças passam pela estação seu negócio">
+      <path stroke="#E4572E" d="M30 60H150L254 164V220"/>
+      <path stroke="#2457D6" d="M490 60H370L266 164V220"/>
+      <path stroke="#0A8F5B" d="M30 220H260"/>
+      <path stroke="#F2B705" d="M490 300H340L260 220"/>
+      <path stroke="#7B3FA0" d="M80 370H110L260 220"/>
+      <circle cx="30" cy="60" r="11"/><circle cx="490" cy="60" r="11"/><circle cx="30" cy="220" r="11"/><circle cx="490" cy="300" r="11"/><circle cx="80" cy="370" r="11"/>
+      <path stroke="#C2185B" d="M260 220V380"/>
+      <circle cx="260" cy="380" r="11"/>
+      <circle cx="260" cy="220" r="30"/>
+      <text x="20" y="36">Atendimento</text>
+      <text x="500" y="36" text-anchor="end">Números</text>
+      <text x="20" y="196">Sistemas</text>
+      <text x="500" y="338" text-anchor="end">Novos clientes</text>
+      <text x="20" y="410">Mercado</text>
+      <text x="260" y="420" text-anchor="middle">Finanças</text>
+      <text x="300" y="228">Seu negócio</text>
+    </svg>
   </div>
-</section>
-<section class="alt" id="precos"><div class="w">
-  <h2>Preço claro, sem surpresa</h2>
-  <p class="sub">Você sabe quanto vai investir antes de começar.</p>
-  <div class="precos">
-    <div class="plano"><h3>Captação de leads</h3><p class="mut">1.000 empresas com o perfil do seu cliente, prontas para a sua equipe chamar.</p><p class="de">&nbsp;</p><p class="preco">R$ 400</p><p class="obs">Lista com 1.000 leads: cada lead sai a R$ 0,40 · + impostos da NF</p><ul><li>Você escolhe o ramo de atividade e a cidade ou região</li><li>Telefone, WhatsApp, e-mail e Instagram, quando a empresa divulga</li><li>Dados públicos (Google, site da empresa e Receita Federal), sem repetidas</li><li>Planilha pronta para a equipe de vendas usar</li></ul><a class="btn sec" data-plano="Captação de leads (1.000 leads por R$ 400)" href="#contato">Quero uma lista</a></div>
-    <div class="plano destaque"><span class="fita">Mais procurado</span><h3>Secretária com IA</h3><p class="mut">Personalizada para o seu negócio, com inteligência ao conversar com seus clientes.</p><p class="de">&nbsp;</p><p class="preco">R$ 600<small>/mês</small></p><p class="obs">+ uso da API · + impostos da NF · Sem taxa de implantação · O valor pode mudar conforme o escopo do cliente e os custos da Meta (WhatsApp)</p><ul><li>Escopo combinado com você antes de começar</li><li>Personalizada com a cultura da sua empresa, sua agenda e suas regras</li><li>Organiza tarefas e lembra prazos</li><li>Encaminha recados para a pessoa certa</li><li>Acompanhamento total durante o contrato</li><li>Custo da API pago pelo cliente, conforme o uso</li></ul><a class="btn" data-plano="Secretária com IA (R$ 600/mês)" href="#contato">Quero a secretária</a></div>
-    <div class="plano"><h3>Criação de site</h3><p class="mut">Site para o seu negócio, no ar e pronto para o celular. O valor depende do escopo.</p><p class="de">a partir de</p><p class="preco">R$ 800</p><p class="obs">Criação: pagamento único · + impostos da NF</p><ul><li>Hospedagem (VPS) à parte, todo mês: de R$ 50 a mais de R$ 1.000, conforme o tamanho e o acesso do site</li><li>Seus serviços, contatos e fotos</li><li>Botões que abrem o WhatsApp com mensagem pronta</li><li>Pronto para celular e computador</li><li>Publicado e no ar</li></ul><a class="btn sec" data-plano="Criação de site (a partir de R$ 800)" href="#contato">Quero um site</a></div>
-    <div class="plano"><h3>Painel ou orçamento automático</h3><p class="mut">Escolha um: seus números em um só lugar (Power BI ou web) ou um gerador automático de cotações e orçamentos dentro do seu escopo.</p><p class="de">&nbsp;</p><p class="preco">R$ 2.000</p><p class="obs">Pagamento único por projeto · hospedagem à parte · + impostos da NF</p><ul><li><b>Painel:</b> feito a partir das suas planilhas ou do seu sistema, com os indicadores combinados e a explicação de cada um</li><li><b>Orçamento automático:</b> monta cotações e orçamentos com os seus produtos, preços e regras</li><li>Escopo combinado com você antes de começar</li></ul><a class="btn sec" data-plano="Painel ou orçamento automático (R$ 2.000)" href="#contato">Quero este</a></div>
-    <div class="plano largo"><h3>Projetos sob medida</h3><p class="mut">Sistemas de gestão, criação de SaaS, inteligência de mercado e planejamento financeiro.</p><p class="de">&nbsp;</p><p class="preco" style="font-size:1.8rem">Sob orçamento</p><p class="obs">Valor fechado antes de começar · + impostos da NF</p><ul><li>Conversa inicial para entender o problema</li><li>Escopo, prazo e valor por escrito</li><li>Entrega em etapas, com testes</li></ul><a class="btn sec" data-plano="Projeto sob medida" href="#contato">Pedir proposta</a></div>
+</header>
+<main>
+<section class="dores"><div class="w">
+  <h2>Isso acontece aí?</h2>
+  <div class="tres">
+    <div><h3>Mensagem sem resposta</h3><p class="mut">O cliente chama no WhatsApp e o recado se perde.</p><a class="ver" style="--c:var(--coral)" href="#atendimento">Ver Secretária com IA</a></div>
+    <div><h3>Número que ninguém sabe</h3><p class="mut">Para saber quanto vendeu, alguém precisa montar uma planilha.</p><a class="ver" style="--c:var(--blue)" href="#numeros">Ver painéis</a></div>
+    <div><h3>Prazo esquecido</h3><p class="mut">Tarefas e reuniões dependem da memória de uma pessoa.</p><a class="ver" style="--c:var(--coral)" href="#atendimento">Ver Secretária com IA</a></div>
   </div>
-  <p class="nota-preco">Valores “a partir de” variam conforme o volume de dados e o escopo; o valor final vem na proposta por escrito. Na Secretária com IA, o custo de uso da API é pago pelo cliente e estimado antes de começar. Nos serviços de pagamento único, a hospedagem em servidor próprio (VPS) também fica por conta do cliente, com o valor informado na proposta.</p>
 </div></section>
-
+<section class="w" id="servicos">
+  <h2>Seis serviços, um objetivo: seu negócio</h2>
+  <ul class="linhas">
+    <li id="atendimento" style="--c:var(--coral)"><div><h3>Secretária com IA</h3><p class="mut">Um assistente no WhatsApp que organiza agenda e tarefas, lembra prazos e encaminha recados.</p><details class="mais"><summary>Saiba mais</summary><p><b>Para quem é:</b> quem perde recados e prazos no WhatsApp.</p><p><b>O que você recebe:</b> o assistente configurado com sua agenda, suas tarefas e suas regras de atendimento.</p><p><b>O que precisamos de você:</b> um número de WhatsApp e a agenda. A forma de conexão com o WhatsApp, seus riscos e custos vêm na proposta.</p></details></div></li>
+    <li id="numeros" style="--c:var(--blue)"><div><h3>Painéis de vendas e financeiro</h3><p class="mut">Veja vendas, dinheiro e operação em um só lugar, a partir das suas planilhas (Power BI ou web).</p><details class="mais"><summary>Saiba mais</summary><p><b>Para quem é:</b> quem monta relatório à mão para saber como foi o mês.</p><p><b>O que você recebe:</b> um painel com os indicadores combinados e a explicação de como ler cada um.</p><p><b>O que precisamos de você:</b> as planilhas ou o acesso aos dados do seu sistema.</p></details></div></li>
+    <li id="sistemas" style="--c:var(--green)"><div><h3>Sistemas de gestão</h3><p class="mut">Sistemas sob medida para clientes, pedidos, estoque e fretes.</p><details class="mais"><summary>Saiba mais</summary><p><b>Para quem é:</b> quem já não consegue controlar clientes, pedidos ou estoque em planilha.</p><p><b>O que você recebe:</b> um sistema com as telas e os cadastros combinados, entregue em etapas.</p><p><b>O que precisamos de você:</b> alguém que conheça o processo para explicar e testar.</p></details></div></li>
+    <li id="clientes" style="--c:var(--yellow)"><div><h3>Captação de leads</h3><p class="mut">Lista organizada de empresas do ramo e da cidade que você quer atender.</p><p class="quentes"><b>Leads quentes primeiro:</b> classificamos os orçamentos em aberto por temperatura, para a equipe de vendas dar prioridade a quem tem mais chance de fechar. Vale para quem já pediu orçamento; a lista de empresas é um contato novo.</p><table class="tabela-leads"><caption>Pacotes de leads</caption><thead><tr><th scope="col">Pacote</th><th scope="col">Por lead</th><th scope="col">Total</th></tr></thead><tbody><tr><th scope="row">1.000 leads</th><td>R$ 0,30</td><td>R$ 300</td></tr><tr><th scope="row">600 leads</th><td>R$ 0,40</td><td>R$ 240</td></tr><tr><th scope="row">400 leads</th><td>R$ 0,50</td><td>R$ 200</td></tr></tbody></table><p class="mut nota-leads">Quanto maior o pacote, menor o valor por lead.</p><details class="mais"><summary>Saiba mais</summary><p><b>Para quem é:</b> quem vende para outras empresas e quer saber onde procurar.</p><p><b>O que você recebe:</b> uma planilha com dados públicos de contato das empresas, organizada para a equipe usar.</p><p><b>O que precisamos de você:</b> o ramo, a cidade ou região e o perfil de cliente que você busca. O contato deve respeitar a LGPD.</p></details></div></li>
+    <li id="mercado" style="--c:var(--violet)"><div><h3>Inteligência de mercado</h3><p class="mut">Saiba quem compra mais, quem parou de comprar, como estão seus preços e o que o cliente acha.</p><details class="mais"><summary>Saiba mais</summary><p><b>Para quem é:</b> quem quer decidir preço, oferta e atenção a clientes com base em dados.</p><p><b>O que você recebe:</b> a análise da sua carteira e dos seus preços, com os principais pontos explicados.</p><p><b>O que precisamos de você:</b> o histórico de vendas e, para ouvir os clientes, a sua autorização para a pesquisa.</p></details></div></li>
+    <li id="financas" style="--c:#C2185B"><div><h3>Planejamento e resultado</h3><p class="mut">Saiba se o negócio dá lucro e para onde vai o dinheiro.</p><ul class="mut itens"><li><b>Resultado do mês:</b> quanto entrou, quanto custou e quanto sobrou.</li><li><b>O que dá lucro:</b> margem por produto, cliente e operação.</li><li><b>Caixa:</b> entradas, saídas e previsão dos próximos meses.</li><li><b>Orçado x realizado:</b> o plano, as revisões e o que aconteceu (budget, forecast e FP&amp;A).</li></ul><details class="mais"><summary>Saiba mais</summary><p><b>Para quem é:</b> quem vende, mas não sabe ao certo quanto sobra.</p><p><b>O que você recebe:</b> relatórios de resultado, margem e caixa, comparados com o que foi planejado.</p><p><b>O que precisamos de você:</b> os lançamentos de vendas, custos e despesas. Não substitui o seu contador.</p></details></div></li>
+    <li class="fim"><h3>Seu negócio no controle</h3></li>
+  </ul>
+  <p class="integra"><b>Não precisa trocar o seu sistema.</b> Se ele tiver API, o nosso se conecta e vira um braço dele.</p>
+</section>
 <section class="w" id="experimente">
   <h2>Experimente</h2>
-  <p class="sub">Clique em uma opção e veja o que acontece. Dados fictícios.</p>
+  <p class="mut">Clique em uma opção e veja o que acontece. Dados fictícios.</p>
   <div class="demo"></div>
 </section>
-
-<section class="alt" id="produtos"><div class="w">
+<section class="w" id="produtos">
   <h2>Produtos que criamos</h2>
-  <p class="sub">Toque em cada produto para ver o que ele faz e o que muda na sua empresa.</p>
-  <div class="prod-abas"><div class="prod-lista" role="tablist" aria-label="Produtos"><button type="button" role="tab" id="tab-smartstock" aria-controls="pp-smartstock" aria-selected="true"><b>SmartStock</b><span>Previsão de estoque e cotação de frete</span></button><button type="button" role="tab" id="tab-market-share" aria-controls="pp-market-share" aria-selected="false" tabindex="-1"><b>Market Share</b><span>Sua fatia do mercado</span></button><button type="button" role="tab" id="tab-elasticidade" aria-controls="pp-elasticidade" aria-selected="false" tabindex="-1"><b>Elasticidade de preço</b><span>Como a venda reage ao preço</span></button><button type="button" role="tab" id="tab-pvm" aria-controls="pp-pvm" aria-selected="false" tabindex="-1"><b>Análise PVM</b><span>Por que o faturamento mudou</span></button><button type="button" role="tab" id="tab-ticket" aria-controls="pp-ticket" aria-selected="false" tabindex="-1"><b>Ticket médio</b><span>Quanto vale cada venda</span></button><button type="button" role="tab" id="tab-saas" aria-controls="pp-saas" aria-selected="false" tabindex="-1"><b>Criação de SaaS</b><span>Seu processo virando sistema na web</span></button><button type="button" role="tab" id="tab-rfv" aria-controls="pp-rfv" aria-selected="false" tabindex="-1"><b>Análise RFV</b><span>Quem fidelizar e quem recuperar</span></button><button type="button" role="tab" id="tab-leads" aria-controls="pp-leads" aria-selected="false" tabindex="-1"><b>Buscador de Leads</b><span>Lista pronta para prospectar</span></button></div><div class="prod-painel" role="tabpanel" id="pp-smartstock" aria-labelledby="tab-smartstock"><h3>SmartStock</h3><p class="lema">Previsão de estoque e cotação de frete</p><h4>O que é</h4><p>Um sistema que calcula quanto de cada produto você vai precisar nos próximos meses e compara as cotações de frete das transportadoras.</p><h4>O que agrega na sua empresa</h4><ul class="ganhos"><li>Menos dinheiro parado em estoque que não gira</li><li>Menos produto faltando quando o cliente pede</li><li>Frete escolhido por custo e prazo, não no chute</li></ul><p class="pq"><b>Para quem:</b> distribuidoras, lojas e indústrias que compram e enviam mercadoria com frequência.</p><a class="btn" data-plano="SmartStock" href="#contato">Quero este produto</a></div><div class="prod-painel" role="tabpanel" id="pp-market-share" aria-labelledby="tab-market-share" hidden><h3>Market Share</h3><p class="lema">Sua fatia do mercado</p><h4>O que é</h4><p>Um painel que mostra quanto do mercado você tem, por região e por produto, em comparação com a concorrência.</p><h4>O que agrega na sua empresa</h4><ul class="ganhos"><li>Saber onde você já é forte e onde está perdendo espaço</li><li>Direcionar vendedores e verba para as regiões com mais potencial</li><li>Acompanhar mês a mês se a estratégia está funcionando</li></ul><p class="pq"><b>Para quem:</b> quem vende em várias cidades ou regiões e quer crescer com critério.</p><a class="btn" data-plano="Market Share" href="#contato">Quero este produto</a></div><div class="prod-painel" role="tabpanel" id="pp-elasticidade" aria-labelledby="tab-elasticidade" hidden><h3>Elasticidade de preço</h3><p class="lema">Como a venda reage ao preço</p><h4>O que é</h4><p>Uma análise, produto a produto, de quanto a venda muda quando o preço sobe ou desce.</p><h4>O que agrega na sua empresa</h4><ul class="ganhos"><li>Reajustar preço sem perder venda</li><li>Descobrir em quais produtos dá para ganhar margem</li><li>Saber em quais o desconto realmente traz volume</li></ul><p class="pq"><b>Para quem:</b> quem tem muitos produtos e mexe em preço com frequência.</p><a class="btn" data-plano="Elasticidade de preço" href="#contato">Quero este produto</a></div><div class="prod-painel" role="tabpanel" id="pp-pvm" aria-labelledby="tab-pvm" hidden><h3>Análise PVM</h3><p class="lema">Por que o faturamento mudou</p><h4>O que é</h4><p>Separa a variação do faturamento em três partes: preço, volume vendido e mix (a combinação de produtos).</p><h4>O que agrega na sua empresa</h4><ul class="ganhos"><li>Entender com números por que o mês foi melhor ou pior</li><li>Agir na causa certa em vez de cortar no escuro</li><li>Explicar o resultado para sócios ou diretoria com clareza</li></ul><p class="pq"><b>Para quem:</b> gestores que precisam explicar e melhorar o resultado.</p><a class="btn" data-plano="Análise PVM" href="#contato">Quero este produto</a></div><div class="prod-painel" role="tabpanel" id="pp-ticket" aria-labelledby="tab-ticket" hidden><h3>Ticket médio</h3><p class="lema">Quanto vale cada venda</p><h4>O que é</h4><p>Acompanha quanto cada venda vale em média, por período, produto, cliente e vendedor.</p><h4>O que agrega na sua empresa</h4><ul class="ganhos"><li>Achar oportunidades de combo e venda adicional</li><li>Criar metas por vendedor com base em dados</li><li>Aumentar o faturamento sem precisar de mais clientes</li></ul><p class="pq"><b>Para quem:</b> varejo, lojas virtuais e distribuidores.</p><a class="btn" data-plano="Ticket médio" href="#contato">Quero este produto</a></div><div class="prod-painel" role="tabpanel" id="pp-saas" aria-labelledby="tab-saas" hidden><h3>Criação de SaaS</h3><p class="lema">Seu processo virando sistema na web</p><h4>O que é</h4><p>Transformamos sua ideia ou seu processo em um sistema na web com login, usado pelo navegador, sem instalar nada.</p><h4>O que agrega na sua empresa</h4><ul class="ganhos"><li>Processo padronizado, sem depender de planilha ou de uma pessoa</li><li>Acesso de qualquer lugar, pelo computador ou pelo celular</li><li>Se fizer sentido, um produto que você pode vender para outras empresas</li></ul><p class="pq"><b>Para quem:</b> quem tem um processo rodando em planilha ou a ideia de um software. Hospedagem à parte.</p><a class="btn" data-plano="Criação de SaaS" href="#contato">Quero este produto</a></div><div class="prod-painel" role="tabpanel" id="pp-rfv" aria-labelledby="tab-rfv" hidden><h3>Análise RFV</h3><p class="lema">Quem fidelizar e quem recuperar</p><h4>O que é</h4><p>Classifica seus clientes por recência (quando comprou), frequência (quantas vezes) e valor (quanto gastou).</p><h4>O que agrega na sua empresa</h4><ul class="ganhos"><li>Saber quem são os melhores clientes e cuidar deles</li><li>Ver quem está esfriando e agir antes de perder</li><li>Campanhas certas para cada grupo, sem desperdiçar verba</li></ul><p class="pq"><b>Para quem:</b> empresas com clientes que compram mais de uma vez.</p><a class="btn" data-plano="Análise RFV" href="#contato">Quero este produto</a></div><div class="prod-painel" role="tabpanel" id="pp-leads" aria-labelledby="tab-leads" hidden><h3>Buscador de Leads</h3><p class="lema">Lista pronta para prospectar</p><h4>O que é</h4><p>Encontra empresas por ramo e cidade e entrega uma planilha organizada com os contatos públicos.</p><h4>O que agrega na sua empresa</h4><ul class="ganhos"><li>Equipe de vendas com lista pronta, sem perder tempo procurando contato</li><li>Prospecção focada no perfil de cliente que você quer</li><li>Dados públicos, com o uso combinado dentro da LGPD</li></ul><p class="pq"><b>Para quem:</b> quem vende para outras empresas.</p><a class="btn" data-plano="Buscador de Leads" href="#contato">Quero este produto</a></div></div>
-</div></section>
-
+  <dl class="produtos">
+    <div><dt>SmartStock</dt><dd>Prevê a necessidade de estoque e compara cotações de frete, para comprar e enviar com mais critério.</dd></div>
+    <div><dt>Market Share</dt><dd>Mostra sua posição em relação à concorrência e onde há espaço para crescer.</dd></div>
+    <div><dt>Elasticidade de preço</dt><dd>Acompanha, produto a produto, como a venda reage quando o preço muda.</dd></div>
+    <div><dt>Análise PVM (preço, volume e mix)</dt><dd>Explica por que o faturamento mudou: preço, quantidade vendida ou composição dos produtos.</dd></div>
+    <div><dt>Ticket médio</dt><dd>Mostra quanto cada venda vale em média e compara por período, produto e cliente, com filtros, rankings e gráficos. Ajuda a ver onde dá para vender mais por pedido.</dd></div>
+    <div><dt>Criação de SaaS</dt><dd>Transformamos sua ideia ou seu processo em um sistema na web, com acesso por login, que sua equipe ou seus clientes usam pelo navegador, sem instalar nada. Começamos por uma primeira versão e evoluímos em etapas.</dd></div>
+    <div><dt>Análise RFV</dt><dd>Separa seus clientes por três perguntas: há quanto tempo compraram (recência), quantas vezes compram (frequência) e quanto gastam (valor). Assim você sabe quem fidelizar, quem recuperar e quem está esfriando.</dd></div>
+    <div><dt>Buscador de Leads</dt><dd>Encontra empresas por ramo de atividade e cidade e entrega uma planilha organizada com os contatos públicos. São contatos novos: ficam quentes quando respondem e pedem orçamento, e então entram na fila de prioridade da sua equipe.</dd></div>
+  </dl>
+</section>
+<section class="w" id="seguranca">
+  <h2>Segurança da informação e dos dados</h2>
+  <p>Prezamos pela segurança das informações da sua empresa e dos seus clientes. Em cada projeto, nosso compromisso é:</p>
+  <ul class="compromissos"><li>usar somente os dados necessários para o serviço;</li><li>limitar o acesso a quem precisa deles;</li><li>não vender nem compartilhar os seus dados sem autorização;</li><li>seguir a LGPD e combinar por escrito como os dados são guardados e apagados.</li></ul>
+</section>
 <section class="w" id="como-funciona">
   <h2>Como funciona</h2>
-  <p class="sub">Do primeiro contato à entrega, sem surpresa.</p>
   <ol class="rota">
-    <li><b>Conversa inicial</b>Entendemos o problema.</li>
-    <li><b>Proposta</b>Escopo, prazo e valor por escrito.</li>
-    <li><b>Implantação</b>Entrega em etapas, com testes, tudo configurado e funcionando.</li>
-    <li><b>Suporte</b>Ajustes combinados na proposta.</li>
+    <li><b>Conversa inicial:</b> entendemos o problema.</li>
+    <li><b>Proposta:</b> escopo, prazo e valor por escrito.</li>
+    <li><b>Implantação:</b> entrega em etapas, com testes.</li>
+    <li><b>Suporte:</b> ajustes combinados na proposta.</li>
   </ol>
-  <p class="integra"><b>Sua empresa com total autonomia.</b> Deixamos tudo configurado e funcionando e explicamos como usar, para a sua equipe tocar o dia a dia sem depender de nós. Se precisar, o suporte continua disponível nos termos da proposta.</p>
 </section>
-
-<section class="alt" id="quem"><div class="w">
-<details class="aba-quem"><summary><span><b>Quem somos</b><small>A K&amp;P, como cuidamos dos seus dados e quem é o Kelvin</small></span><i aria-hidden="true"></i></summary>
-<div class="quem">
-  <div>
-    <h2>Dados para quem toca o negócio</h2>
-    <p>A <b>K&amp;P Consulting</b> é uma consultoria de dados, sistemas e automação com IA, de Contagem/MG. Ajudamos pequenos negócios a sair das planilhas soltas: organizar o atendimento, enxergar os números e decidir com mais segurança.</p>
-    <p class="mut">Começamos entendendo o problema, entregamos em etapas com testes e aproveitamos o sistema que você já usa sempre que ele permitir.</p>
-    <h3 style="margin-top:28px">Segurança dos seus dados</h3>
-    <ul class="seg"><li>Usamos somente os dados necessários para o serviço.</li><li>O acesso fica limitado a quem precisa.</li><li>Não vendemos nem compartilhamos seus dados sem autorização.</li><li>Seguimos a LGPD e combinamos por escrito como os dados são guardados e apagados.</li></ul>
-  </div>
-  <div class="perfil">
-    <h3>Kelvin Santos</h3>
-    <p class="mut">Analista de Inteligência de Mercado e BI. Trabalha com dados desde 2020, com passagens por consultoria, logística e indústria. Pós-graduação em Data Science em andamento.</p>
-    <h4 class="traj-h">Trajetória</h4><ol class="traj"><li><b>JFA Eletrônicos</b><span>Inteligência de Mercado Sênior: market share, RFV e churn. Criou o SmartStock.</span></li><li><b>Grupo Bamaq</b><span>Inteligência de Mercado Sênior: carteira de clientes por RFV.</span></li><li><b>Soma Logística</b><span>BI Pleno: bancos de dados e Power BI com APIs.</span></li><li><b>Data Science</b><span>pós-graduação em andamento.</span></li></ol>
-    <a class="btn lk" href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>Ver perfil no LinkedIn</a>
-  </div>
-</div>
-</details></div></section>
-
-<section class="w"><div class="banda"><div><h2>Vamos conversar sobre o seu negócio?</h2><p>Uma conversa curta pelo WhatsApp, sem compromisso. Você sai com a proposta por escrito.</p></div><a class="btn branco" data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43 2.52 0 4.89.98 6.67 2.77a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.43-9.44 9.43zm8.02-17.45A11.27 11.27 0 0 0 12.05.73C5.8.73.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.02-1.58a11.3 11.3 0 0 0 5.41 1.38h.01c6.24 0 11.32-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.01z"/></svg>Chamar no WhatsApp</a></div></section>
-<section class="w duvidas"><div class="faq-intro"><h2>Perguntas frequentes</h2><p class="mut">Não achou sua dúvida? Mande uma mensagem que eu respondo pessoalmente.</p><a class="ver" data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener">Perguntar no WhatsApp</a></div><div class="faq-lista"><details class="faq"><summary>Quanto custa?</summary><p>A Secretária com IA custa R$ 600 por mês mais o uso da API, sem taxa de implantação. O valor pode mudar conforme o escopo do cliente e os custos da Meta (WhatsApp). Cada painel ou gerador de orçamentos automático custa R$ 2.000, listas de 1.000 leads custam R$ 400 (R$ 0,40 por lead) e a criação de site começa em R$ 800, conforme o escopo, mais a hospedagem (VPS) mensal, de R$ 50 a mais de R$ 1.000. Sistemas e projetos sob medida têm valor fechado na proposta, antes de qualquer trabalho. A todos os valores somam-se os impostos da nota fiscal.</p></details><details class="faq"><summary>Tem taxa de implantação na secretária?</summary><p>Não. Você paga a mensalidade de R$ 600, que pode mudar conforme o escopo e os custos da Meta. O custo da API de IA e do WhatsApp fica por conta do cliente, conforme o uso, e é estimado na proposta antes de começar.</p></details><details class="faq"><summary>Qual o prazo?</summary><p>É definido na proposta, conforme o tamanho do projeto.</p></details><details class="faq"><summary>Preciso trocar meu sistema atual?</summary><p>Não. Se o seu sistema tiver API (uma porta de integração), nossas soluções se conectam a ele e funcionam como um braço do que você já usa. Sem API, avaliamos juntos outra forma de aproveitar os dados.</p></details></div></section>
-
-<section class="alt" id="contato"><div class="w contato">
-  <div><h2>Fale com a gente</h2><p class="mut">Conte o que está atrapalhando o seu dia. A conversa começa pelo problema, não pela ferramenta.</p><ol class="passos"><li>Você descreve o que precisa.</li><li>Conversamos para entender o processo.</li><li>Você recebe a proposta por escrito.</li></ol><p class="direto"><b>WhatsApp</b><a class="zap-link" data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener">(31) 9 8917-6050</a></p><p class="direto"><b>E-mail</b><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></p><p class="direto"><b>LinkedIn</b><a href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener">linkedin.com/in/kelvinkaiosantos</a></p></div>
+<section class="w">
+  <h2>Quem somos</h2>
+  <div class="empresa"><p>A <b>K&amp;P Consulting</b> é uma consultoria de dados, sistemas e automação com IA, de Contagem/MG. Ajudamos pequenos negócios a sair das planilhas soltas: organizar o atendimento, enxergar os números e decidir com mais segurança.</p><p>Começamos entendendo o problema, entregamos em etapas com testes e aproveitamos o sistema que você já usa sempre que ele permitir.</p><h3>Quem está à frente</h3><p><b>Kelvin Santos.</b> Analista de Inteligência de Mercado e BI, trabalha com dados desde 2020, com passagens por consultoria, logística e indústria. Pós-graduação em Data Science em andamento.</p></div>
+</section>
+<section class="w">
+  <h2>Perguntas frequentes</h2>
+  <details><summary>Quanto custa?</summary><p>Depende do escopo. A captação de leads tem preço por lead (veja a tabela no serviço). Nos demais serviços, o valor vem na proposta, antes de qualquer trabalho.</p></details>
+  <details><summary>Qual o prazo?</summary><p>É definido na proposta, conforme o tamanho do projeto.</p></details>
+  <details><summary>Preciso trocar meu sistema atual?</summary><p>Não. Se o seu sistema tiver API (uma porta de integração), nossas soluções se conectam a ele e funcionam como um braço do que você já usa. Sem API, avaliamos juntos outra forma de aproveitar os dados.</p></details>
+</section>
+<section class="w" id="contato">
+  <div class="contato">
+  <div><h2>Fale com a gente</h2><p class="mut">Conte o que está atrapalhando o seu dia. A conversa começa pelo problema, não pela ferramenta.</p><ol class="passos"><li>Você descreve o que precisa.</li><li>Conversamos para entender o processo.</li><li>Você recebe a proposta por escrito.</li></ol><p class="direto"><b>WhatsApp</b><br>(31) 9 8917-6050</p><p class="direto"><b>E-mail</b><br><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></p></div>
   <form id="f">
     <label>Seu nome<input name="nome" placeholder="Como podemos te chamar?" autocomplete="name" required></label>
     <label>Empresa (opcional)<input name="empresa" placeholder="Nome da empresa" autocomplete="organization"></label>
-    <label>O que você precisa?<textarea name="msg" placeholder="Ex.: quero a Secretária com IA para o meu WhatsApp" rows="4" required></textarea></label>
+    <label>O que você precisa?<textarea name="msg" placeholder="Ex.: quero um painel de vendas a partir das minhas planilhas" rows="4" required></textarea></label>
     <noscript><p>Sem JavaScript, chame pelo telefone (31) 9 8917-6050.</p></noscript>
     <button class="btn" id="enviar" disabled>Continuar no WhatsApp</button>
-    <p class="nota">Privacidade: este site não guarda o que você digita. Os campos só montam uma mensagem para o WhatsApp, e você decide se envia. <a href="#privacidade">Ler a política de privacidade</a>.</p>
+    <p class="mut nota">Privacidade: este site não guarda o que você digita. Os campos só montam uma mensagem para o WhatsApp, e você decide se envia. O que for enviado é usado para responder o seu pedido. <a href="#privacidade">Ler a política de privacidade</a>.</p>
     <p id="aviso" role="status"></p>
   </form>
-</div></section>
-
+  </div>
+</section>
 <section class="w" id="privacidade">
   <h2>Privacidade e termos</h2>
-  <details class="faq"><summary>Política de privacidade</summary>
+  <details><summary>Política de privacidade</summary>
     <p><b>Responsável:</b> Kelvin Santos (K&amp;P Consulting), Contagem/MG. Contato: kelvinkaiosantos@gmail.com ou (31) 9 8917-6050.</p>
     <p><b>Dados:</b> nome, empresa (opcional) e o que você precisa, apenas se você enviar a mensagem pelo WhatsApp, além do número usado no envio.</p>
     <p><b>Finalidade e base legal:</b> responder o seu pedido e preparar o orçamento, a pedido seu (LGPD, art. 7º, V).</p>
     <p><b>Prazo:</b> se você não virar cliente, as mensagens são apagadas em até 6 meses.</p>
-    <p><b>Terceiros:</b> o envio usa o WhatsApp e a página fica em um provedor de hospedagem; cada um trata dados conforme a própria política. Este site não usa cookies nem rastreadores.</p>
+    <p><b>Terceiros:</b> o envio usa o WhatsApp e a página é hospedada no GitHub Pages; cada um trata dados conforme a própria política. Este site não usa cookies nem rastreadores.</p>
     <p><b>Seus direitos:</b> peça acesso, correção ou exclusão dos seus dados pelos contatos acima.</p>
   </details>
-  <details class="faq"><summary>Termos de uso</summary>
-    <p>Os preços desta página são de referência. Valores “a partir de” variam conforme o escopo, e o valor final, o prazo e o suporte são definidos na proposta por escrito. Os exemplos usam dados fictícios. Os serviços de finanças são de apoio à gestão e não substituem contabilidade nem auditoria.</p>
+  <details><summary>Termos de uso</summary>
+    <p>Esta página apresenta serviços e não é uma oferta fechada. Escopo, prazo, valor e suporte são definidos na proposta por escrito. Os exemplos usam dados fictícios. Os serviços de finanças são de apoio à gestão e não substituem contabilidade nem auditoria.</p>
   </details>
 </section>
 </main>
 <footer>
-  <div class="w"><span>K&amp;P Consulting · Contagem/MG</span><a id="zap" href="#contato">(31) 9 8917-6050</a><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a><a href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div class="w">K&amp;P Consulting · Contagem/MG · <a id="zap" href="#contato">(31) 9 8917-6050</a> · <a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></div>
 </footer>
-<div class="barra-zap"><span>Fale com a K&amp;P</span><a data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43 2.52 0 4.89.98 6.67 2.77a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.43-9.44 9.43zm8.02-17.45A11.27 11.27 0 0 0 12.05.73C5.8.73.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.02-1.58a11.3 11.3 0 0 0 5.41 1.38h.01c6.24 0 11.32-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.01z"/></svg>WhatsApp</a></div>
-<a class="zap-fab" data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43 2.52 0 4.89.98 6.67 2.77a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.43-9.44 9.43zm8.02-17.45A11.27 11.27 0 0 0 12.05.73C5.8.73.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.02-1.58a11.3 11.3 0 0 0 5.41 1.38h.01c6.24 0 11.32-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.01z"/></svg><span>Fale no WhatsApp</span></a>
 </div>
-
 <template id="en">
 <header>
   <nav class="w" aria-label="Main">
-    <a href="#topo"><img src="logo-claro.svg" alt="K&amp;P Consulting" width="150" height="40"></a>
-    <span class="menu"><a class="so-pc" href="#servicos">Services</a><a class="so-pc" href="#simulador">Calculator</a><a href="#precos">Pricing</a><a class="so-pc" href="#experimente">Examples</a><a class="so-pc" href="#produtos">Products</a><a class="so-pc" href="#quem">About us</a><a href="#contato">Contact</a><a class="li" href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener" aria-label="Kelvin Santos on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>LinkedIn</a><button type="button" class="idioma" data-lang="pt" lang="pt-BR">PT</button></span>
+    <img src="logo-claro.svg" alt="K&amp;P Consulting" width="180" height="48">
+    <span><a href="#servicos">Services</a><a href="#experimente">Examples</a><a href="#contato">Contact</a><button type="button" class="idioma" data-lang="pt" lang="pt-BR">Português</button></span>
   </nav>
-</header>
-<main id="topo">
-<section class="w hero">
-  <div>
-    <h1>Fewer scattered spreadsheets. More <span class="acc">control</span> of your business.</h1>
-    <p>A WhatsApp AI assistant, sales dashboards and custom systems that help small businesses organize customer service, see their numbers and find new customers.</p>
-    <div class="acoes"><a class="btn" href="#precos">See pricing</a><a class="btn sec" href="#contato">Request a quote</a></div>
-    <div class="selo"><span>AI assistant tailored to your business</span><span>No setup fee</span><span>Full ongoing support</span></div>
-    <ul class="chips"><li>AI assistant</li><li>Sales dashboards</li><li>Management systems</li><li>Lead generation</li><li>Website creation</li></ul>
-  </div>
-  <div class="visual">
-  <div class="selo-flutua"><b>R$ 600/month + API</b><span>AI assistant, no setup fee</span></div>
-  <svg class="rede" viewBox="0 0 520 440" role="img" aria-label="Map: service, numbers, systems, new customers, market and finance all pass through the station Your business">
-    <path stroke="#5cc8ff" d="M30 60H150L254 164V220"/>
-    <path stroke="#6ea8ff" d="M490 60H370L266 164V220"/>
-    <path stroke="#3DDC97" d="M30 220H260"/>
-    <path stroke="#F2B705" d="M490 300H340L260 220"/>
-    <path stroke="#c08cff" d="M80 370H110L260 220"/>
-    <path stroke="#ff6fa3" d="M260 220V380"/>
-    <circle class="pulso" r="6" style="fill:#5cc8ff;stroke:#eef3ff;stroke-width:2"><animateMotion dur="2.60s" begin="1.20s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear" path="M30 60H150L254 164V220"/></circle><circle class="pulso" r="6" style="fill:#6ea8ff;stroke:#eef3ff;stroke-width:2"><animateMotion dur="2.95s" begin="1.45s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear" path="M490 60H370L266 164V220"/></circle><circle class="pulso" r="6" style="fill:#3DDC97;stroke:#eef3ff;stroke-width:2"><animateMotion dur="3.30s" begin="1.70s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear" path="M30 220H260"/></circle><circle class="pulso" r="6" style="fill:#F2B705;stroke:#eef3ff;stroke-width:2"><animateMotion dur="3.65s" begin="1.95s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear" path="M490 300H340L260 220"/></circle><circle class="pulso" r="6" style="fill:#c08cff;stroke:#eef3ff;stroke-width:2"><animateMotion dur="4.00s" begin="2.20s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear" path="M80 370H110L260 220"/></circle><circle class="pulso" r="6" style="fill:#ff6fa3;stroke:#eef3ff;stroke-width:2"><animateMotion dur="4.35s" begin="2.45s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear" path="M260 220V380"/></circle>
-    <circle cx="30" cy="60" r="11"/><circle cx="490" cy="60" r="11"/><circle cx="30" cy="220" r="11"/><circle cx="490" cy="300" r="11"/><circle cx="80" cy="370" r="11"/><circle cx="260" cy="380" r="11"/><circle cx="260" cy="220" r="30"/>
-    <text x="20" y="36">Service</text><text x="500" y="36" text-anchor="end">Numbers</text><text x="20" y="196">Systems</text><text x="500" y="338" text-anchor="end">New customers</text><text x="20" y="410">Market</text><text x="260" y="420" text-anchor="middle">Finance</text><text x="300" y="228">Your business</text>
-  </svg>
-  </div>
-</section>
-<section class="w faixa" aria-label="Por que confiar"><div class="confianca"><div><b>Since 2020</b><span>working with data and BI</span></div><div><b>Power BI · SQL · Python</b><span>and AI automation</span></div><div><b>LGPD</b><span>agreed in writing on every project</span></div><div><b>Proposal</b><span>scope, timeline and price before we start</span></div></div></section>
-
-<section class="alt"><div class="w">
-  <h2>Does this happen to you?</h2>
-  <p class="sub">Three signs your business depends on memory and spreadsheets.</p>
-  <div class="grade">
-    <div class="card" style="--c:var(--acc)"><h3>Unanswered messages</h3><p class="mut">A customer writes on WhatsApp and the message gets lost.</p><a class="ver" href="#atendimento">See AI assistant</a></div>
-    <div class="card" style="--c:var(--blue)"><h3>Numbers nobody knows</h3><p class="mut">To know how much you sold, someone has to build a spreadsheet.</p><a class="ver" href="#numeros">See dashboards</a></div>
-    <div class="card" style="--c:var(--yellow)"><h3>Missed deadlines</h3><p class="mut">Tasks and meetings depend on one person's memory.</p><a class="ver" href="#atendimento">See AI assistant</a></div>
-  </div>
-</div></section>
-
-<section class="w servicos" id="servicos">
-  <h2>Seven services, one goal: your business</h2>
-  <p class="sub">Start with one and add the others when it makes sense.</p>
-  <div class="grade">
-    <div class="card" id="atendimento" style="--c:var(--acc)"><h3>AI assistant</h3><p class="mut">Tailored to your business, it talks to your clients intelligently on WhatsApp, organizes your calendar and tasks, reminds you of deadlines and passes on messages.</p><details class="mais"><summary>Learn more</summary><p><b>Who it is for:</b> anyone who loses messages and deadlines on WhatsApp.</p><p><b>What you get:</b> the assistant set up with your calendar, your tasks, your service rules and your company's culture: the way you talk, your tone and the values your customers already know.</p><p><b>What we need from you:</b> a WhatsApp number, your calendar and examples of how you talk to customers (messages, common replies, what never to say).</p></details><a class="pilula" data-plano="AI assistant" href="#contato">I want this</a></div>
-    <div class="card" id="numeros" style="--c:var(--blue)"><h3>Sales and financial dashboards</h3><p class="mut">See sales, money and operations in one place, built from your spreadsheets (Power BI or web).</p><details class="mais"><summary>Learn more</summary><p><b>Who it is for:</b> anyone who builds reports by hand to know how the month went.</p><p><b>What you get:</b> a dashboard with the agreed indicators and an explanation of how to read each one.</p><p><b>What we need from you:</b> your spreadsheets or access to your system data.</p></details><a class="pilula" data-plano="Sales and financial dashboards" href="#contato">I want this</a></div>
-    <div class="card" id="sistemas" style="--c:var(--green)"><h3>Management systems</h3><p class="mut">Custom systems for customers, orders, inventory and freight.</p><details class="mais"><summary>Learn more</summary><p><b>Who it is for:</b> anyone who can no longer manage customers, orders or inventory in spreadsheets.</p><p><b>What you get:</b> a system with the agreed screens and records, delivered in stages.</p><p><b>What we need from you:</b> someone who knows the process to explain it and test.</p></details><a class="pilula" data-plano="Management systems" href="#contato">I want this</a></div>
-    <div class="card" id="clientes" style="--c:var(--yellow)"><h3>Lead generation</h3><p class="mut">A spreadsheet with 1,000 companies in the industry and city you want to serve, with phone, WhatsApp, email and Instagram, ready for your team to contact.</p><details class="mais"><summary>Learn more</summary><p><b>What a lead is:</b> a company that fits your customer profile and does not buy from you yet.</p><p><b>Who it is for:</b> anyone who sells to other businesses and wants to know where to look.</p><p><b>How we find them:</b> we search by industry and city in public sources (Google, the company's own website and the Federal Revenue registry) and remove duplicates.</p><p><b>What each row has:</b> name, industry, address, phone, WhatsApp, email, Instagram, website and company tax ID, when the company publishes them.</p><p><b>Hot leads first:</b> people who already asked for a quote are ranked by their chance of closing. The company list is a new contact.</p><p><b>What we need from you:</b> the industry, city or region and customer profile. Contact must follow data protection law.</p></details><a class="pilula" data-plano="Lead generation" href="#contato">I want this</a></div>
-    <div class="card" id="mercado" style="--c:var(--violet)"><h3>Market intelligence</h3><p class="mut">Know who buys the most, who stopped buying, how your prices compare and what customers think.</p><details class="mais"><summary>Learn more</summary><p><b>Who it is for:</b> anyone who wants to decide on prices, offers and customer attention based on data.</p><p><b>What you get:</b> an analysis of your customer base and prices, with the key points explained.</p><p><b>What we need from you:</b> your sales history and, to hear from customers, your approval for the survey.</p></details><a class="pilula" data-plano="Market intelligence" href="#contato">I want this</a></div>
-    <div class="card" id="financas" style="--c:var(--pink)"><h3>Planning and results</h3><p class="mut">Know whether the business makes a profit and where the money goes.</p><details class="mais"><summary>Learn more</summary><ul><li><b>Monthly result:</b> what came in, what it cost and what was left.</li><li><b>What makes money:</b> margin by product, customer and operation.</li><li><b>Cash:</b> inflows, outflows and a forecast.</li><li><b>Budget vs actual:</b> budget, forecast and FP&amp;A.</li></ul><p>It does not replace your accountant.</p></details><a class="pilula" data-plano="Planning and results" href="#contato">I want this</a></div>
-    <div class="card" id="sites" style="--c:var(--blue)"><h3>Website creation</h3><p class="mut">A website for your business, ready for mobile, with a WhatsApp button and live. Creation from R$ 800, depending on scope, plus hosting.</p><details class="mais"><summary>Learn more</summary><p><b>What it costs to build:</b> from R$ 800, one-time payment, for a one-page website. The final price depends on scope: number of pages, forms, client area, online store or integration with other systems. You get a fixed price before we start.</p><p><b>What it costs to keep it live:</b> the website runs on a server (VPS), billed separately every month. It ranges from R$ 50 per month, for a simple site with few visits, to over R$ 1,000 per month, for high-traffic sites, stores or systems. We recommend the right server in the proposal.</p><p><b>Who it is for:</b> anyone who sells through WhatsApp and Instagram and has no website to send customers yet.</p><p><b>What you get:</b> the website live, with your services, contacts and buttons that open WhatsApp with a ready message.</p><p><b>What we need from you:</b> texts, photos and your list of services. Example: <a href="https://kelvinsantos-pixel.github.io/val-antoniazzi/" target="_blank" rel="noopener">Dr. Val Antoniazzi's website</a>.</p></details><a class="pilula" data-plano="Website creation (from R$ 800)" href="#contato">I want this</a></div>
-  </div>
-  <div class="ecossistema">
-    <h3>An integrated ecosystem inside your company</h3>
-    <p>We connect what you already use (management system, spreadsheets, WhatsApp and email) with AI and automations. Information flows from one place to another without anyone retyping it, and you follow everything on a single dashboard. We deliver it fully set up and working, so your company can run it with full autonomy.</p>
-    <ul><li><b>Uses what you already have.</b> No need to replace your system: if it has an API, ours works as its extension.</li><li><b>Automations.</b> Repetitive tasks, such as entering orders, sending reminders and building reports, run on their own.</li><li><b>AI in daily work.</b> Customer service, summaries and alerts built from your company's own data.</li></ul>
-    <a class="btn sec" data-plano="Integrated ecosystem with AI and automations" href="#contato">I want to integrate my company</a>
-  </div>
-  <div class="ecossistema clientes-bloco">
-    <h3>We win back lost customers and find new ones</h3>
-    <p>Before looking for new people, we look at who has already bought from you. Then we go to the market after those most likely to close.</p>
-    <ul><li><b>Win back those who stopped buying.</b> We revisit the customer base you already have, find who went quiet and why they stopped buying, and build the right approach to bring them back.</li><li><b>Find hot leads in the market.</b> We find companies in your industry and region that match the profile of your buyers, prioritizing those most likely to close.</li></ul>
-    <a class="btn sec" data-plano="Win back lost customers and find new leads" href="#contato">I want to win back and win new customers</a>
-  </div>
-</section>
-
-
-<section class="w" id="simulador">
-  <h2>What does WhatsApp cost your business?</h2>
-  <p class="sub">Turn the dials. It is your own math: how much time your team spends answering messages today.</p>
-  <div class="rack">
-    <div class="painel-knobs"><div class="modulo"><span class="num">01</span><div class="knob" role="slider" tabindex="0" aria-label="Messages per day" aria-valuemin="5" aria-valuemax="200" aria-valuenow="40" data-step="5" data-k="1"><span class="tampa"><i></i></span></div><output class="val">40</output><span class="rot">Messages per day</span><div class="eq" aria-hidden="true"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i><i style="--j:5"></i><i style="--j:6"></i><i style="--j:7"></i><i style="--j:8"></i></div></div><div class="modulo"><span class="num">02</span><div class="knob" role="slider" tabindex="0" aria-label="Minutes per message" aria-valuemin="1" aria-valuemax="10" aria-valuenow="3" data-step="1" data-k="2"><span class="tampa"><i></i></span></div><output class="val">3</output><span class="rot">Minutes per message</span><div class="eq" aria-hidden="true"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i><i style="--j:5"></i><i style="--j:6"></i><i style="--j:7"></i><i style="--j:8"></i></div></div><div class="modulo"><span class="num">03</span><div class="knob" role="slider" tabindex="0" aria-label="Hourly value (R$)" aria-valuemin="10" aria-valuemax="100" aria-valuenow="25" data-step="5" data-k="3"><span class="tampa"><i></i></span></div><output class="val">25</output><span class="rot">Hourly value (R$)</span><div class="eq" aria-hidden="true"><i style="--j:0"></i><i style="--j:1"></i><i style="--j:2"></i><i style="--j:3"></i><i style="--j:4"></i><i style="--j:5"></i><i style="--j:6"></i><i style="--j:7"></i><i style="--j:8"></i></div></div></div>
-    <div class="leitura" aria-live="polite">
-      <p><b class="grande" data-out="h">44</b><span>hours a month on WhatsApp</span></p>
-      <p><b class="grande" data-out="r">R$ 1.100</b><span>is what that time costs per month</span></p>
-      
-      <svg class="ao-vivo" viewBox="0 0 300 70" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="av" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5cc8ff" stop-opacity=".45"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></linearGradient></defs><path class="av-area" fill="url(#av)"/><polyline class="av-linha"/><circle class="av-pt" r="4"/></svg>
-      <p class="mut nota-sim">Estimate based on 22 working days. The AI assistant is R$ 600/month plus API usage, and may change based on scope and Meta costs.</p>
-      <a class="btn" data-plano="AI assistant (R$ 600/month)" href="#contato">Take this off my team</a>
+  <div class="w hero">
+    <div>
+      <h1>Fewer scattered spreadsheets. More control of your business.</h1>
+      <p>Dashboards, systems and AI automations to organize customer service, see your numbers and find new customers.</p>
+      <a class="btn" href="#contato">Request a quote</a>
     </div>
+    <svg class="rede" viewBox="0 0 520 440" role="img" aria-label="Map: service, numbers, systems, new customers, market and finance all pass through the station Your business">
+      <path stroke="#E4572E" d="M30 60H150L254 164V220"/>
+      <path stroke="#2457D6" d="M490 60H370L266 164V220"/>
+      <path stroke="#0A8F5B" d="M30 220H260"/>
+      <path stroke="#F2B705" d="M490 300H340L260 220"/>
+      <path stroke="#7B3FA0" d="M80 370H110L260 220"/>
+      <circle cx="30" cy="60" r="11"/><circle cx="490" cy="60" r="11"/><circle cx="30" cy="220" r="11"/><circle cx="490" cy="300" r="11"/><circle cx="80" cy="370" r="11"/>
+      <path stroke="#C2185B" d="M260 220V380"/>
+      <circle cx="260" cy="380" r="11"/>
+      <circle cx="260" cy="220" r="30"/>
+      <text x="20" y="36">Service</text>
+      <text x="500" y="36" text-anchor="end">Numbers</text>
+      <text x="20" y="196">Systems</text>
+      <text x="500" y="338" text-anchor="end">New customers</text>
+      <text x="20" y="410">Market</text>
+      <text x="260" y="420" text-anchor="middle">Finance</text>
+      <text x="300" y="228">Your business</text>
+    </svg>
   </div>
-</section>
-<section class="alt" id="precos"><div class="w">
-  <h2>Clear pricing, no surprises</h2>
-  <p class="sub">You know what you will invest before we start.</p>
-  <div class="precos">
-    <div class="plano"><h3>Lead generation</h3><p class="mut">1,000 companies that fit your customer profile, ready for your team to contact.</p><p class="de">&nbsp;</p><p class="preco">R$ 400</p><p class="obs">List of 1,000 leads: R$ 0.40 per lead · + invoice taxes</p><ul><li>You choose the industry and the city or region</li><li>Phone, WhatsApp, email and Instagram, when the company publishes them</li><li>Public data (Google, company website and Federal Revenue), no duplicates</li><li>Spreadsheet ready for your sales team</li></ul><a class="btn sec" data-plano="Lead generation (1,000 leads for R$ 400)" href="#contato">I want a list</a></div>
-    <div class="plano destaque"><span class="fita">Most popular</span><h3>AI assistant</h3><p class="mut">Tailored to your business, with intelligence when talking to your clients.</p><p class="de">&nbsp;</p><p class="preco">R$ 600<small>/month</small></p><p class="obs">+ API usage · + invoice taxes · No setup fee · The price may change based on the client's scope and Meta (WhatsApp) costs</p><ul><li>Scope agreed with you before we start</li><li>Tailored to your company's culture, calendar and rules</li><li>Organizes tasks and reminds you of deadlines</li><li>Passes messages to the right person</li><li>Full ongoing support during the contract</li><li>API cost paid by the client, based on usage</li></ul><a class="btn" data-plano="AI assistant (R$ 600/month)" href="#contato">I want the assistant</a></div>
-    <div class="plano"><h3>Website creation</h3><p class="mut">A website for your business, live and ready for mobile. The price depends on scope.</p><p class="de">from</p><p class="preco">R$ 800</p><p class="obs">Creation: one-time payment · + invoice taxes</p><ul><li>Hosting (VPS) billed monthly: from R$ 50 to over R$ 1,000, depending on size and traffic</li><li>Your services, contacts and photos</li><li>Buttons that open WhatsApp with a ready message</li><li>Ready for mobile and desktop</li><li>Published and live</li></ul><a class="btn sec" data-plano="Website creation (from R$ 800)" href="#contato">I want a website</a></div>
-    <div class="plano"><h3>Dashboard or automatic quotes</h3><p class="mut">Pick one: your numbers in one place (Power BI or web) or an automatic quote and estimate generator within your scope.</p><p class="de">&nbsp;</p><p class="preco">R$ 2,000</p><p class="obs">One-time payment per project · hosting billed separately · + invoice taxes</p><ul><li><b>Dashboard:</b> built from your spreadsheets or system, with the indicators agreed and an explanation of each one</li><li><b>Automatic quotes:</b> builds quotes and estimates with your products, prices and rules</li><li>Scope agreed with you before we start</li></ul><a class="btn sec" data-plano="Dashboard or automatic quotes (R$ 2,000)" href="#contato">I want this</a></div>
-    <div class="plano largo"><h3>Custom projects</h3><p class="mut">Management systems, SaaS development, market intelligence and financial planning.</p><p class="de">&nbsp;</p><p class="preco" style="font-size:1.8rem">Quote on request</p><p class="obs">Fixed price before we start · + invoice taxes</p><ul><li>A first conversation to understand the problem</li><li>Scope, timeline and price in writing</li><li>Delivered in stages, with testing</li></ul><a class="btn sec" data-plano="Custom project" href="#contato">Request a proposal</a></div>
+</header>
+<main>
+<section class="dores"><div class="w">
+  <h2>Does this happen to you?</h2>
+  <div class="tres">
+    <div><h3>Unanswered messages</h3><p class="mut">A customer writes on WhatsApp and the message gets lost.</p><a class="ver" style="--c:var(--coral)" href="#atendimento">See AI assistant</a></div>
+    <div><h3>Numbers nobody knows</h3><p class="mut">To know how much you sold, someone has to build a spreadsheet.</p><a class="ver" style="--c:var(--blue)" href="#numeros">See dashboards</a></div>
+    <div><h3>Missed deadlines</h3><p class="mut">Tasks and meetings depend on one person's memory.</p><a class="ver" style="--c:var(--coral)" href="#atendimento">See AI assistant</a></div>
   </div>
-  <p class="nota-preco">“From” prices vary with data volume and scope; the final price is in the written proposal. For the AI assistant, API usage is paid by the client and estimated upfront. For one-time services, hosting on a dedicated server (VPS) is also paid by the client, with the cost stated in the proposal.</p>
 </div></section>
-
+<section class="w" id="servicos">
+  <h2>Six services, one goal: your business</h2>
+  <ul class="linhas">
+    <li id="atendimento" style="--c:var(--coral)"><div><h3>AI assistant</h3><p class="mut">A WhatsApp assistant that organizes your calendar and tasks, reminds you of deadlines and passes on messages.</p><details class="mais"><summary>Learn more</summary><p><b>Who it is for:</b> anyone who loses messages and deadlines on WhatsApp.</p><p><b>What you get:</b> the assistant set up with your calendar, your tasks and your service rules.</p><p><b>What we need from you:</b> a WhatsApp number and your calendar. The WhatsApp connection method, its risks and costs are in the proposal.</p></details></div></li>
+    <li id="numeros" style="--c:var(--blue)"><div><h3>Sales and financial dashboards</h3><p class="mut">See sales, money and operations in one place, built from your spreadsheets (Power BI or web).</p><details class="mais"><summary>Learn more</summary><p><b>Who it is for:</b> anyone who builds reports by hand to know how the month went.</p><p><b>What you get:</b> a dashboard with the agreed indicators and an explanation of how to read each one.</p><p><b>What we need from you:</b> your spreadsheets or access to your system data.</p></details></div></li>
+    <li id="sistemas" style="--c:var(--green)"><div><h3>Management systems</h3><p class="mut">Custom systems for customers, orders, inventory and freight.</p><details class="mais"><summary>Learn more</summary><p><b>Who it is for:</b> anyone who can no longer manage customers, orders or inventory in spreadsheets.</p><p><b>What you get:</b> a system with the agreed screens and records, delivered in stages.</p><p><b>What we need from you:</b> someone who knows the process to explain it and test.</p></details></div></li>
+    <li id="clientes" style="--c:var(--yellow)"><div><h3>Lead generation</h3><p class="mut">An organized list of companies in the industry and city you want to serve.</p><p class="quentes"><b>Hot leads first:</b> we rank open quotes by temperature, so your sales team focuses on those most likely to close. This applies to people who already asked for a quote; the company list is a new contact.</p><table class="tabela-leads"><caption>Lead packages</caption><thead><tr><th scope="col">Package</th><th scope="col">Per lead</th><th scope="col">Total</th></tr></thead><tbody><tr><th scope="row">1,000 leads</th><td>R$ 0.30</td><td>R$ 300</td></tr><tr><th scope="row">600 leads</th><td>R$ 0.40</td><td>R$ 240</td></tr><tr><th scope="row">400 leads</th><td>R$ 0.50</td><td>R$ 200</td></tr></tbody></table><p class="mut nota-leads">The bigger the package, the lower the price per lead. Prices in Brazilian reais (R$).</p><details class="mais"><summary>Learn more</summary><p><b>Who it is for:</b> anyone who sells to other businesses and wants to know where to look.</p><p><b>What you get:</b> a spreadsheet with public company contact data, organized for your team to use.</p><p><b>What we need from you:</b> the industry, city or region and customer profile you want. Contacting them must follow data protection law.</p></details></div></li>
+    <li id="mercado" style="--c:var(--violet)"><div><h3>Market intelligence</h3><p class="mut">Know who buys the most, who stopped buying, how your prices compare and what customers think.</p><details class="mais"><summary>Learn more</summary><p><b>Who it is for:</b> anyone who wants to decide on prices, offers and customer attention based on data.</p><p><b>What you get:</b> an analysis of your customer base and prices, with the key points explained.</p><p><b>What we need from you:</b> your sales history and, to hear from customers, your approval for the survey.</p></details></div></li>
+    <li id="financas" style="--c:#C2185B"><div><h3>Planning and results</h3><p class="mut">Know whether the business makes a profit and where the money goes.</p><ul class="mut itens"><li><b>Monthly result:</b> what came in, what it cost and what was left.</li><li><b>What makes money:</b> margin by product, customer and operation.</li><li><b>Cash:</b> inflows, outflows and a forecast for the coming months.</li><li><b>Budget vs actual:</b> the plan, its revisions and what actually happened (budget, forecast and FP&amp;A).</li></ul><details class="mais"><summary>Learn more</summary><p><b>Who it is for:</b> anyone who sells but is not sure how much is left.</p><p><b>What you get:</b> reports on results, margin and cash, compared with the plan.</p><p><b>What we need from you:</b> your sales, cost and expense records. It does not replace your accountant.</p></details></div></li>
+    <li class="fim"><h3>Your business under control</h3></li>
+  </ul>
+  <p class="integra"><b>No need to replace your system.</b> If it has an API, ours connects to it and works as its extension.</p>
+</section>
 <section class="w" id="experimente">
   <h2>Try it</h2>
-  <p class="sub">Click an option and see what happens. Made-up data.</p>
+  <p class="mut">Click an option and see what happens. Made-up data.</p>
   <div class="demo"></div>
 </section>
-
-<section class="alt" id="produtos"><div class="w">
+<section class="w" id="produtos">
   <h2>Products we have built</h2>
-  <p class="sub">Tap each product to see what it does and what it changes in your company.</p>
-  <div class="prod-abas"><div class="prod-lista" role="tablist" aria-label="Products"><button type="button" role="tab" id="tab-smartstock" aria-controls="pp-smartstock" aria-selected="true"><b>SmartStock</b><span>Inventory forecast and freight quotes</span></button><button type="button" role="tab" id="tab-market-share" aria-controls="pp-market-share" aria-selected="false" tabindex="-1"><b>Market Share</b><span>Your slice of the market</span></button><button type="button" role="tab" id="tab-elasticidade" aria-controls="pp-elasticidade" aria-selected="false" tabindex="-1"><b>Price elasticity</b><span>How sales react to price</span></button><button type="button" role="tab" id="tab-pvm" aria-controls="pp-pvm" aria-selected="false" tabindex="-1"><b>PVM analysis</b><span>Why revenue changed</span></button><button type="button" role="tab" id="tab-ticket" aria-controls="pp-ticket" aria-selected="false" tabindex="-1"><b>Average ticket</b><span>What each sale is worth</span></button><button type="button" role="tab" id="tab-saas" aria-controls="pp-saas" aria-selected="false" tabindex="-1"><b>SaaS development</b><span>Your process as a web system</span></button><button type="button" role="tab" id="tab-rfv" aria-controls="pp-rfv" aria-selected="false" tabindex="-1"><b>RFM analysis</b><span>Who to keep and who to win back</span></button><button type="button" role="tab" id="tab-leads" aria-controls="pp-leads" aria-selected="false" tabindex="-1"><b>Lead finder</b><span>A ready list to prospect</span></button></div><div class="prod-painel" role="tabpanel" id="pp-smartstock" aria-labelledby="tab-smartstock"><h3>SmartStock</h3><p class="lema">Inventory forecast and freight quotes</p><h4>What it is</h4><p>A system that calculates how much of each product you will need in the coming months and compares carrier freight quotes.</p><h4>What it adds to your company</h4><ul class="ganhos"><li>Less money tied up in slow-moving stock</li><li>Fewer stockouts when customers order</li><li>Freight chosen by cost and lead time, not guesswork</li></ul><p class="pq"><b>Who it is for:</b> distributors, stores and manufacturers that buy and ship goods often.</p><a class="btn" data-plano="SmartStock" href="#contato">I want this product</a></div><div class="prod-painel" role="tabpanel" id="pp-market-share" aria-labelledby="tab-market-share" hidden><h3>Market Share</h3><p class="lema">Your slice of the market</p><h4>What it is</h4><p>A dashboard that shows how much of the market you hold, by region and product, compared with competitors.</p><h4>What it adds to your company</h4><ul class="ganhos"><li>Know where you are strong and where you are losing ground</li><li>Send salespeople and budget to the regions with the most potential</li><li>Track month by month whether the strategy is working</li></ul><p class="pq"><b>Who it is for:</b> anyone selling in several cities or regions who wants to grow with purpose.</p><a class="btn" data-plano="Market Share" href="#contato">I want this product</a></div><div class="prod-painel" role="tabpanel" id="pp-elasticidade" aria-labelledby="tab-elasticidade" hidden><h3>Price elasticity</h3><p class="lema">How sales react to price</p><h4>What it is</h4><p>A product-by-product analysis of how sales change when the price goes up or down.</p><h4>What it adds to your company</h4><ul class="ganhos"><li>Adjust prices without losing sales</li><li>Find which products can carry a higher margin</li><li>Know where a discount really brings volume</li></ul><p class="pq"><b>Who it is for:</b> anyone with many products who changes prices often.</p><a class="btn" data-plano="Price elasticity" href="#contato">I want this product</a></div><div class="prod-painel" role="tabpanel" id="pp-pvm" aria-labelledby="tab-pvm" hidden><h3>PVM analysis</h3><p class="lema">Why revenue changed</p><h4>What it is</h4><p>Splits the change in revenue into three parts: price, volume and mix (the combination of products).</p><h4>What it adds to your company</h4><ul class="ganhos"><li>Understand with numbers why the month was better or worse</li><li>Act on the right cause instead of cutting blindly</li><li>Explain results to partners or the board clearly</li></ul><p class="pq"><b>Who it is for:</b> managers who need to explain and improve results.</p><a class="btn" data-plano="PVM analysis" href="#contato">I want this product</a></div><div class="prod-painel" role="tabpanel" id="pp-ticket" aria-labelledby="tab-ticket" hidden><h3>Average ticket</h3><p class="lema">What each sale is worth</p><h4>What it is</h4><p>Tracks the average value of each sale by period, product, customer and salesperson.</p><h4>What it adds to your company</h4><ul class="ganhos"><li>Find bundle and upsell opportunities</li><li>Set sales targets per salesperson based on data</li><li>Grow revenue without needing more customers</li></ul><p class="pq"><b>Who it is for:</b> retail, online stores and distributors.</p><a class="btn" data-plano="Average ticket" href="#contato">I want this product</a></div><div class="prod-painel" role="tabpanel" id="pp-saas" aria-labelledby="tab-saas" hidden><h3>SaaS development</h3><p class="lema">Your process as a web system</p><h4>What it is</h4><p>We turn your idea or process into a web system with login, used in the browser, with nothing to install.</p><h4>What it adds to your company</h4><ul class="ganhos"><li>A standard process that does not depend on a spreadsheet or one person</li><li>Access from anywhere, on computer or phone</li><li>If it makes sense, a product you can sell to other companies</li></ul><p class="pq"><b>Who it is for:</b> anyone with a process running on spreadsheets or an idea for software. Hosting billed separately.</p><a class="btn" data-plano="SaaS development" href="#contato">I want this product</a></div><div class="prod-painel" role="tabpanel" id="pp-rfv" aria-labelledby="tab-rfv" hidden><h3>RFM analysis</h3><p class="lema">Who to keep and who to win back</p><h4>What it is</h4><p>Ranks your customers by recency (when they bought), frequency (how often) and monetary value (how much they spent).</p><h4>What it adds to your company</h4><ul class="ganhos"><li>Know your best customers and look after them</li><li>See who is cooling off and act before you lose them</li><li>The right campaign for each group, without wasting budget</li></ul><p class="pq"><b>Who it is for:</b> companies whose customers buy more than once.</p><a class="btn" data-plano="RFM analysis" href="#contato">I want this product</a></div><div class="prod-painel" role="tabpanel" id="pp-leads" aria-labelledby="tab-leads" hidden><h3>Lead finder</h3><p class="lema">A ready list to prospect</p><h4>What it is</h4><p>Finds companies by industry and city and delivers an organized spreadsheet with public contacts.</p><h4>What it adds to your company</h4><ul class="ganhos"><li>A sales team with a ready list, no time lost searching for contacts</li><li>Prospecting focused on the customer profile you want</li><li>Public data, used within data protection law</li></ul><p class="pq"><b>Who it is for:</b> anyone who sells to other businesses.</p><a class="btn" data-plano="Lead finder" href="#contato">I want this product</a></div></div>
-</div></section>
-
+  <dl class="produtos">
+    <div><dt>SmartStock</dt><dd>Forecasts stock needs and compares freight quotes, so you buy and ship with better judgment.</dd></div>
+    <div><dt>Market Share</dt><dd>Shows where you stand against competitors and where there is room to grow.</dd></div>
+    <div><dt>Price elasticity</dt><dd>Tracks, product by product, how sales react when the price changes.</dd></div>
+    <div><dt>PVM analysis (price, volume and mix)</dt><dd>Explains why revenue changed: price, quantity sold or product mix.</dd></div>
+    <div><dt>Average ticket</dt><dd>Shows what each sale is worth on average and compares it by period, product and customer, with filters, rankings and charts. Helps you see where each order could be bigger.</dd></div>
+    <div><dt>SaaS development</dt><dd>We turn your idea or process into a web system with login that your team or customers use in the browser, with nothing to install. We start with a first version and grow it in stages.</dd></div>
+    <div><dt>RFM analysis</dt><dd>Groups your customers by three questions: how recently they bought, how often they buy and how much they spend. You learn whom to reward, whom to win back and who is cooling off.</dd></div>
+    <div><dt>Lead Finder</dt><dd>Finds companies by line of business and city and delivers an organized spreadsheet with their public contacts. These are new contacts: they turn hot when they reply and ask for a quote, and then join your team priority queue.</dd></div>
+  </dl>
+</section>
+<section class="w" id="seguranca">
+  <h2>Information and data security</h2>
+  <p>We care about the security of your company's and your customers' information. In every project, we commit to:</p>
+  <ul class="compromissos"><li>using only the data the service needs;</li><li>limiting access to those who need it;</li><li>not selling or sharing your data without permission;</li><li>following Brazil's data protection law (LGPD) and agreeing in writing how data is stored and deleted.</li></ul>
+</section>
 <section class="w" id="como-funciona">
   <h2>How it works</h2>
-  <p class="sub">From first contact to delivery, with no surprises.</p>
   <ol class="rota">
-    <li><b>First conversation</b>We understand the problem.</li>
-    <li><b>Proposal</b>Scope, timeline and price in writing.</li>
-    <li><b>Delivery</b>In stages, with testing, fully set up and working.</li>
-    <li><b>Support</b>Adjustments agreed in the proposal.</li>
+    <li><b>First conversation:</b> we understand the problem.</li>
+    <li><b>Proposal:</b> scope, timeline and price in writing.</li>
+    <li><b>Delivery:</b> in stages, with testing.</li>
+    <li><b>Support:</b> adjustments agreed in the proposal.</li>
   </ol>
-  <p class="integra"><b>Full autonomy for your company.</b> We leave everything set up and working and show you how to use it, so your team runs the day to day without depending on us. If you need it, support remains available under the terms of the proposal.</p>
 </section>
-
-<section class="alt" id="quem"><div class="w">
-<details class="aba-quem"><summary><span><b>About us</b><small>K&amp;P, how we protect your data and who Kelvin is</small></span><i aria-hidden="true"></i></summary>
-<div class="quem">
-  <div>
-    <h2>Data for the people who run the business</h2>
-    <p><b>K&amp;P Consulting</b> is a data, systems and AI automation consultancy based in Contagem, Brazil. We help small businesses move past scattered spreadsheets: organize customer service, see their numbers and decide with more confidence.</p>
-    <p class="mut">We start by understanding the problem, deliver in tested stages and build on the system you already use whenever it allows.</p>
-    <h3 style="margin-top:28px">Your data is safe</h3>
-    <ul class="seg"><li>We use only the data the service needs.</li><li>Access is limited to those who need it.</li><li>We do not sell or share your data without permission.</li><li>We follow Brazil's data protection law (LGPD) and agree in writing how data is stored and deleted.</li></ul>
-  </div>
-  <div class="perfil">
-    <h3>Kelvin Santos</h3>
-    <p class="mut">Market Intelligence and BI analyst, working with data since 2020, with experience in consulting, logistics and manufacturing. Postgraduate studies in Data Science in progress.</p>
-    <h4 class="traj-h">Track record</h4><ol class="traj"><li><b>JFA Eletrônicos</b><span>Senior Market Intelligence: market share, RFM and churn. Built SmartStock.</span></li><li><b>Grupo Bamaq</b><span>Senior Market Intelligence: customer base by RFM.</span></li><li><b>Soma Logística</b><span>BI: databases and Power BI with APIs.</span></li><li><b>Data Science</b><span>postgraduate studies in progress.</span></li></ol>
-    <a class="btn lk" href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>View LinkedIn profile</a>
-  </div>
-</div>
-</details></div></section>
-
-<section class="w"><div class="banda"><div><h2>Shall we talk about your business?</h2><p>A short WhatsApp chat, no strings attached. You leave with a written proposal.</p></div><a class="btn branco" data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43 2.52 0 4.89.98 6.67 2.77a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.43-9.44 9.43zm8.02-17.45A11.27 11.27 0 0 0 12.05.73C5.8.73.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.02-1.58a11.3 11.3 0 0 0 5.41 1.38h.01c6.24 0 11.32-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.01z"/></svg>Chat on WhatsApp</a></div></section>
-<section class="w duvidas"><div class="faq-intro"><h2>Frequently asked questions</h2><p class="mut">Did not find your question? Send a message and I will answer personally.</p><a class="ver" data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener">Ask on WhatsApp</a></div><div class="faq-lista"><details class="faq"><summary>How much does it cost?</summary><p>The AI assistant is R$ 600 per month plus API usage, with no setup fee. The price may change based on the client's scope and Meta (WhatsApp) costs. Each dashboard or automatic quote generator costs R$ 2,000, a list of 1,000 leads costs R$ 400 (R$ 0.40 per lead) and a website starts at R$ 800, depending on scope, plus monthly hosting (VPS) from R$ 50 to over R$ 1,000. Systems and custom projects have a fixed price in the proposal, before any work starts. Invoice taxes are added to all prices.</p></details><details class="faq"><summary>Is there a setup fee for the assistant?</summary><p>No. You pay the R$ 600 monthly fee, which may change based on scope and Meta costs. AI and WhatsApp API usage is paid by the client and estimated in the proposal before we start.</p></details><details class="faq"><summary>How long does it take?</summary><p>The timeline is set in the proposal, according to the size of the project.</p></details><details class="faq"><summary>Do I need to replace my current system?</summary><p>No. If your system has an API (an integration door), our solutions connect to it and work as an extension of what you already use. Without an API, we look together for another way to use your data.</p></details></div></section>
-
-<section class="alt" id="contato"><div class="w contato">
-  <div><h2>Talk to us</h2><p class="mut">Tell us what is getting in the way of your day. We start with the problem, not the tool.</p><ol class="passos"><li>You describe what you need.</li><li>We talk to understand the process.</li><li>You get a written proposal.</li></ol><p class="direto"><b>WhatsApp</b><a class="zap-link" data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener">+55 (31) 9 8917-6050</a></p><p class="direto"><b>Email</b><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></p><p class="direto"><b>LinkedIn</b><a href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener">linkedin.com/in/kelvinkaiosantos</a></p></div>
+<section class="w">
+  <h2>About</h2>
+  <div class="empresa"><p><b>K&amp;P Consulting</b> is a data, systems and AI automation consultancy based in Contagem, Brazil. We help small businesses move past scattered spreadsheets: organize customer service, see their numbers and decide with more confidence.</p><p>We start by understanding the problem, deliver in tested stages and build on the system you already use whenever it allows.</p><h3>Who leads it</h3><p><b>Kelvin Santos.</b> Market Intelligence and BI analyst, working with data since 2020, with experience in consulting, logistics and manufacturing. Postgraduate studies in Data Science in progress.</p></div>
+</section>
+<section class="w">
+  <h2>Frequently asked questions</h2>
+  <details><summary>How much does it cost?</summary><p>It depends on the scope. Lead generation is priced per lead (see the table under the service). For other services, the price is in the proposal, before any work starts.</p></details>
+  <details><summary>How long does it take?</summary><p>The timeline is set in the proposal, according to the size of the project.</p></details>
+  <details><summary>Do I need to replace my current system?</summary><p>No. If your system has an API (an integration door), our solutions connect to it and work as an extension of what you already use. Without an API, we look together for another way to use your data.</p></details>
+</section>
+<section class="w" id="contato">
+  <div class="contato">
+  <div><h2>Talk to us</h2><p class="mut">Tell us what is getting in the way of your day. We start with the problem, not the tool.</p><ol class="passos"><li>You describe what you need.</li><li>We talk to understand the process.</li><li>You get a written proposal.</li></ol><p class="direto"><b>WhatsApp</b><br>+55 (31) 9 8917-6050</p><p class="direto"><b>Email</b><br><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></p></div>
   <form id="f">
     <label>Your name<input name="nome" placeholder="What should we call you?" autocomplete="name" required></label>
     <label>Company (optional)<input name="empresa" placeholder="Company name" autocomplete="organization"></label>
-    <label>What do you need?<textarea name="msg" placeholder="E.g.: I want the AI assistant for my WhatsApp" rows="4" required></textarea></label>
+    <label>What do you need?<textarea name="msg" placeholder="E.g.: I want a sales dashboard built from my spreadsheets" rows="4" required></textarea></label>
     <noscript><p>Without JavaScript, call (31) 9 8917-6050.</p></noscript>
     <button class="btn" id="enviar" disabled>Continue on WhatsApp</button>
-    <p class="nota">Privacy: this site does not store what you type. The fields only prepare a WhatsApp message, and you decide whether to send it. <a href="#privacidade">Read the privacy policy</a>.</p>
+    <p class="mut nota">Privacy: this site does not store what you type. The fields only prepare a WhatsApp message, and you decide whether to send it. What you send is used to answer your request. <a href="#privacidade">Read the privacy policy</a>.</p>
     <p id="aviso" role="status"></p>
   </form>
-</div></section>
-
+  </div>
+</section>
 <section class="w" id="privacidade">
   <h2>Privacy and terms</h2>
-  <details class="faq"><summary>Privacy policy</summary>
+  <details><summary>Privacy policy</summary>
     <p><b>Data controller:</b> Kelvin Santos (K&amp;P Consulting), Contagem/MG. Contact: kelvinkaiosantos@gmail.com or +55 (31) 9 8917-6050.</p>
     <p><b>Data:</b> name, company (optional) and what you need, only if you send the WhatsApp message, plus the number used to send it.</p>
-    <p><b>Purpose and legal basis:</b> to answer your request and prepare a quote, at your request (LGPD, art. 7, V).</p>
+    <p><b>Purpose and legal basis:</b> to answer your request and prepare a quote, at your request (Brazilian data protection law, LGPD, art. 7, V).</p>
     <p><b>Retention:</b> if you do not become a client, messages are deleted within 6 months.</p>
-    <p><b>Third parties:</b> messages go through WhatsApp and the page is served by a hosting provider; each handles data under its own policy. This site uses no cookies or trackers.</p>
+    <p><b>Third parties:</b> messages go through WhatsApp and the page is hosted on GitHub Pages; each handles data under its own policy. This site uses no cookies or trackers.</p>
     <p><b>Your rights:</b> ask to access, correct or delete your data using the contacts above.</p>
   </details>
-  <details class="faq"><summary>Terms of use</summary>
-    <p>Prices on this page are for reference. “From” prices vary with scope, and the final price, timeline and support are set in the written proposal. The examples use made-up data. Finance services support management and do not replace accounting or auditing.</p>
+  <details><summary>Terms of use</summary>
+    <p>This page presents services and is not a binding offer. Scope, timeline, price and support are defined in a written proposal. The examples use made-up data. Finance services support management and do not replace accounting or auditing.</p>
   </details>
 </section>
 </main>
 <footer>
-  <div class="w"><span>K&amp;P Consulting · Contagem/MG</span><a id="zap" href="#contato">+55 (31) 9 8917-6050</a><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a><a href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div class="w">K&amp;P Consulting · Contagem/MG · <a id="zap" href="#contato">+55 (31) 9 8917-6050</a> · <a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a></div>
 </footer>
-<div class="barra-zap"><span>Talk to K&amp;P</span><a data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43 2.52 0 4.89.98 6.67 2.77a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.43-9.44 9.43zm8.02-17.45A11.27 11.27 0 0 0 12.05.73C5.8.73.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.02-1.58a11.3 11.3 0 0 0 5.41 1.38h.01c6.24 0 11.32-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.01z"/></svg>WhatsApp</a></div>
-<a class="zap-fab" data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43 2.52 0 4.89.98 6.67 2.77a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.43-9.44 9.43zm8.02-17.45A11.27 11.27 0 0 0 12.05.73C5.8.73.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.02-1.58a11.3 11.3 0 0 0 5.41 1.38h.01c6.24 0 11.32-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.01z"/></svg><span>Chat on WhatsApp</span></a>
 </template>
 <script>
-if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-if (location.hash) history.replaceState(null, "", location.pathname + location.search);
-scrollTo(0, 0);
 const FONE = "5531989176050";
 const url = t => "https://wa.me/" + FONE + "?text=" + encodeURIComponent(t);
 const TXT = {
   pt: {html: "pt-BR", titulo: document.title, oi: "Olá! Vi o site da K&P Consulting.",
        pedido: (n, e, m) => `Olá! Sou ${n}${e ? ", da empresa " + e : ""}. Preciso de: ${m}`,
-       plano: p => `Tenho interesse em: ${p}`,
        link: "Se o WhatsApp não abriu, toque aqui."},
   en: {html: "en", titulo: "K&P Consulting | Data, systems and AI assistant", oi: "Hello! I saw the K&P Consulting website.",
        pedido: (n, e, m) => `Hello! I am ${n}${e ? ", from " + e : ""}. I need: ${m}`,
-       plano: p => `I am interested in: ${p}`,
        link: "If WhatsApp did not open, tap here."}
 };
 const area = document.getElementById("pagina");
@@ -914,41 +451,13 @@ function mostrar(lang) {
   document.title = TXT[lang].titulo;
   area.querySelector("#enviar").disabled = false;
   desenhar();
-  animar();
-  iniciarKnobs();
-  prepararZap();
-  contarPrecos();
-  vigiar();
   area.querySelector("#zap").href = url(TXT[lang].oi);
 }
-function escolherProduto(tab) {
-  tab.parentElement.querySelectorAll('[role="tab"]').forEach(t => {
-    const on = t === tab;
-    t.setAttribute("aria-selected", on);
-    t.tabIndex = on ? 0 : -1;
-    area.querySelector("#" + t.getAttribute("aria-controls")).hidden = !on;
-  });
-}
-area.addEventListener("keydown", e => {
-  const tab = e.target.closest('.prod-lista [role="tab"]');
-  if (!tab || !["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowRight"].includes(e.key)) return;
-  e.preventDefault();
-  const tabs = [...tab.parentElement.children], i = tabs.indexOf(tab);
-  const d = (e.key === "ArrowDown" || e.key === "ArrowRight") ? 1 : -1;
-  const n = tabs[(i + d + tabs.length) % tabs.length];
-  escolherProduto(n); n.focus();
-});
 area.addEventListener("click", e => {
   const b = e.target.closest(".idioma");
-  if (b) { mostrar(b.dataset.lang); area.querySelector(".idioma").focus(); return; }
-  if (e.target.closest('a[href="#quem"]')) { const d = area.querySelector(".aba-quem"); if (d) d.open = true; }
-  const tab = e.target.closest('.prod-lista [role="tab"]');
-  if (tab) { escolherProduto(tab); return; }
-  const p = e.target.closest("[data-plano]");
-  if (p) {
-    const t = area.querySelector("#f textarea");
-    if (t && !t.value.trim()) t.value = TXT[atual].plano(p.dataset.plano);
-  }
+  if (!b) return;
+  mostrar(b.dataset.lang);
+  area.querySelector(".idioma").focus();
 });
 area.addEventListener("submit", e => {
   e.preventDefault();
@@ -990,7 +499,7 @@ function desenhar(foco) {
       d.periodos[estado.op][1].map(([n, v]) => `<div class="bar"><span>${n}</span><i style="width:${v}%"></i><span>${v}</span></div>`).join("") + `</div>`;
   } else {
     corpo = `<div class="op">${botoes(d.filtros, "op", estado.op)}</div><div class="surge">` +
-      d.leads[estado.op].map(([n, t]) => `<div class="linha"><b>${n}</b><span class="mut">${t}</span></div>`).join("") + `</div>`;
+      d.leads[estado.op].map(([n, t]) => `<div class="linha"><b>${n}</b><span>${t}</span></div>`).join("") + `</div>`;
   }
   alvo.innerHTML = `<div class="abas">${botoes(d.abas, "aba", estado.aba)}</div><div class="palco" aria-live="polite">${corpo}</div>`;
   if (foco) alvo.querySelector(foco).focus();
@@ -1001,129 +510,6 @@ area.addEventListener("click", e => {
   if ("aba" in b.dataset) { estado.aba = +b.dataset.aba; estado.op = 0; desenhar(`[data-aba="${estado.aba}"]`); }
   else { estado.op = +b.dataset.op; desenhar(`[data-op="${estado.op}"]`); }
 });
-function animar() {}
-
-
-/* WhatsApp: mensagem pronta e botão some quando o formulário está na tela */
-function prepararZap() {
-  area.querySelectorAll('[data-msg="oi"]').forEach(a => { a.href = url(TXT[atual].oi); });
-  const fab = area.querySelector(".zap-fab"), alvo = area.querySelector("#contato");
-  if (!fab || !alvo || !("IntersectionObserver" in window)) return;
-  const barra = area.querySelector(".barra-zap");
-  new IntersectionObserver(es => es.forEach(e => { fab.classList.toggle("some", e.isIntersecting); if (barra) barra.classList.toggle("some", e.isIntersecting); }), {threshold: .25}).observe(alvo);
-}
-/* valor falado dos botões giratórios */
-/* simulador com botões giratórios */
-const fmt = n => n.toLocaleString(atual === "pt" ? "pt-BR" : "en-US", {maximumFractionDigits: 0});
-function knobSet(k, v) {
-  const mn = +k.getAttribute("aria-valuemin"), mx = +k.getAttribute("aria-valuemax"), st = +k.dataset.step;
-  v = Math.min(mx, Math.max(mn, Math.round(v / st) * st));
-  const p = (v - mn) / (mx - mn);
-  k.setAttribute("aria-valuenow", v);
-  k.setAttribute("aria-valuetext", String(v));
-  k.style.setProperty("--p", p);
-  k.parentElement.style.setProperty("--p", p);
-  k.style.setProperty("--a", (-135 + p * 270) + "deg");
-  k.parentElement.querySelector(".val").textContent = v;
-  calcular();
-}
-function calcular() {
-  const v = i => +(area.querySelector(`.knob[data-k="${i}"]`)?.getAttribute("aria-valuenow") || 0);
-  const horas = v(1) * v(2) * 22 / 60, reais = horas * v(3);
-  const h = area.querySelector('[data-out="h"]'), r = area.querySelector('[data-out="r"]');
-  animarNum(h, horas, "");
-  animarNum(r, reais, "R$ ");
-}
-function animarNum(el, alvo, pre) {
-  if (!el) return;
-  const reduz = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const de = el._v ?? alvo; el._v = alvo;
-  if (reduz || de === alvo) { el.textContent = pre + fmt(alvo); return; }
-  const ini = performance.now(), dur = 380; cancelAnimationFrame(el._raf);
-  const passo = t => { const k = Math.min(1, (t - ini) / dur), e = 1 - Math.pow(1 - k, 3);
-    el.textContent = pre + fmt(de + (alvo - de) * e); if (k < 1) el._raf = requestAnimationFrame(passo); };
-  el._raf = requestAnimationFrame(passo);
-}
-/* preços contam ao aparecer */
-function contarPrecos() {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return; io.unobserve(e.target);
-    const el = e.target.firstChild; if (!el || el.nodeType !== 3) return;
-    const m = el.textContent.match(/R\$ ([\d.,]+)/); if (!m) return;
-    const alvo = +m[1].replace(/[.,]/g, ""), ini = performance.now(), dur = 1100;
-    const passo = t => { const k = Math.min(1, (t - ini) / dur), v = Math.round(alvo * (1 - Math.pow(1 - k, 4)));
-      el.textContent = "R$ " + v.toLocaleString(atual === "pt" ? "pt-BR" : "en-US"); if (k < 1) requestAnimationFrame(passo); };
-    requestAnimationFrame(passo);
-  }), {threshold: .6});
-  area.querySelectorAll(".plano .preco").forEach(p => io.observe(p));
-}
-function iniciarKnobs() { area.querySelectorAll(".knob").forEach(k => knobSet(k, +k.getAttribute("aria-valuenow"))); }
-let arraste = null;
-area.addEventListener("pointerdown", e => {
-  const k = e.target.closest(".knob"); if (!k) return;
-  k.setPointerCapture(e.pointerId);
-  arraste = {k, y: e.clientY, x: e.clientX, v: +k.getAttribute("aria-valuenow")};
-});
-area.addEventListener("pointermove", e => {
-  if (!arraste) return;
-  const k = arraste.k, mn = +k.getAttribute("aria-valuemin"), mx = +k.getAttribute("aria-valuemax");
-  const d = (arraste.y - e.clientY) + (e.clientX - arraste.x);
-  knobSet(k, arraste.v + d / 160 * (mx - mn));
-});
-["pointerup", "pointercancel"].forEach(t => area.addEventListener(t, () => { arraste = null; }));
-area.addEventListener("wheel", e => {
-  const k = e.target.closest(".knob"); if (!k) return;
-  e.preventDefault();
-  knobSet(k, +k.getAttribute("aria-valuenow") - Math.sign(e.deltaY) * +k.dataset.step);
-}, {passive: false});
-area.addEventListener("keydown", e => {
-  const k = e.target.closest(".knob"); if (!k) return;
-  const st = +k.dataset.step, v = +k.getAttribute("aria-valuenow");
-  const m = {ArrowUp: st, ArrowRight: st, ArrowDown: -st, ArrowLeft: -st, PageUp: st * 5, PageDown: -st * 5}[e.key];
-  if (m !== undefined) { e.preventDefault(); knobSet(k, v + m); }
-  else if (e.key === "Home") { e.preventDefault(); knobSet(k, -Infinity); }
-  else if (e.key === "End") { e.preventDefault(); knobSet(k, Infinity); }
-});
-
-/* movimento sozinho: simulador gira enquanto ninguém mexe; painel de exemplo muda os dados */
-let mexeu = false, ultimoToque = -1e9;
-["pointerdown","keydown","wheel"].forEach(t => area.addEventListener(t, e => { if (e.target.closest(".knob, .demo")) { ultimoToque = performance.now(); } }, {passive: true}));
-const pausado = () => performance.now() - ultimoToque < 6000 || arraste;
-const naTela = new Set();
-const olho = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? naTela.add(e.target.id || e.target.className) : naTela.delete(e.target.id || e.target.className)), {threshold: .2}) : null;
-function vigiar() { if (!olho) return; olho.disconnect(); naTela.clear(); ["#simulador", ".demo"].forEach(q => { const el = area.querySelector(q); if (el) olho.observe(el); }); }
-/* botões giram sozinhos, sobem e descem sem parar (ondas lentas) */
-const ondas = [[40, 150, .00031, 0], [2, 7, .00023, 1.7], [20, 60, .00017, 3.1]];
-const historico = Array(40).fill(0);
-let ultimoQuadro = 0;
-function vivo(t) {
-  requestAnimationFrame(vivo);
-  if (document.hidden || !naTela.has("simulador")) return;
-  if (t - ultimoQuadro < 50) return; ultimoQuadro = t;
-  if (!pausado()) ondas.forEach(([mn, mx, w, f], i) => {
-    const k = area.querySelector(`.knob[data-k="${i + 1}"]`); if (!k) return;
-    const v = mn + (mx - mn) * (0.5 + 0.5 * Math.sin(t * w + f));
-    const st = +k.dataset.step, alvo = Math.round(v / st) * st;
-    if (alvo !== +k.getAttribute("aria-valuenow")) knobSet(k, alvo);
-  });
-  const g = area.querySelector(".ao-vivo"); if (!g) return;
-  const r = area.querySelector('[data-out="r"]'), val = r ? r._v || 0 : 0;
-  historico.push(val + Math.sin(t * .004) * val * .04); historico.shift();
-  const mx = Math.max(...historico, 1), mn = Math.min(...historico);
-  const pts = historico.map((v, i) => [i * 300 / (historico.length - 1), 62 - (v - mn) / ((mx - mn) || 1) * 52]);
-  g.querySelector(".av-linha").setAttribute("points", pts.map(p => p.map(n => n.toFixed(1)).join(",")).join(" "));
-  g.querySelector(".av-area").setAttribute("d", "M" + pts.map(p => p.map(n => n.toFixed(1)).join(" ")).join(" L") + " L300 70 L0 70Z");
-  const u = pts[pts.length - 1]; const c = g.querySelector(".av-pt"); c.setAttribute("cx", u[0] - 4); c.setAttribute("cy", u[1]);
-}
-requestAnimationFrame(vivo);
-setInterval(() => {
-  if (pausado() || document.hidden || !naTela.has("demo")) return;
-  if (estado.aba === 1) {
-    DEMO[atual].periodos.forEach(p => p[1].forEach(b => { b[1] = Math.max(25, Math.min(95, b[1] + Math.round((Math.random() - .5) * 30))); }));
-    desenhar();
-  } else { estado.op = (estado.op + 1) % (estado.aba === 0 ? DEMO[atual].chat.length : DEMO[atual].filtros.length); desenhar(); }
-}, 2000);
 mostrar("pt");
 </script>
 </body>
