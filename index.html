@@ -1179,11 +1179,13 @@ section.w.hero{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:36px 5
 </template>
 <script>
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-/* link direto (ex.: /#precos) abre na seção; ao recarregar, volta ao topo */
-const recarregou = performance.getEntriesByType("navigation")[0]?.type === "reload";
-const destino = recarregou ? "" : location.hash.slice(1);
-if (location.hash && recarregou) history.replaceState(null, "", location.pathname + location.search);
-if (!destino) scrollTo(0, 0);
+/* link direto (ex.: /#precos) abre na seção; ao recarregar ou voltar (ex.: do WhatsApp), continua de onde a pessoa parou */
+let lugar = null;
+if (["reload", "back_forward"].includes(performance.getEntriesByType("navigation")[0]?.type)) {
+  try { lugar = JSON.parse(sessionStorage.getItem("kp-lugar")); } catch {}
+}
+const destino = lugar ? "" : location.hash.slice(1);
+if (!destino && !lugar) scrollTo(0, 0);
 const FONE = "5531989176050";
 const url = t => "https://wa.me/" + FONE + "?text=" + encodeURIComponent(t);
 const TXT = {
@@ -1240,7 +1242,7 @@ area.addEventListener("keydown", e => {
 });
 area.addEventListener("click", e => {
   const b = e.target.closest(".idioma");
-  if (b) { mostrar(b.dataset.lang); area.querySelector(".idioma").focus(); return; }
+  if (b) { mostrar(b.dataset.lang); area.querySelector(".idioma").focus({preventScroll: true}); return; }
   if (e.target.closest('a[href="#quem"]')) { const d = area.querySelector(".aba-quem"); if (d) d.open = true; }
   const tab = e.target.closest('.prod-lista [role="tab"]');
   if (tab) { escolherProduto(tab); return; }
@@ -1297,7 +1299,7 @@ function desenhar(foco) {
       d.leads[estado.op].map(([n, t]) => `<div class="linha"><b>${n}</b><span class="mut">${t}</span></div>`).join("") + `</div>`;
   }
   alvo.innerHTML = `<div class="abas">${botoes(d.abas, "aba", estado.aba)}</div><div class="palco" aria-live="${foco ? "polite" : "off"}">${corpo}</div>`;
-  if (foco) alvo.querySelector(foco).focus();
+  if (foco) alvo.querySelector(foco).focus({preventScroll: true});
 }
 area.addEventListener("click", e => {
   const b = e.target.closest(".demo button");
@@ -1457,8 +1459,35 @@ area.addEventListener("click", e => {
   revelar(a.hash.slice(1));
   if (a.closest(".metas")) { e.preventDefault(); history.replaceState(null, "", a.hash); }
 });
-addEventListener("hashchange", () => { const id = location.hash.slice(1); revelar(id); document.getElementById(id)?.scrollIntoView(); });
-mostrar("pt");
+addEventListener("hashchange", () => {
+  const id = location.hash.slice(1), el = document.getElementById(id), oculto = el && !el.getClientRects().length;
+  revelar(id);
+  if (oculto) el.scrollIntoView(); // visível: o navegador já posicionou, inclusive no botão voltar
+});
+/* guarda seção, idioma, aba e blocos abertos só nesta aba do navegador */
+function guardarLugar() {
+  const secoes = [...area.querySelectorAll("section")];
+  const i = secoes.findLastIndex(x => x.getClientRects().length && x.getBoundingClientRect().top <= 80);
+  try {
+    sessionStorage.setItem("kp-lugar", JSON.stringify({lang: atual, meta: metaAtual, i, d: i < 0 ? 0 : Math.round(secoes[i].getBoundingClientRect().top),
+      abertos: [...area.querySelectorAll("details")].map(x => x.open)}));
+  } catch {}
+}
+addEventListener("pagehide", guardarLugar);
+document.addEventListener("visibilitychange", () => { if (document.hidden) guardarLugar(); });
+function voltarAoLugar() {
+  const s = area.querySelectorAll("section")[lugar.i];
+  scrollTo({top: s ? s.getBoundingClientRect().top + scrollY - lugar.d : 0, behavior: "instant"});
+}
+mostrar(lugar?.lang === "en" ? "en" : "pt");
+if (lugar) {
+  area.querySelectorAll("details").forEach((x, i) => { x.open = !!lugar.abertos?.[i]; });
+  abrirMeta(lugar.meta || metaAtual);
+  voltarAoLugar();
+  let mexeu = false;
+  ["wheel", "touchstart", "keydown", "pointerdown"].forEach(n => addEventListener(n, () => { mexeu = true; }, {once: true, passive: true}));
+  addEventListener("load", () => { if (!mexeu) voltarAoLugar(); history.scrollRestoration = "auto"; });
+} else addEventListener("load", () => { history.scrollRestoration = "auto"; });
 if (destino) revelar(destino);
 if (destino) requestAnimationFrame(() => document.getElementById(destino)?.scrollIntoView({behavior: "instant"}));
 </script>
