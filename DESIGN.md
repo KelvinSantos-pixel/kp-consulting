@@ -42,3 +42,8 @@ Rótulo acima de título, texto em degradê, barra lateral em caixa, emoji como 
 - Texto secundário: `#b8c5e6`. Botão principal azul claro com texto escuro; os demais, só contorno.
 - Catálogo em abas, um objetivo por vez. Preços: 4 principais abertos, o resto recolhido.
 - Cada cartão fechado cabe na área visível (631px no notebook, 763px no celular).
+
+## Página curta (13/12/2026, vale acima do que estiver diferente)
+- Duas telas no mesmo `index.html`: `data-v="i"` (início, curta) e `data-v="c"` (todos os serviços). Sem `data-v`, aparece nas duas. Links diretos como `/#edital` abrem a tela certa.
+- Preços do início em carrossel (`#precos`, `.trilho`): anda a 38px/s, para com mouse, dedo, foco ou Pausar, e não anda com movimento reduzido. A tabela completa é `#valores`.
+- Cartão do carrossel: nome, uma frase, preço, duas linhas curtas e dois botões. Nada além disso.
