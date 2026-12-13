@@ -18,7 +18,7 @@ Azul-marinho futurista com vidro líquido (skill menus-de-vidro). Página de tip
 
 ## Tipografia
 - Títulos e botões: **Sora** (variável, hospedada em `fontes/`, OFL), 600–800, tracking −0,025 a −0,035em.
-- Texto: Segoe UI / system-ui, 17px, linha 1,6, medida até 68ch.
+- Texto: **Instrument Sans** 400 e 700 (hospedada em `fontes/`, OFL), 18px no computador e 17px no celular, linha 1,6, medida até 68ch. Nada abaixo de 0,8rem; textos de apoio a partir de 0,92rem.
 
 ## Superfícies
 - Vidro: degradê translúcido em OKLCH + `backdrop-filter: blur(16–20px) saturate(160–180%)`, borda 1px branca a 14%, brilho interno no topo.
@@ -35,3 +35,10 @@ Azul-marinho futurista com vidro líquido (skill menus-de-vidro). Página de tip
 
 ## Proibido (impeccable)
 Rótulo acima de título, texto em degradê, barra lateral em caixa, emoji como ícone, halo colorido.
+
+## Reforma de 13/12/2026 (vale acima do que estiver diferente aqui)
+- Abertura: promessa, um botão principal (WhatsApp) e uma conversa de exemplo, sempre marcada como fictícia.
+- Cartões planos e opacos (`#0c1a3a`, `#0f1f44` em faixa clara, `#102a5a` em destaque), sem vidro nem brilho.
+- Texto secundário: `#b8c5e6`. Botão principal azul claro com texto escuro; os demais, só contorno.
+- Catálogo em abas, um objetivo por vez. Preços: 4 principais abertos, o resto recolhido.
+- Cada cartão fechado cabe na área visível (631px no notebook, 763px no celular).
