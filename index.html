@@ -256,6 +256,7 @@ form .btn{width:100%}
 /* privacidade e rodapé */
 #privacidade{padding-top:40px}
 #privacidade h2{font-size:1.4rem}
+#privacidade .atual{color:var(--mut);font-size:.95rem;margin-top:6px}
 footer{border-top:1px solid var(--line);padding:32px 0;color:var(--mut);font-size:.95rem}
 footer .w{display:flex;gap:10px 22px;flex-wrap:wrap;align-items:center}
 footer a{color:var(--ink)}
@@ -529,6 +530,21 @@ details.faq summary{padding:8px 0}
 }
 @media (prefers-reduced-motion:reduce){.surge{animation:none}}
 .plano .pacotes{list-style:none;margin:14px 0 0;flex:0 0 auto}.plano .pacotes li{display:block;padding:9px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}.plano .pacotes li::before{content:none;display:none}.pacotes .n{display:flex;justify-content:space-between;gap:8px}.pacotes .t{color:var(--acc)}.pacotes small{color:var(--mut);font-size:.88rem}.plano .pacotes li:last-child{border-bottom:1px solid var(--line)}.plano .pacotes+ul{margin-top:16px}
+/* Diagnóstico de clientes parados */
+.diag{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.diag .preco{margin-top:24px}
+.diag .obs{color:var(--mut);font-size:.95rem;margin:4px 0 22px}
+.diag ul{list-style:none;margin:20px 0 0;padding:0}
+.diag li{padding:9px 0;border-top:1px solid var(--line)}
+.diag-ex{margin:0;border:1px solid rgba(255,255,255,.14);border-radius:var(--r);background:var(--vidro);box-shadow:var(--brilho),var(--sombra);padding:26px}
+.diag-ex table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.diag-ex caption{text-align:left;font-family:var(--display);font-weight:700;font-size:1.15rem;padding-bottom:12px}
+.diag-ex th{text-align:left;color:var(--mut);font-size:.85rem;font-weight:600;padding:8px 10px 8px 0}
+.diag-ex td{border-top:1px solid var(--line);padding:12px 10px 12px 0}
+.diag-ex th:nth-child(n+2),.diag-ex td:nth-child(n+2){text-align:right}
+.diag-ex th:last-child,.diag-ex td:last-child{padding-right:0}
+.diag-ex figcaption{color:var(--mut);font-size:.9rem;margin-top:14px}
+@media (max-width:860px){.diag{grid-template-columns:minmax(0,1fr);gap:30px}.diag-ex{padding:20px}}
 </style>
 </head>
 <body>
@@ -575,6 +591,21 @@ details.faq summary{padding:8px 0}
   </div>
 </div></section>
 
+<section class="w" id="diagnostico"><div class="diag">
+  <div>
+    <h2>Descubra quais clientes pararam de comprar</h2>
+    <p class="sub">Você manda a planilha de vendas. Nós mostramos quem sumiu, quanto comprava por mês e quem chamar primeiro.</p>
+    <ul><li><b>Você envia:</b> data, cliente e valor de cada venda. Se preferir, troque os nomes por códigos.</li><li><b>Você recebe:</b> relatório em PDF, planilha com a lista de contato e uma conversa de 30 minutos.</li><li><b>Prazo:</b> 5 dias úteis, a partir do primeiro pagamento e da planilha completa.</li></ul>
+    <p class="preco">R$ 490</p>
+    <p class="obs">Pagamento único · 50% na aprovação e 50% na entrega · + impostos da NF</p>
+    <a class="btn" data-plano="Diagnóstico de clientes parados (R$ 490)" href="#contato">Quero o diagnóstico</a>
+  </div>
+  <figure class="diag-ex">
+    <table><caption>Quem chamar primeiro</caption><thead><tr><th scope="col">Cliente</th><th scope="col">Sem comprar há</th><th scope="col">Média por mês</th></tr></thead><tbody><tr><td>Lanchonete 062</td><td>97 dias</td><td>R$ 2.497</td></tr><tr><td>Empório 057</td><td>168 dias</td><td>R$ 2.136</td></tr><tr><td>Padaria 039</td><td>165 dias</td><td>R$ 1.396</td></tr><tr><td>Lanchonete 050</td><td>158 dias</td><td>R$ 1.385</td></tr></tbody></table>
+    <figcaption>Exemplo com dados fictícios. O diagnóstico mostra quem chamar; a volta do cliente depende do motivo da parada e do contato da sua equipe.</figcaption>
+  </figure>
+</div></section>
+
 <section class="w servicos" id="servicos">
   <h2>Sete serviços, um objetivo: seu negócio</h2>
   <p class="sub">Comece por um e adicione os outros quando fizer sentido.</p>
@@ -596,7 +627,7 @@ details.faq summary{padding:8px 0}
   <div class="ecossistema clientes-bloco">
     <h3>Recuperamos clientes perdidos e buscamos novos</h3>
     <p>Antes de procurar gente nova, olhamos para quem já comprou de você. Depois, vamos ao mercado atrás de quem tem mais chance de fechar.</p>
-    <ul><li><b>Recuperar quem parou de comprar.</b> Revisitamos a base de clientes que você já tem, identificamos quem sumiu e por que deixou de comprar, e montamos a abordagem certa para trazer de volta.</li><li><b>Buscar leads quentes no mercado.</b> Encontramos empresas do seu ramo e da sua região com o perfil de quem compra de você, priorizando quem tem mais chance de fechar.</li></ul>
+    <ul><li><b>Recuperar quem parou de comprar.</b> Revisitamos a base de clientes que você já tem, identificamos quem sumiu, ajudamos sua equipe a descobrir o motivo e montamos a abordagem para trazer de volta.</li><li><b>Buscar leads qualificados por perfil.</b> Encontramos empresas do seu ramo e da sua região com o perfil de quem compra de você, priorizando quem tem mais chance de fechar.</li></ul>
     <a class="btn sec" data-plano="Recuperar clientes perdidos e buscar novos leads" href="#contato">Quero recuperar e conquistar clientes</a>
   </div>
 </section>
@@ -691,21 +722,33 @@ details.faq summary{padding:8px 0}
 
 <section class="w" id="privacidade">
   <h2>Privacidade e termos</h2>
+  <p class="atual">Atualizado em 12/12/2026.</p>
   <details class="faq"><summary>Política de privacidade</summary>
-    <p><b>Responsável:</b> Kelvin Santos (K&amp;P Consulting), Contagem/MG. Contato: kelvinkaiosantos@gmail.com ou (31) 9 8917-6050.</p>
-    <p><b>Dados:</b> nome, empresa (opcional) e o que você precisa, apenas se você enviar a mensagem pelo WhatsApp, além do número usado no envio.</p>
-    <p><b>Finalidade e base legal:</b> responder o seu pedido e preparar o orçamento, a pedido seu (LGPD, art. 7º, V).</p>
-    <p><b>Prazo:</b> se você não virar cliente, as mensagens são apagadas em até 6 meses.</p>
-    <p><b>Terceiros:</b> o envio usa o WhatsApp e a página fica em um provedor de hospedagem; cada um trata dados conforme a própria política. Este site não usa cookies nem rastreadores.</p>
-    <p><b>Seus direitos:</b> peça acesso, correção ou exclusão dos seus dados pelos contatos acima.</p>
+    <p><b>Responsável:</b> Kelvin Santos (K&amp;P Consulting), Contagem/MG. Contato: kelvinkaiosantos@gmail.com ou (31) 9 8917-6050. Os mesmos contatos atendem qualquer pedido sobre seus dados.</p>
+    <p><b>Se você nos chamou pelo site:</b> recebemos nome, empresa (opcional) e o que você precisa, além do número usado no envio. Usamos só para responder e preparar o orçamento, a seu pedido (LGPD, art. 7º, V). Se você não virar cliente, as mensagens são apagadas em até 6 meses.</p>
+    <p><b>Se você recebeu uma mensagem nossa:</b> achamos a sua empresa no Google e usamos apenas dados que a própria empresa divulga, como nome, ramo, endereço, telefone, WhatsApp, e-mail e site. Mandamos uma apresentação dos nossos serviços em horário comercial, com base no legítimo interesse (LGPD, art. 7º, IX). Para não receber mais, responda SAIR ou fale pelos contatos acima. Seu número e e-mail ficam guardados numa lista de bloqueio, só para não voltarmos a escrever. Se não houver conversa, apagamos os dados desse contato em até 12 meses.</p>
+    <p><b>Listas de captação de leads:</b> montamos, para clientes, listas de empresas com dados que elas divulgam publicamente. Se você não quiser que a sua empresa apareça nelas, peça pelos contatos acima e ela sai das próximas listas.</p>
+    <p><b>Dados dos clientes de quem nos contrata:</b> na secretária com IA, nos painéis e nos sistemas, os dados dos clientes de cada empresa pertencem a ela, que é a controladora. A K&amp;P trata esses dados só para prestar o serviço contratado, como operadora (LGPD, art. 39), e segue o que foi combinado por escrito.</p>
+    <p><b>Terceiros:</b> usamos WhatsApp, e-mail, provedor de hospedagem e, na secretária, provedores de IA. Cada um trata dados conforme a própria política, e alguns ficam fora do Brasil. Este site não usa cookies nem rastreadores.</p>
+    <p><b>Segurança:</b> os dados ficam com acesso restrito. Se houver um incidente que traga risco relevante, avisamos as pessoas afetadas e a ANPD.</p>
+    <p><b>Seus direitos:</b> você pode pedir confirmação, acesso, correção ou exclusão dos seus dados, se opor ao contato e retirar um consentimento. Respondemos em até 15 dias. Você também pode reclamar na Autoridade Nacional de Proteção de Dados (ANPD).</p>
   </details>
-  <details class="faq"><summary>Termos de uso</summary>
-    <p>Os preços desta página são de referência. Valores “a partir de” variam conforme o escopo, e o valor final, o prazo e o suporte são definidos na proposta por escrito. Os exemplos usam dados fictícios. Os serviços de finanças são de apoio à gestão e não substituem contabilidade nem auditoria.</p>
+  <details class="faq"><summary>Termos de uso e dos serviços</summary>
+    <p><b>Preços:</b> os preços desta página são de referência. Valores “a partir de” variam conforme o escopo, e o valor final, o prazo e o suporte são definidos na proposta por escrito. Se a proposta disser algo diferente destes termos, vale a proposta.</p>
+    <p><b>Exemplos:</b> as telas e os exemplos usam dados fictícios.</p>
+    <p><b>Resultados:</b> trabalhamos para melhorar o atendimento, a organização e as vendas, mas não garantimos um resultado de vendas ou de lucro.</p>
+    <p><b>Finanças:</b> os serviços de finanças são de apoio à gestão e não substituem contabilidade nem auditoria.</p>
+    <p><b>Secretária com IA:</b> a IA pode errar. Preços, horários e compromissos só valem quando confirmados pela empresa que contratou. Quem contrata deve avisar os próprios clientes de que o atendimento usa IA, e nós ajudamos a configurar esse aviso.</p>
+    <p><b>Captação de leads:</b> quem compra uma lista responde pelo uso que faz dela: contato respeitoso, opção de sair em toda mensagem e respeito à LGPD e às regras do WhatsApp e do e-mail. Não garantimos taxa de resposta.</p>
+    <p><b>Propriedade:</b> depois do pagamento, o cliente pode usar livremente o que foi feito para ele (site, painel ou sistema). Ferramentas e códigos de uso geral da K&amp;P continuam nossos, e o cliente recebe o direito de usá-los no projeto, salvo o que a proposta disser.</p>
+    <p><b>Responsabilidade:</b> nos limites da lei, a responsabilidade da K&amp;P em cada projeto fica limitada ao valor pago por ele.</p>
+    <p><b>Foro:</b> comarca de Contagem/MG. Se você for consumidor, pode usar o foro da sua cidade.</p>
+    <p><b>Mudanças:</b> podemos atualizar estes textos. A data no início desta seção mostra a versão em vigor.</p>
   </details>
 </section>
 </main>
 <footer>
-  <div class="w"><span>K&amp;P Consulting · Contagem/MG</span><a id="zap" href="#contato">(31) 9 8917-6050</a><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a><a href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div class="w"><span>K&amp;P Consulting · Kelvin Santos · Contagem/MG</span><a id="zap" href="#contato">(31) 9 8917-6050</a><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a><a href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener">LinkedIn</a><a href="#privacidade">Privacidade e termos</a></div>
 </footer>
 <div class="barra-zap"><span>Fale com a K&amp;P</span><a data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43 2.52 0 4.89.98 6.67 2.77a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.43-9.44 9.43zm8.02-17.45A11.27 11.27 0 0 0 12.05.73C5.8.73.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.02-1.58a11.3 11.3 0 0 0 5.41 1.38h.01c6.24 0 11.32-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.01z"/></svg>WhatsApp</a></div>
 <a class="zap-fab" data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43 2.52 0 4.89.98 6.67 2.77a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.43-9.44 9.43zm8.02-17.45A11.27 11.27 0 0 0 12.05.73C5.8.73.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.02-1.58a11.3 11.3 0 0 0 5.41 1.38h.01c6.24 0 11.32-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.01z"/></svg><span>Fale no WhatsApp</span></a>
@@ -754,6 +797,21 @@ details.faq summary{padding:8px 0}
   </div>
 </div></section>
 
+<section class="w" id="diagnostico"><div class="diag">
+  <div>
+    <h2>Find out which customers stopped buying</h2>
+    <p class="sub">You send your sales spreadsheet. We show who went quiet, how much they bought per month and who to call first.</p>
+    <ul><li><b>You send:</b> date, customer and amount of each sale. If you prefer, replace names with codes.</li><li><b>You get:</b> a PDF report, a spreadsheet with the contact list and a 30-minute call.</li><li><b>Timeline:</b> 5 business days from the first payment and the complete spreadsheet.</li></ul>
+    <p class="preco">R$ 490</p>
+    <p class="obs">One-time payment · 50% on approval and 50% on delivery · + invoice taxes</p>
+    <a class="btn" data-plano="Lapsed customer analysis (R$ 490)" href="#contato">I want the analysis</a>
+  </div>
+  <figure class="diag-ex">
+    <table><caption>Who to call first</caption><thead><tr><th scope="col">Customer</th><th scope="col">Days since last order</th><th scope="col">Monthly average</th></tr></thead><tbody><tr><td>Snack bar 062</td><td>97 days</td><td>R$ 2,497</td></tr><tr><td>Grocer 057</td><td>168 days</td><td>R$ 2,136</td></tr><tr><td>Bakery 039</td><td>165 days</td><td>R$ 1,396</td></tr><tr><td>Snack bar 050</td><td>158 days</td><td>R$ 1,385</td></tr></tbody></table>
+    <figcaption>Example with fictional data. The analysis shows who to call; whether they return depends on why they stopped and on your team's follow-up.</figcaption>
+  </figure>
+</div></section>
+
 <section class="w servicos" id="servicos">
   <h2>Seven services, one goal: your business</h2>
   <p class="sub">Start with one and add the others when it makes sense.</p>
@@ -775,7 +833,7 @@ details.faq summary{padding:8px 0}
   <div class="ecossistema clientes-bloco">
     <h3>We win back lost customers and find new ones</h3>
     <p>Before looking for new people, we look at who has already bought from you. Then we go to the market after those most likely to close.</p>
-    <ul><li><b>Win back those who stopped buying.</b> We revisit the customer base you already have, find who went quiet and why they stopped buying, and build the right approach to bring them back.</li><li><b>Find hot leads in the market.</b> We find companies in your industry and region that match the profile of your buyers, prioritizing those most likely to close.</li></ul>
+    <ul><li><b>Win back those who stopped buying.</b> We revisit the customer base you already have, find who went quiet, help your team find out why, and build the approach to bring them back.</li><li><b>Find leads that match your profile.</b> We find companies in your industry and region that match the profile of your buyers, prioritizing those most likely to close.</li></ul>
     <a class="btn sec" data-plano="Win back lost customers and find new leads" href="#contato">I want to win back and win new customers</a>
   </div>
 </section>
@@ -870,21 +928,33 @@ details.faq summary{padding:8px 0}
 
 <section class="w" id="privacidade">
   <h2>Privacy and terms</h2>
+  <p class="atual">Updated on Dec 12, 2026.</p>
   <details class="faq"><summary>Privacy policy</summary>
-    <p><b>Data controller:</b> Kelvin Santos (K&amp;P Consulting), Contagem/MG. Contact: kelvinkaiosantos@gmail.com or +55 (31) 9 8917-6050.</p>
-    <p><b>Data:</b> name, company (optional) and what you need, only if you send the WhatsApp message, plus the number used to send it.</p>
-    <p><b>Purpose and legal basis:</b> to answer your request and prepare a quote, at your request (LGPD, art. 7, V).</p>
-    <p><b>Retention:</b> if you do not become a client, messages are deleted within 6 months.</p>
-    <p><b>Third parties:</b> messages go through WhatsApp and the page is served by a hosting provider; each handles data under its own policy. This site uses no cookies or trackers.</p>
-    <p><b>Your rights:</b> ask to access, correct or delete your data using the contacts above.</p>
+    <p><b>Data controller:</b> Kelvin Santos (K&amp;P Consulting), Contagem/MG, Brazil. Contact: kelvinkaiosantos@gmail.com or +55 (31) 9 8917-6050. The same contacts handle any request about your data.</p>
+    <p><b>If you contacted us through this site:</b> we receive your name, company (optional) and what you need, plus the number used to send it. We use it only to answer and prepare a quote, at your request (LGPD, art. 7, V). If you do not become a client, messages are deleted within 6 months.</p>
+    <p><b>If you received a message from us:</b> we found your business on Google and use only data the business itself makes public, such as name, industry, address, phone, WhatsApp, e-mail and website. We send an introduction to our services during business hours, based on legitimate interest (LGPD, art. 7, IX). To stop receiving messages, reply SAIR (stop) or use the contacts above. Your number and e-mail are kept on a block list only so we do not write again. If there is no conversation, we delete that contact's data within 12 months.</p>
+    <p><b>Lead generation lists:</b> we build lists for clients with data that businesses make public. If you do not want your business on them, ask through the contacts above and it will be left out of future lists.</p>
+    <p><b>Data of our clients' customers:</b> in the AI assistant, dashboards and systems, each business's customer data belongs to that business, which is the controller. K&amp;P processes it only to provide the contracted service, as a processor (LGPD, art. 39), following what was agreed in writing.</p>
+    <p><b>Third parties:</b> we use WhatsApp, e-mail, a hosting provider and, for the assistant, AI providers. Each handles data under its own policy, and some are outside Brazil. This site uses no cookies or trackers.</p>
+    <p><b>Security:</b> access to data is restricted. If an incident brings relevant risk, we notify the people affected and Brazil's data protection authority (ANPD).</p>
+    <p><b>Your rights:</b> you can ask for confirmation, access, correction or deletion of your data, object to being contacted and withdraw consent. We answer within 15 days. You may also file a complaint with the ANPD.</p>
   </details>
-  <details class="faq"><summary>Terms of use</summary>
-    <p>Prices on this page are for reference. “From” prices vary with scope, and the final price, timeline and support are set in the written proposal. The examples use made-up data. Finance services support management and do not replace accounting or auditing.</p>
+  <details class="faq"><summary>Terms of use and services</summary>
+    <p><b>Prices:</b> prices on this page are for reference. “From” prices vary with scope, and the final price, timeline and support are set in the written proposal. If the proposal differs from these terms, the proposal prevails.</p>
+    <p><b>Examples:</b> screens and examples use made-up data.</p>
+    <p><b>Results:</b> we work to improve customer service, organization and sales, but we do not guarantee any sales or profit result.</p>
+    <p><b>Finance:</b> finance services support management and do not replace accounting or auditing.</p>
+    <p><b>AI assistant:</b> AI can make mistakes. Prices, times and commitments are only valid once confirmed by the business that hired us. The business must tell its customers that the service uses AI, and we help set up that notice.</p>
+    <p><b>Lead generation:</b> whoever buys a list is responsible for how it is used: respectful contact, an opt-out in every message and compliance with the LGPD and WhatsApp and e-mail rules. We do not guarantee response rates.</p>
+    <p><b>Ownership:</b> once paid, the client may freely use what was made for them (website, dashboard or system). K&amp;P's general-purpose tools and code remain ours, and the client receives the right to use them in the project, unless the proposal says otherwise.</p>
+    <p><b>Liability:</b> to the extent permitted by law, K&amp;P's liability for each project is limited to the amount paid for it.</p>
+    <p><b>Jurisdiction:</b> courts of Contagem/MG, Brazil. Consumers may use the courts of their own city.</p>
+    <p><b>Changes:</b> we may update these texts. The date at the start of this section shows the current version.</p>
   </details>
 </section>
 </main>
 <footer>
-  <div class="w"><span>K&amp;P Consulting · Contagem/MG</span><a id="zap" href="#contato">+55 (31) 9 8917-6050</a><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a><a href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener">LinkedIn</a></div>
+  <div class="w"><span>K&amp;P Consulting · Kelvin Santos · Contagem/MG</span><a id="zap" href="#contato">+55 (31) 9 8917-6050</a><a href="mailto:kelvinkaiosantos@gmail.com">kelvinkaiosantos@gmail.com</a><a href="https://www.linkedin.com/in/kelvinkaiosantos" target="_blank" rel="noopener">LinkedIn</a><a href="#privacidade">Privacy and terms</a></div>
 </footer>
 <div class="barra-zap"><span>Talk to K&amp;P</span><a data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43 2.52 0 4.89.98 6.67 2.77a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.43-9.44 9.43zm8.02-17.45A11.27 11.27 0 0 0 12.05.73C5.8.73.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.02-1.58a11.3 11.3 0 0 0 5.41 1.38h.01c6.24 0 11.32-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.01z"/></svg>WhatsApp</a></div>
 <a class="zap-fab" data-msg="oi" href="https://wa.me/5531989176050" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.4 9.4 0 0 1-1.44-5.01c0-5.2 4.23-9.43 9.43-9.43 2.52 0 4.89.98 6.67 2.77a9.36 9.36 0 0 1 2.76 6.67c0 5.2-4.23 9.43-9.44 9.43zm8.02-17.45A11.27 11.27 0 0 0 12.05.73C5.8.73.72 5.8.72 12.05c0 2 .52 3.95 1.52 5.66L.62 23.6l6.02-1.58a11.3 11.3 0 0 0 5.41 1.38h.01c6.24 0 11.32-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.01z"/></svg><span>Chat on WhatsApp</span></a>
