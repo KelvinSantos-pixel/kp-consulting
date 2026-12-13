@@ -539,6 +539,17 @@ details.faq summary{padding:8px 0}
 }
 @media (prefers-reduced-motion:reduce){.surge{animation:none}}
 .plano .pacotes{list-style:none;margin:14px 0 0;flex:0 0 auto}.plano .pacotes li{display:block;padding:9px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}.plano .pacotes li::before{content:none;display:none}.pacotes .n{display:flex;justify-content:space-between;gap:8px}.pacotes .t{color:var(--acc)}.pacotes small{color:var(--mut);font-size:.88rem}.plano .pacotes li:last-child{border-bottom:1px solid var(--line)}.plano .pacotes+ul{margin-top:16px}
+/* Ecossistema para todos os segmentos */
+.elos{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:8px 0 44px;padding:0}
+.elos li{position:relative;padding:30px 14px 0 0}.elos li::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:var(--navy);border:3px solid var(--acc);box-sizing:border-box;z-index:1}
+.elos li:not(:last-child)::after{content:"";position:absolute;left:16px;right:0;top:10px;height:4px;background:var(--acc)}
+.elos b{display:block;font:700 1.2rem/1.2 var(--display);color:var(--ink)}.elos span{color:var(--mut);font-size:.95rem}
+.ramos-t{font-size:1.45rem;margin:0 0 16px}.ramos{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 28px}
+.ramos li{border-top:1px solid rgba(255,255,255,.18);padding-top:14px}.ramos b{display:block;font:700 1.08rem/1.25 var(--display);color:var(--ink);margin-bottom:6px}.ramos span{color:var(--mut);font-size:.95rem}
+.ramos-fim{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-top:36px}.ramos-fim p{color:var(--mut);max-width:68ch;margin:0}.ramos-fim b{color:var(--ink)}.ramos-fim .btn{flex:none}
+@media (max-width:1000px){.ramos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){.elos{grid-template-columns:1fr}.elos li{padding:0 0 20px 32px}.elos li:not(:last-child)::after{left:6px;right:auto;top:20px;bottom:-4px;width:4px;height:auto}.ramos-fim{flex-direction:column;align-items:stretch}}
+@media (max-width:560px){.ramos{grid-template-columns:1fr;gap:16px}}
 /* Nomes dos produtos em evidência; site e secretária ainda maiores */
 .plano h3{font-size:1.6rem;font-weight:700;line-height:1.15;letter-spacing:-.02em;margin-bottom:8px}
 .plano.destaque h3{font-size:clamp(2rem,3.4vw,2.6rem);line-height:1.05;color:var(--acc)}
@@ -580,7 +591,7 @@ details.faq summary{padding:8px 0}
 <section class="w hero">
   <div>
     <h1>Menos planilha solta. Mais <span class="acc">controle</span> do seu negócio.</h1>
-    <p>Secretária com IA no WhatsApp, painéis de vendas e sistemas para pequenas e médias empresas organizarem o atendimento, enxergarem os números e encontrarem novos clientes.</p>
+    <p>Secretária com IA no WhatsApp, painéis de vendas e sistemas para pequenas e médias empresas de todos os segmentos organizarem o atendimento, enxergarem os números e encontrarem novos clientes.</p>
     <div class="acoes"><a class="btn" href="#precos">Ver preços</a><a class="btn sec" href="#contato">Pedir um orçamento</a></div>
     <div class="selo"><span>Secretária com IA personalizada para o seu negócio</span><span>IA e servidor incluídos</span><span>Acompanhamento total</span></div>
     <ul class="chips"><li class="topo"><a href="#atendimento">Secretária com IA</a></li><li class="topo"><a href="#sites">Criação de sites</a></li><li>Painéis de vendas</li><li>CRM e estoque</li><li>Captação de leads</li></ul>
@@ -651,6 +662,15 @@ details.faq summary{padding:8px 0}
   <div class="escolher"><p><b>Não sabe por onde começar?</b>Conte o que mais atrapalha hoje. Eu indico um caminho e digo se algo mais simples resolve.</p><a class="btn" data-plano="ajuda para escolher por onde começar" href="#contato">Quero uma indicação</a></div>
 </section>
 
+
+<section class="alt" id="segmentos"><div class="w">
+  <h2>Um ecossistema para a sua empresa, em qualquer segmento</h2>
+  <p class="sub">Todos os nossos produtos atendem todos os segmentos. O que muda é a configuração: usamos as palavras, as regras e os números do seu ramo.</p>
+  <ol class="elos"><li><b>Site e leads</b><span>trazem clientes novos</span></li><li><b>Secretária com IA</b><span>atende e organiza a agenda</span></li><li><b>CRM</b><span>acompanha cada venda</span></li><li><b>Estoque e sistemas</b><span>cuidam da operação</span></li><li><b>Painéis</b><span>mostram o resultado</span></li></ol>
+  <h3 class="ramos-t">Como fica no seu ramo</h3>
+  <ul class="ramos"><li><b>Comércio e varejo</b><span>A secretária responde sobre produtos, o estoque avisa o que vai faltar e o painel mostra o que mais vende.</span></li><li><b>Indústria e distribuição</b><span>O CRM acompanha cada cotação, o estoque sugere a compra e o painel mostra a margem por produto.</span></li><li><b>Saúde e estética</b><span>A secretária marca e lembra horários, o estoque controla os materiais e o CRM avisa quem precisa voltar.</span></li><li><b>Alimentação</b><span>A secretária tira dúvidas e recebe pedidos, o estoque controla os insumos e o painel compara os dias.</span></li><li><b>Serviços e escritórios</b><span>A secretária faz o primeiro atendimento, o CRM guarda prazos e propostas e o painel mostra o mês.</span></li><li><b>Construção e imóveis</b><span>O site apresenta obras e imóveis, o CRM organiza as visitas e o orçamento sai em PDF.</span></li><li><b>Educação</b><span>A secretária responde sobre turmas e valores, o CRM acompanha a matrícula e o painel mostra quem saiu.</span></li><li><b>Oficinas e assistência</b><span>A secretária agenda o serviço, o estoque controla as peças e o orçamento sai na hora.</span></li></ul>
+  <div class="ramos-fim"><p><b>Seu ramo não está aqui?</b> Atendemos também. Comece com um produto e ligue os outros quando fizer sentido: a ligação entre 2 sistemas custa a partir de R$&nbsp;890, e no combo Máquina de vendas já vem incluída.</p><a class="btn" data-plano="Ecossistema empresarial para o meu segmento" href="#contato">Quero para o meu segmento</a></div>
+</div></section>
 
 <section class="w" id="simulador">
   <h2>Quanto o WhatsApp custa pro seu negócio?</h2>
@@ -795,7 +815,7 @@ details.faq summary{padding:8px 0}
 <section class="w hero">
   <div>
     <h1>Fewer scattered spreadsheets. More <span class="acc">control</span> of your business.</h1>
-    <p>A WhatsApp AI assistant, sales dashboards and systems that help small and medium-sized companies organize customer service, see their numbers and find new customers.</p>
+    <p>A WhatsApp AI assistant, sales dashboards and systems that help small and medium-sized companies in every industry organize customer service, see their numbers and find new customers.</p>
     <div class="acoes"><a class="btn" href="#precos">See pricing</a><a class="btn sec" href="#contato">Request a quote</a></div>
     <div class="selo"><span>AI assistant tailored to your business</span><span>AI and server included</span><span>Full ongoing support</span></div>
     <ul class="chips"><li class="topo"><a href="#atendimento">AI assistant</a></li><li class="topo"><a href="#sites">Website creation</a></li><li>Sales dashboards</li><li>CRM and inventory</li><li>Lead generation</li></ul>
@@ -866,6 +886,15 @@ details.faq summary{padding:8px 0}
   <div class="escolher"><p><b>Not sure where to start?</b>Tell me what gets in the way most today. I will suggest a path and say so if something simpler solves it.</p><a class="btn" data-plano="help choosing where to start" href="#contato">I want a suggestion</a></div>
 </section>
 
+
+<section class="alt" id="segmentos"><div class="w">
+  <h2>One ecosystem for your company, in any industry</h2>
+  <p class="sub">All our products work for every industry. What changes is the setup: we use the words, rules and numbers of your business.</p>
+  <ol class="elos"><li><b>Website and leads</b><span>bring new customers</span></li><li><b>AI assistant</b><span>answers and organizes the calendar</span></li><li><b>CRM</b><span>follows every sale</span></li><li><b>Inventory and systems</b><span>take care of operations</span></li><li><b>Dashboards</b><span>show the results</span></li></ol>
+  <h3 class="ramos-t">What it looks like in your industry</h3>
+  <ul class="ramos"><li><b>Retail</b><span>The assistant answers product questions, inventory warns you about shortages and the dashboard shows what sells most.</span></li><li><b>Manufacturing and distribution</b><span>The CRM follows every quote, inventory suggests purchases and the dashboard shows margin by product.</span></li><li><b>Health and beauty</b><span>The assistant books and reminds appointments, inventory tracks supplies and the CRM flags who is due to return.</span></li><li><b>Food service</b><span>The assistant answers questions and takes orders, inventory tracks ingredients and the dashboard compares days.</span></li><li><b>Services and offices</b><span>The assistant handles first contact, the CRM keeps deadlines and proposals and the dashboard shows the month.</span></li><li><b>Construction and real estate</b><span>The website presents projects and properties, the CRM organizes visits and the quote comes out as a PDF.</span></li><li><b>Education</b><span>The assistant answers about classes and prices, the CRM follows enrollment and the dashboard shows who left.</span></li><li><b>Repair shops</b><span>The assistant books the service, inventory tracks parts and the quote is ready on the spot.</span></li></ul>
+  <div class="ramos-fim"><p><b>Your industry is not here?</b> We serve it too. Start with one product and connect the others when it makes sense: connecting 2 systems costs from R$&nbsp;890, and it is already included in the Sales machine bundle.</p><a class="btn" data-plano="Business ecosystem for my industry" href="#contato">I want it for my industry</a></div>
+</div></section>
 
 <section class="w" id="simulador">
   <h2>What does WhatsApp cost your business?</h2>
