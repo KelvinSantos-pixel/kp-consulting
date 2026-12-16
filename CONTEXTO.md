@@ -6,6 +6,7 @@
 - **Publicado em 16/12/2026 (aprovado pelo Kelvin):** sem o cartão de anúncios; Busca de Clientes explicada como busca inteligente; custo do WhatsApp corrigido (a Meta cobra respostas além de 1.000/mês por número desde 01/10/2026).
 - **No ar (16/12/2026):** vitrine com Secretária (R$ 997 + 497/mês), CRM, CRM com IA, Busca de Clientes Quentes, Criação de site e Projetos sob medida; kits os três acima, Estoque Inteligente e Site Vitrine 3D. Textos em linguagem simples (PT e EN). Sem licitações (ficam no K&P Licitações).
 - **Resumo grátis: saiu** do K&P Licitações (Kelvin, 16/12/2026). Não oferecer.
+- **Licitações, cancelamento (no ar 16/12):** mínimo de 2 parcelas; depois, aviso de 30 dias; consumidor desiste em 7 dias com tudo de volta. Não dizer "sem fidelidade" nas licitações. Faltam, decisão do Kelvin: dizer se o preço inclui imposto da nota e mostrar o endereço físico (decreto 7.962).
 - **Gestão de anúncios: não fazemos** (Kelvin, 16/12/2026). O cartão saiu da página (PT e EN); não oferecer de novo.
 - **Busca de leads:** o produto já existe (skill `buscar-leads`: Receita Federal, Google e site da empresa, com nota de lead quente). Kelvin, 16/12: não recriar. Avisos dados a ele: os termos do Google Maps proíbem exportar os dados para listas; a cota grátis (950/mês) é dividida com a JFA.
 - **Preços do início em carrossel (publicado em 16/12, Kelvin):** um de produtos e um de kits; não trocar por grade parada. Cada carrossel repete os cartões 3 vezes para completar a volta em tela larga (16/12); o mesmo vale no K&P Licitações.
