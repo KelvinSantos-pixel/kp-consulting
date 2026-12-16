@@ -1,6 +1,7 @@
 # Site K&P Consulting
 
 ## Estado atual
+- **16/12, fim do dia (Kelvin):** CRM e CRM com IA **só junto com a Secretária** (aviso nos cartões, PT e EN). Início: "Isso acontece aí?" vem antes dos preços; na conversa inicial olhamos o que a empresa já tem. Licitações: só Mapa e Radar. Aberto: não há programa de CRM próprio nos repositórios; a tela com cartões é escopo (K-P-leads/ideias-crm), não prometer no site.
 - **No ar (16/12, aprovado pelo Kelvin):** CRM R$ 390 + 149/mês e CRM com IA R$ 690 + 297/mês (Kelvin: os dois funcionam); Busca de Clientes Quentes R$ 100 por lista de 500, pagamento único; kits Achar e Atender 897 + 597, Atende e Vende 1.290 + 646, Funil 1.290 + 746 (aprovados). Atenção: a lista de 500 usa mais da metade da cota grátis do Google (950/mês, dividida com a JFA). Preços de venda na skill `vender-kp` (manter igual ao site).
 - **No ar (16/12):** cada "Saiba +" diz quanto se paga na 1ª parcela e depois, e o que o cliente ganha; os quadros usam "1ª parcela" e "Do 2º mês em diante". Regra do Kelvin: deixar isso claro nos dois sites; ao mudar um preço, mudar também o "Saiba +", as mensagens de WhatsApp e a tabela.
 - **Publicado em 16/12/2026 (aprovado pelo Kelvin):** sem o cartão de anúncios; Busca de Clientes explicada como busca inteligente; custo do WhatsApp corrigido (a Meta cobra respostas além de 1.000/mês por número desde 01/10/2026).
