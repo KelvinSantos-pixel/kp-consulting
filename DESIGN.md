@@ -45,8 +45,8 @@ Rótulo acima de título, texto em degradê, barra lateral em caixa, emoji como 
 
 ## Página curta (13/12/2026, vale acima do que estiver diferente)
 - Duas telas no mesmo `index.html`: `data-v="i"` (início, curta) e `data-v="c"` (todos os serviços). Sem `data-v`, aparece nas duas. Links diretos como `/#edital` abrem a tela certa.
-- Preços do início em grade parada (`.vitrine`), sem carrossel (16/12/2026): 4 produtos em `#precos` e 3 kits em `#combos-precos`. A tabela completa é `#valores`.
-- Cartão da vitrine: nome, uma frase, preço, duas linhas curtas e dois botões. Nada além disso.
+- Preços do início em carrossel (Kelvin, 16/12/2026: não trocar por grade): produtos em `#precos` e kits em `#combos-precos`, cada um com título, fundo e controle próprios (`.carrossel`, `.trilho`). Anda devagar, para com mouse, dedo, foco ou Pausar, e não anda com movimento reduzido. A tabela completa é `#valores`.
+- Cartão do carrossel: nome, uma frase, preço, duas linhas curtas e dois botões. Nada além disso.
 - A faixa diagonal "Em alta" fica no canto da conversa da abertura.
 
 ## Logo (16/12/2026)

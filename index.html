@@ -678,8 +678,6 @@ section.w.hero{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:36px 5
 @media (prefers-reduced-motion:no-preference){.em-alta b::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 38%,rgba(255,255,255,.75) 50%,transparent 62%);transform:translateX(-100%);animation:brilha 5s 1.2s ease-in-out infinite}}
 @keyframes brilha{0%{transform:translateX(-100%)}22%,100%{transform:translateX(100%)}}
 .cartao .poupa{color:#7be3b4;font-weight:700;margin:-8px 0 16px}
-.vitrine{display:grid;gap:16px;grid-template-columns:repeat(4,minmax(0,1fr))}.vitrine.tres{grid-template-columns:repeat(3,minmax(0,1fr))}.vitrine .cartao{flex:none}.vitrine+.car-fim{margin-top:22px}@media (max-width:1000px){.vitrine,.vitrine.tres{grid-template-columns:repeat(2,minmax(0,1fr))}.vitrine.tres .cartao:first-child{grid-column:1/-1}}@media (max-width:640px){.vitrine,.vitrine.tres{grid-template-columns:1fr}}
-.vitrine.cinco{grid-template-columns:repeat(6,minmax(0,1fr))}.vitrine.cinco .cartao{grid-column:span 2}.vitrine.cinco .cartao:nth-child(n+4){grid-column:span 3}@media (max-width:1000px){.vitrine.cinco{grid-template-columns:repeat(2,minmax(0,1fr))}.vitrine.cinco .cartao,.vitrine.cinco .cartao:nth-child(n+4){grid-column:auto}.vitrine.cinco .cartao:first-child{grid-column:1/-1}}@media (max-width:640px){.vitrine.cinco{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -702,28 +700,28 @@ section.w.hero{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:36px 5
 </section>
 
 
-<section class="alt" id="precos" data-v="i"><div class="w">
-  <div class="car-topo"><div><h2>Escolha por onde começar</h2><p class="sub">Cinco soluções. Pode começar por uma só.</p></div></div>
-  <div class="vitrine cinco" role="region" aria-label="Produtos">
+<section class="alt carrossel" id="precos" data-v="i"><div class="w">
+  <div class="car-topo"><div><h2>Produtos</h2><p class="sub">Um serviço de cada vez. Arraste para ver os preços.</p></div><div class="car-nav"><button type="button" data-passo="-1" aria-label="Cartão anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-pausa data-pa="Pausar" data-an="Continuar">Pausar</button><button type="button" data-passo="1" aria-label="Próximo cartão"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div></div></div>
+  <div class="trilho" role="region" aria-label="Preços dos serviços">
 <div class="cartao topo"><span class="fita">Comece aqui</span><h3>Secretária com IA</h3><p>Responde no WhatsApp, marca horários e avisa a sua equipe.</p><p class="de">&nbsp;</p><p class="preco">R$ 497<small>/mês</small></p><p class="linha2">até 3.000 respostas por mês<br>+ montagem de R$&nbsp;997</p><a class="btn" data-plano="Secretária com IA (R$ 997 + R$ 497/mês)" href="#contato">Quero este</a><a class="det" href="#atendimento">Ver detalhes</a></div>
 <div class="cartao"><h3>CRM</h3><p>A agenda das suas vendas: quem pediu, o que falta e quando ligar de volta.</p><p class="de">&nbsp;</p><p class="preco">R$ 300<small>/mês</small></p><p class="linha2">já no ar e sempre atualizado<br>+ montagem de R$&nbsp;500</p><a class="btn sec" data-plano="CRM (R$ 500 + R$ 300/mês)" href="#contato">Quero este</a><a class="det" href="#crm">Ver detalhes</a></div>
 <div class="cartao"><h3>Busca de Clientes Quentes</h3><p>Achamos empresas com chance de comprar de você.</p><p class="de">&nbsp;</p><p class="preco">R$ 390<small>/mês</small></p><p class="linha2">até 300 empresas novas por mês<br>+ montagem de R$&nbsp;490</p><a class="btn sec" data-plano="Busca de Clientes Quentes (R$ 490 + R$ 390/mês)" href="#contato">Quero este</a><a class="det" href="#clientes">Ver detalhes</a></div>
 <div class="cartao topo"><span class="fita">Para aparecer</span><h3>Criação de site</h3><p>Seu negócio no ar, com botão para o WhatsApp.</p><p class="de">a partir de</p><p class="preco">R$ 990</p><p class="linha2">paga uma vez só<br>+ a partir de R$&nbsp;50/mês para ficar no ar</p><a class="btn" data-plano="Criação de site (a partir de R$ 990)" href="#contato">Quero este</a><a class="det" href="#sites">Ver detalhes</a></div>
 <div class="cartao"><h3>Projetos sob medida</h3><p>Quando o que você precisa não existe pronto: a gente estuda e monta.</p><p class="de">a partir de</p><p class="preco">R$ 4.900</p><p class="linha2">análise e estratégia<br>sistema desde R$&nbsp;15.000</p><a class="btn sec" data-plano="Projeto sob medida" href="#contato">Quero este</a><a class="det" href="#sob-medida">Ver detalhes</a></div>
   </div>
-</div></section>
+</section>
 
-<section class="" id="combos-precos" data-v="i"><div class="w">
-  <div class="car-topo"><div><h2>Kits prontos</h2><p class="sub">Dois ou três serviços juntos, trabalhando como um só.</p></div></div>
-  <div class="vitrine cinco" role="region" aria-label="Kits">
+<section class="carrossel" id="combos-precos" data-v="i"><div class="w">
+  <div class="car-topo"><div><h2>Kits prontos</h2><p class="sub">Dois ou três serviços juntos. Arraste para ver os preços.</p></div><div class="car-nav"><button type="button" data-passo="-1" aria-label="Combo anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-pausa data-pa="Pausar" data-an="Continuar">Pausar</button><button type="button" data-passo="1" aria-label="Próximo combo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div></div></div>
+  <div class="trilho" role="region" aria-label="Preços dos combos">
 <div class="cartao"><h3>Achar e Atender</h3><p>Nós achamos clientes, a secretária responde e separa quem quer comprar.</p><p class="de">&nbsp;</p><p class="preco">R$ 1.190</p><p class="linha2">montagem, uma vez só<br>+ R$&nbsp;887/mês</p><p class="poupa">Economize R$&nbsp;297</p><a class="btn sec" data-plano="Kit Achar e Atender (R$ 1.190 + R$ 887/mês)" href="#contato">Quero este kit</a><a class="det" href="#kit-busca">Ver detalhes</a></div>
 <div class="cartao topo"><span class="fita">Atender e vender</span><h3>Atende e Vende</h3><p>A secretária responde na hora e anota tudo, para nenhuma venda ser esquecida.</p><p class="de">&nbsp;</p><p class="preco">R$ 1.690</p><p class="linha2">montagem, uma vez só<br>+ R$&nbsp;797/mês</p><p class="poupa">Economize R$&nbsp;697</p><a class="btn" data-plano="Kit Atende e Vende (R$ 1.690 + R$ 797/mês)" href="#contato">Quero este kit</a><a class="det" href="#kit-atende">Ver detalhes</a></div>
 <div class="cartao"><h3>Funil de Vendas</h3><p>Do primeiro contato até a venda, você vê onde está cada cliente.</p><p class="de">&nbsp;</p><p class="preco">R$ 1.990</p><p class="linha2">montagem, uma vez só<br>+ R$&nbsp;1.187/mês</p><p class="poupa">Economize R$&nbsp;887</p><a class="btn sec" data-plano="Kit Funil de Vendas (R$ 1.990 + R$ 1.187/mês)" href="#contato">Quero este kit</a><a class="det" href="#kit-funil">Ver detalhes</a></div>
 <div class="cartao"><h3>Estoque Inteligente</h3><p>Saiba o que comprar antes de faltar.</p><p class="de">a partir de</p><p class="preco">R$ 2.590</p><p class="linha2">montagem, uma vez só<br>+ R$&nbsp;300/mês</p><a class="btn sec" data-plano="Kit Estoque Inteligente (a partir de R$ 2.590)" href="#contato">Quero este kit</a><a class="det" href="#kit-estoque">Ver detalhes</a></div>
 <div class="cartao"><h3>Site Vitrine 3D</h3><p>O seu produto ou a sua loja girando na tela do cliente.</p><p class="de">a partir de</p><p class="preco">R$ 4.900</p><p class="linha2">paga uma vez só<br>+ a partir de R$&nbsp;50/mês para ficar no ar</p><a class="btn sec" data-plano="Kit Site Vitrine 3D (a partir de R$ 4.900)" href="#contato">Quero este kit</a><a class="det" href="#kit-3d">Ver detalhes</a></div>
   </div>
-  <div class="car-fim"><a class="btn sec" href="#servicos">Ver todos os serviços</a><p class="nota-preco">+ imposto da nota fiscal. Você sabe o valor final antes de começarmos.</p></div>
-</div></section>
+  <div class="w car-fim"><a class="btn sec" href="#servicos">Ver todos os serviços</a><p class="nota-preco">+ imposto da nota fiscal. Você sabe o valor final antes de começarmos.</p></div>
+</section>
 
 
 <section data-v="i" class="w" id="como-funciona">
@@ -938,28 +936,28 @@ section.w.hero{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:36px 5
 </section>
 
 
-<section class="alt" id="precos" data-v="i"><div class="w">
-  <div class="car-topo"><div><h2>Choose where to start</h2><p class="sub">Five solutions. Start with just one.</p></div></div>
-  <div class="vitrine cinco" role="region" aria-label="Products">
+<section class="alt carrossel" id="precos" data-v="i"><div class="w">
+  <div class="car-topo"><div><h2>Products</h2><p class="sub">One service at a time. Drag to see the prices.</p></div><div class="car-nav"><button type="button" data-passo="-1" aria-label="Previous card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-pausa data-pa="Pause" data-an="Resume">Pause</button><button type="button" data-passo="1" aria-label="Next card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div></div></div>
+  <div class="trilho" role="region" aria-label="Service prices">
 <div class="cartao topo"><span class="fita">Start here</span><h3>AI assistant</h3><p>Replies on WhatsApp, books appointments and alerts your team.</p><p class="de">&nbsp;</p><p class="preco">R$ 497<small>/month</small></p><p class="linha2">up to 3,000 replies a month<br>+ R$&nbsp;997 setup</p><a class="btn" data-plano="AI assistant (R$ 997 + R$ 497/month)" href="#contato">I want this</a><a class="det" href="#atendimento">See details</a></div>
 <div class="cartao"><h3>CRM</h3><p>Your sales notebook: who asked, what is pending and when to call back.</p><p class="de">&nbsp;</p><p class="preco">R$ 300<small>/month</small></p><p class="linha2">hosting and updates included<br>+ R$&nbsp;500 setup</p><a class="btn sec" data-plano="CRM (R$ 500 + R$ 300/month)" href="#contato">I want this</a><a class="det" href="#crm">See details</a></div>
 <div class="cartao"><h3>Hot Lead Search</h3><p>We find companies likely to buy from you.</p><p class="de">&nbsp;</p><p class="preco">R$ 390<small>/month</small></p><p class="linha2">up to 300 new companies a month<br>+ R$&nbsp;490 setup</p><a class="btn sec" data-plano="Hot Lead Search (R$ 490 + R$ 390/month)" href="#contato">I want this</a><a class="det" href="#clientes">See details</a></div>
 <div class="cartao topo"><span class="fita">Get found</span><h3>Website creation</h3><p>Your business online, with a WhatsApp button.</p><p class="de">from</p><p class="preco">R$ 990</p><p class="linha2">one-time payment<br>+ hosting from R$&nbsp;50/month</p><a class="btn" data-plano="Website creation (from R$ 990)" href="#contato">I want this</a><a class="det" href="#sites">See details</a></div>
 <div class="cartao"><h3>Custom projects</h3><p>When what you need does not exist off the shelf: we study it and build it.</p><p class="de">from</p><p class="preco">R$ 4,900</p><p class="linha2">analysis and strategy<br>systems from R$&nbsp;15,000</p><a class="btn sec" data-plano="Custom project" href="#contato">I want this</a><a class="det" href="#sob-medida">See details</a></div>
   </div>
-</div></section>
+</section>
 
-<section class="" id="combos-precos" data-v="i"><div class="w">
-  <div class="car-topo"><div><h2>Ready-made kits</h2><p class="sub">Two or three services together, working as one.</p></div></div>
-  <div class="vitrine cinco" role="region" aria-label="Kits">
+<section class="carrossel" id="combos-precos" data-v="i"><div class="w">
+  <div class="car-topo"><div><h2>Ready-made bundles</h2><p class="sub">Two or three services together. Drag to see the prices.</p></div><div class="car-nav"><button type="button" data-passo="-1" aria-label="Previous bundle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" data-pausa data-pa="Pause" data-an="Resume">Pause</button><button type="button" data-passo="1" aria-label="Next bundle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div></div></div>
+  <div class="trilho" role="region" aria-label="Bundle prices">
 <div class="cartao"><h3>Find and Answer</h3><p>We find customers, the assistant replies and sorts out who wants to buy.</p><p class="de">&nbsp;</p><p class="preco">R$ 1,190</p><p class="linha2">one-time setup<br>+ R$&nbsp;887/month</p><p class="poupa">Save R$&nbsp;297</p><a class="btn sec" data-plano="Find and Answer bundle (R$ 1,190 + R$ 887/month)" href="#contato">I want this bundle</a><a class="det" href="#kit-busca">See details</a></div>
 <div class="cartao topo"><span class="fita">Answer and sell</span><h3>Answer and Sell</h3><p>The assistant replies right away and writes everything down, so no sale is forgotten.</p><p class="de">&nbsp;</p><p class="preco">R$ 1,690</p><p class="linha2">one-time setup<br>+ R$&nbsp;797/month</p><p class="poupa">Save R$&nbsp;697</p><a class="btn" data-plano="Answer and Sell kit (R$ 1,690 + R$ 797/month)" href="#contato">I want this kit</a><a class="det" href="#kit-atende">See details</a></div>
 <div class="cartao"><h3>Sales Funnel</h3><p>From first contact to the sale, you see where each customer is.</p><p class="de">&nbsp;</p><p class="preco">R$ 1,990</p><p class="linha2">one-time setup<br>+ R$&nbsp;1,187/month</p><p class="poupa">Save R$&nbsp;887</p><a class="btn sec" data-plano="Sales Funnel bundle (R$ 1,990 + R$ 1,187/month)" href="#contato">I want this bundle</a><a class="det" href="#kit-funil">See details</a></div>
 <div class="cartao"><h3>Smart Inventory</h3><p>Know what to buy before you run out.</p><p class="de">from</p><p class="preco">R$ 2,590</p><p class="linha2">one-time setup<br>+ R$&nbsp;300/month</p><a class="btn sec" data-plano="Smart Inventory kit (from R$ 2,590)" href="#contato">I want this kit</a><a class="det" href="#kit-estoque">See details</a></div>
 <div class="cartao"><h3>3D Showcase Website</h3><p>Your product or store spinning on the customer's screen.</p><p class="de">from</p><p class="preco">R$ 4,900</p><p class="linha2">one-time payment<br>+ hosting from R$&nbsp;50/month</p><a class="btn sec" data-plano="3D Showcase Website kit (from R$ 4,900)" href="#contato">I want this kit</a><a class="det" href="#kit-3d">See details</a></div>
   </div>
-  <div class="car-fim"><a class="btn sec" href="#servicos">See all services</a><p class="nota-preco">+ invoice taxes. The final price is in the proposal, before we start.</p></div>
-</div></section>
+  <div class="w car-fim"><a class="btn sec" href="#servicos">See all services</a><p class="nota-preco">+ invoice taxes. The final price is in the proposal, before we start.</p></div>
+</section>
 
 
 <section data-v="i" class="w" id="como-funciona">
