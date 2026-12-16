@@ -45,9 +45,9 @@ Rótulo acima de título, texto em degradê, barra lateral em caixa, emoji como 
 
 ## Página curta (13/12/2026, vale acima do que estiver diferente)
 - Duas telas no mesmo `index.html`: `data-v="i"` (início, curta) e `data-v="c"` (todos os serviços). Sem `data-v`, aparece nas duas. Links diretos como `/#edital` abrem a tela certa.
-- Preços do início em carrossel (`#precos`, `.trilho`): anda a 38px/s, para com mouse, dedo, foco ou Pausar, e não anda com movimento reduzido. A tabela completa é `#valores`.
-- Cartão do carrossel: nome, uma frase, preço, duas linhas curtas e dois botões. Nada além disso.
-- São dois carrosséis no início: serviços (`#precos`) e combos (`#combos-precos`). Cada `.carrossel` tem o seu controle próprio. A faixa diagonal "Em alta" fica no canto da conversa da abertura.
+- Preços do início em grade parada (`.vitrine`), sem carrossel (16/12/2026): 4 produtos em `#precos` e 3 kits em `#combos-precos`. A tabela completa é `#valores`.
+- Cartão da vitrine: nome, uma frase, preço, duas linhas curtas e dois botões. Nada além disso.
+- A faixa diagonal "Em alta" fica no canto da conversa da abertura.
 
 ## Logo (16/12/2026)
 - "K" formado por barra branca em duas lâminas e seta azul em dois braços, com filetes de circuito; "K&P" e "CONSULTING" em letras próprias, desenhadas em vetor (não dependem de fonte).

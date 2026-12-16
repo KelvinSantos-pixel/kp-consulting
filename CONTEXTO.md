@@ -1,8 +1,9 @@
 # Site K&P Consulting
 
 ## Estado atual
-- 16/12/2026: Kelvin aprovou enxugar a vitrine em Secretária, CRM, Site e Sistema, e pediu kits (Secretária + CRM, Estoque Inteligente, Site 3D) e projetos sob medida com mínimo alto. Preços aguardam aprovação. Estudos `estudo-precos-*`, `catalogo-kp-*` e `kits-kp-*` ficam só no PC (repo público).
-- 16/12/2026: a pedido do Kelvin, os serviços de licitações saíram do site (ficam só no K&P Licitações). Pronto no ramo `tirar-licitacoes`, **ainda não publicado**. Falta: aprovação para publicar e atualizar `vender-kp/referencias/licitacoes.md` no `claude-skills`.
+- **No ar (16/12/2026, preços aprovados pelo Kelvin):** vitrine com Secretária, CRM, Criação de site e Projetos sob medida + 3 kits (Atende e Vende, Estoque Inteligente, Site Vitrine 3D). Licitações saíram (ficam só no K&P Licitações). Estudos `estudo-precos-*`, `catalogo-kp-*` e `kits-kp-*` ficam só no PC (repo público).
+- **Em andamento:** busca de leads com preço, kits com leads (leads + Secretária; leads + Secretária + CRM) e textos em linguagem simples. Preço novo só vai ao ar com aprovação.
+- **Falta:** atualizar `vender-kp` no `claude-skills` com os preços novos.
 - Site no ar: https://kelvinsantos-pixel.github.io/kp-consulting/ (GitHub Pages, ramo `main`).
 - Logo novo de 16/12/2026 (detalhes em `DESIGN.md`, seção "Logo"). Para saber se já foi publicado: `git log origin/main`.
 
