@@ -1439,7 +1439,8 @@ const olhoTrilho = "IntersectionObserver" in window ? new IntersectionObserver(e
 function criarTrilho(sec) {
   const t = sec.querySelector(".trilho"), pausa = sec.querySelector("[data-pausa]"), orig = [...t.children]; let n = 0;
   const r = {t, pos: 0, posto: 0, ate: 0, rato: false, puxa: null, desliza: null, vendo: !olhoTrilho, semClique: 0, parado: semMovimento.matches};
-  orig.forEach(c => {
+  /* 3 copias: a volta precisa caber tambem em tela larga */
+  for (let i = 0; i < 3; i++, n = 0) orig.forEach(c => {
     const k = c.cloneNode(true); k.setAttribute("aria-hidden", "true"); k.classList.add("copia");
     k.querySelectorAll("a").forEach(a => { a.tabIndex = -1; if (a.dataset.plano) { a.removeAttribute("data-plano"); a.dataset.copia = n++; } });
     t.append(k);
