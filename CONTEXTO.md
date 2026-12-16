@@ -1,6 +1,7 @@
 # Site K&P Consulting
 
 ## Estado atual
+- **No ar (16/12):** cada "Saiba +" diz quanto se paga na 1ª parcela e depois, e o que o cliente ganha; os quadros usam "1ª parcela" e "Do 2º mês em diante". Regra do Kelvin: deixar isso claro nos dois sites; ao mudar um preço, mudar também o "Saiba +", as mensagens de WhatsApp e a tabela.
 - **Publicado em 16/12/2026 (aprovado pelo Kelvin):** sem o cartão de anúncios; Busca de Clientes explicada como busca inteligente; custo do WhatsApp corrigido (a Meta cobra respostas além de 1.000/mês por número desde 01/10/2026).
 - **No ar (16/12/2026, preços aprovados pelo Kelvin):** vitrine com Secretária (R$ 997 + 497/mês), CRM (R$ 500 + 300/mês), Busca de Clientes Quentes (R$ 490 + 390/mês, até 300 empresas novas), Criação de site e Projetos sob medida; kits Achar e Atender (R$ 1.190 + 887/mês), Atende e Vende (R$ 1.690 + 797/mês), Funil de Vendas (R$ 1.990 + 1.187/mês), Estoque Inteligente e Site Vitrine 3D. Textos em linguagem simples (PT e EN). Sem licitações (ficam no K&P Licitações).
 - **Gestão de anúncios: não fazemos** (Kelvin, 16/12/2026). O cartão saiu da página (PT e EN); não oferecer de novo.
