@@ -676,6 +676,11 @@ section.w.hero{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:36px 5
 @media (max-width:640px){section.w#quem{padding-inline:20px}.aba-quem{margin-inline:0!important;width:auto!important}.faixa{padding-bottom:20px!important}.cartao{flex-basis:min(78vw,300px);padding:20px}.trilho{gap:12px;padding-inline:20px}.car-nav{width:100%}.car-nav [data-pausa]{flex:1}.car-fim .btn{width:100%;text-align:center}}
 .fone{position:relative;padding-bottom:12px}.fone .papo{padding-top:36px}.em-alta{position:absolute;top:-1px;right:-1px;width:150px;height:150px;overflow:hidden;border-top-right-radius:30px;pointer-events:none}
 .em-alta b{position:absolute;top:33px;right:-57px;width:220px;height:42px;display:flex;align-items:center;justify-content:center;gap:6px;transform:rotate(45deg);background:linear-gradient(90deg,#ffe07a,#ffb52e);color:#241a00;font:800 1.16rem/1 var(--display);letter-spacing:-.01em;box-shadow:0 8px 18px -6px rgba(0,3,18,.8);overflow:hidden}
+/* regra 60/30/10: o azul claro fica para o botão; etiquetas, passos e links de apoio ficam neutros */
+.fita{background:rgba(190,215,255,.16);color:var(--ink)}
+.rota li:nth-child(n){--c:#c9d8f5}
+.cartao .det,.voltar a,.atalhos a,.mostra > summary,.mais summary,.equipe b,.plano.destaque h3,.serv.topo h4{color:var(--ink)}
+.plano .pacotes li b,.plano .pacotes li span{color:var(--ink)}.em-alta b{background:#dfe9ff;color:#071433}
 .em-alta svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 @media (prefers-reduced-motion:no-preference){.em-alta b::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 38%,rgba(255,255,255,.75) 50%,transparent 62%);transform:translateX(-100%);animation:brilha 5s 1.2s ease-in-out infinite}}
 @keyframes brilha{0%{transform:translateX(-100%)}22%,100%{transform:translateX(100%)}}

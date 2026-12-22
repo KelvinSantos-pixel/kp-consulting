@@ -53,3 +53,7 @@ Rótulo acima de título, texto em degradê, barra lateral em caixa, emoji como 
 - "K" formado por barra branca em duas lâminas e seta azul em dois braços, com filetes de circuito; "K&P" e "CONSULTING" em letras próprias, desenhadas em vetor (não dependem de fonte).
 - Arquivos: `logo-claro.svg` (fundo escuro), `logo.svg` (fundo claro), `icone.svg` (aba do navegador, sem os filetes externos).
 - O degradê é só do logo; a página continua sem texto em degradê. Ao trocar o logo, atualizar também `previa.png` e o `?v=` no `index.html`.
+
+## Regra 60/30/10 (22/12/2026, reel de @aegiscro enviado pelo Kelvin; vale acima do que estiver diferente)
+- 60% azul-marinho do fundo; 30% azul dos cartões e texto claro; 10% azul claro `#5cc8ff`, só no botão que queremos que cliquem e em uma expressão do título da abertura.
+- Etiquetas, faixa "Em alta", números dos passos, valores e links de apoio ficam neutros. Verde só para economia e confirmação.
